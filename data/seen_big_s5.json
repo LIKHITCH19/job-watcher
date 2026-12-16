@@ -273,5 +273,60 @@
 "first_seen": "2026-12-15T10:00Z",
 "title": "Analyst, Inventory Management",
 "company": "jj"
+},
+"greenhouse:fairsteadescllc:5511376008": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Analyst, Development Operations",
+"company": "Fairstead ESC LLC"
+},
+"ashby:bestow:df5ebc0c-435d-430b-b0e3-23f36cb0389d": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Operations and AI Intern",
+"company": "bestow"
+},
+"ashby:latent:8fdbbe26-0b1a-474d-a5e4-798a88dcd442": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Associate Executive Business Partner (New York)",
+"company": "latent"
+},
+"ashby:matia:b557189c-2da3-4544-8f95-5c355d561a5c": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Operations Associate",
+"company": "matia"
+},
+"ashby:strategic-growth-partners:5dbe8b55-803d-425e-9815-e0bb948db354": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Procurement & Sourcing Specialist",
+"company": "strategic-growth-partners"
+},
+"workday:automationanywhere|wd5|automationanywherejobs:JR1406": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Analyst",
+"company": "automationanywhere"
+},
+"workday:ddcdine|wd501|ddc_careers:JR100519-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Systems Analyst",
+"company": "ddcdine"
+},
+"workday:gaig|wd1|gaig_external:R9983": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Process Analyst - Employer Health Solutions",
+"company": "gaig"
+},
+"workday:icwgroup|wd5|icw:JR101637": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Intermediate Actuarial Analyst (Commercial Lines)",
+"company": "icwgroup"
+},
+"greenhouse:mks2technologies:6293667004": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Financial Data Analyst",
+"company": "MKS2 Technologies"
+},
+"greenhouse:rectanglehealth:5512071008": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Customer Facing Logistics Coordinator",
+"company": "Rectangle Health"
 }
 }

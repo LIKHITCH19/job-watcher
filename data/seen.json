@@ -973,5 +973,35 @@
 "first_seen": "2026-12-15T20:06Z",
 "title": "Financial Analyst-Statutory Reporting",
 "company": "Sentry"
+},
+"greenhouse:andurilindustries:5328045007": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Export Operations Associate",
+"company": "Anduril Industries"
+},
+"lever:glsllc:a06854c3-c782-4375-a11e-fa26859c70dc": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Treasury Analyst",
+"company": "Global Lending Services LLC"
+},
+"workday:medline|wd5|medline:R2624962-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Analyst Business Systems IT",
+"company": "Medline"
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-211081": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Program Analyst 3 \u2013 Permit to Purchase Unit",
+"company": "State of Oregon"
+},
+"workday:ourhrconnect|wd501|SCBlues:R1053403-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "EDI Operations Associate I",
+"company": "BlueCross BlueShield of South Carolina"
+},
+"workday:swbc|wd1|swbccareers:R0015917-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "IT Intern - Business Continuity & Disaster Recovery (Spring 2027)",
+"company": "SWBC"
 }
 }

@@ -343,5 +343,25 @@
 "first_seen": "2026-12-16T03:01Z",
 "title": "Functional Analyst , Workday Finance (Record to Report)",
 "company": "workday"
+},
+"ashby:modernfi:32529d10-d028-4d5b-b700-a0ffe3049881": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Business Operations",
+"company": "modernfi"
+},
+"workday:infobip|wd3|infobipcareers:JR104961": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Commercial Analytics Specialist",
+"company": "infobip"
+},
+"workday:ryder|wd5|rydercareers:R191627": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Procurement Specialist",
+"company": "ryder"
+},
+"workday:schreiberfoods|wd115|schreiber_careers:R0038945": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Financial Analyst I",
+"company": "schreiberfoods"
 }
 }

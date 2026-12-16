@@ -855,7 +855,7 @@
 "company": "Centene Corporation"
 },
 "workday:gdit|wd5|external_career_site:RQ232178-1": {
-"first_seen": "2026-12-15T15:19Z",
+"first_seen": "same posting, other city",
 "title": "Program Analyst Financial",
 "company": "General Dynamics Information Technology"
 },
@@ -1003,5 +1003,140 @@
 "first_seen": "2026-12-16T03:01Z",
 "title": "IT Intern - Business Continuity & Disaster Recovery (Spring 2027)",
 "company": "SWBC"
+},
+"workday:gdit|wd5|external_career_site:RQ233056-1": {
+"first_seen": "same posting, other city",
+"title": "Logistics Analyst",
+"company": "General Dynamics Information Technology"
+},
+"greenhouse:andurilindustries:5329022007": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Government Property Inventory Control Analyst",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5327926007": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Inventory Control Systems Analyst",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5328934007": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Production Operations Analyst",
+"company": "Anduril Industries"
+},
+"greenhouse:atricure:4552202009": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Associate Business Intelligence Analyst",
+"company": "AtriCure"
+},
+"greenhouse:soldejaneiro:5314452007": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Launch Supply Planner",
+"company": "Sol de Janeiro"
+},
+"greenhouse:spacex:8989473002": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Sourcing Specialist, Construction",
+"company": "SpaceX"
+},
+"smartrecruiters:CityOfNewYork:3743990017477336": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Associate Commissioner of Programs Strategy and Operations",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017477296": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Procurement Analyst Level 2",
+"company": "City of New York"
+},
+"smartrecruiters:NBCUniversal3:744000167488480": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Operations Associate",
+"company": "NBCUniversal"
+},
+"smartrecruiters:PilotCompany:744000167463168": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Analyst, Petroleum Pricing",
+"company": "Pilot Company"
+},
+"smartrecruiters:SolarisOilfieldInfrastructureLLC:3743990017479421": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Logistics Coordinator",
+"company": "Solaris Energy Infrastructure"
+},
+"workday:basecamp|wd1|ECMC:R4996": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Financial Analyst",
+"company": "ECMC Group"
+},
+"workday:bdx|wd1|external_career_site_usa:R-562471-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Field Inventory Analyst",
+"company": "BD"
+},
+"workday:bdx|wd1|external_career_site_usa:R-562710": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Supply Chain Analyst II",
+"company": "BD"
+},
+"workday:cbrands|wd5|CBI_External_Careers:R-41372-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Logistics Fulfillment Planning Analyst",
+"company": "Constellation Brands"
+},
+"workday:cbrands|wd5|CBI_External_Careers:R-41939": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Intern, SAP & Financial Systems",
+"company": "Constellation Brands"
+},
+"workday:clemson|wd12|Clemson_Careers:JR-11208": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Business Intelligence Analyst",
+"company": "Clemson University"
+},
+"workday:gdit|wd5|External_Career_Site:RQ233056-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Logistics Analyst",
+"company": "General Dynamics Information Technology"
+},
+"workday:gdit|wd5|External_Career_Site:RQ232178-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Program Analyst Financial",
+"company": "General Dynamics Information Technology"
+},
+"workday:interpublic|wd5|OMC:R18697-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "20730-Assistant Analyst, Activation Operations",
+"company": "Omnicom Media"
+},
+"workday:marmon|wd501|marmon_careers:JR0000047462-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "ERP Data Reporting Intern",
+"company": "Marmon Utility LLC"
+},
+"workday:motorolasolutions|wd5|Careers:R71623-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Sales Operations Analyst - Remote",
+"company": "Motorola Solutions"
+},
+"workday:mpc|wd1|mpccareers:00025777": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Associate Business Systems Analyst (Intern to Full-Time Conversion)",
+"company": "Marathon Petroleum Corporation"
+},
+"workday:ourhrconnect|wd501|SCBlues:R1053339-1": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Business Test Analyst II",
+"company": "BlueCross BlueShield of South Carolina"
+},
+"workday:psecu|wd12|psecu:JR101035": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "FP&A Business Partner",
+"company": "PSECU"
+},
+"workday:salesforce|wd12|external_career_site:JR359638-2": {
+"first_seen": "2026-12-16T20:19Z",
+"title": "Summer 2027 Intern - Finance Operations Associate",
+"company": "Salesforce"
 }
 }

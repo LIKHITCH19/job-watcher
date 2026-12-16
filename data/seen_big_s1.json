@@ -213,5 +213,45 @@
 "first_seen": "2026-12-15T10:00Z",
 "title": "Benefits Financial Analyst",
 "company": "clark"
+},
+"greenhouse:cooksys:5512006008": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Analyst (Non-IT)",
+"company": "Cook Systems"
+},
+"greenhouse:corcepttherapeutics:6290290004": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Development Operations Intern",
+"company": "Corcept Therapeutics"
+},
+"greenhouse:corcepttherapeutics:6290315004": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Oncology Data Strategy, Digital & Infrastructure Intern",
+"company": "Corcept Therapeutics"
+},
+"greenhouse:corcepttherapeutics:6290436004": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Pipeline & Portfolio Market Planning Intern",
+"company": "Corcept Therapeutics"
+},
+"greenhouse:greenpointtechnologies:5499292008": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Systems Analyst",
+"company": "Greenpoint Technologies"
+},
+"greenhouse:tegnainc:5293852007": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Digital Inventory Analyst",
+"company": "TEGNA Inc."
+},
+"greenhouse:yieldmo:8488419": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Supply Operations Analyst",
+"company": "Yieldmo"
+},
+"lever:deltasands:4c76c365-b242-4a35-9a05-a1996c929351": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Strategic Communications Analyst",
+"company": "deltasands"
 }
 }

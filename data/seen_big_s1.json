@@ -253,5 +253,45 @@
 "first_seen": "2026-12-16T03:01Z",
 "title": "Strategic Communications Analyst",
 "company": "deltasands"
+},
+"ashby:lambda:7b851647-7146-462a-a3ed-ea7edded7dd4": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "People Data & Insights Analyst",
+"company": "lambda"
+},
+"workday:beautyhealth|wd12|beautyhealthcareer:JR101626": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Production Planner",
+"company": "beautyhealth"
+},
+"workday:discoverylandco|wd5|dlc:JR105323": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Business Management Analyst / Associate",
+"company": "discoverylandco"
+},
+"workday:ghr|wd1|lateral-us:26039262-2": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Financial Crimes Product Owner/Business Analyst",
+"company": "ghr"
+},
+"workday:ghr|wd1|lateral-us:26045846": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Operations Analyst - Check Operations",
+"company": "ghr"
+},
+"workday:ghr|wd1|lateral-us:26045794-1": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Operations Control Analyst",
+"company": "ghr"
+},
+"workday:ghr|wd1|lateral-us:26044580-2": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Account Management Ops Analyst - Loan Management Account Operations",
+"company": "ghr"
+},
+"workday:tdwilliamson|wd1|tdwcareers:REQ-04074-1": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Strategic Planning Analyst",
+"company": "tdwilliamson"
 }
 }

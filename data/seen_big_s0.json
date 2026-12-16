@@ -193,5 +193,65 @@
 "first_seen": "2026-12-15T10:00Z",
 "title": "IT Business Analyst",
 "company": "yearup"
+},
+"greenhouse:hebrewpublic:8987459002": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Operations Associate",
+"company": "Hebrew Public"
+},
+"greenhouse:lightfeatheriollc:5512103008": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "ServiceNow Business Analyst",
+"company": "LIGHTFEATHER IO LLC"
+},
+"workday:alterra|wd1|mammothmountain:JR137305-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "IT Business Analyst, Year-Round",
+"company": "alterra"
+},
+"workday:dtna|wd5|dtna_affiliate:DT-21054-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
+"company": "dtna"
+},
+"workday:dtna|wd5|dtna_affiliate:DT-21103": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Aftermarket Procurement Intern",
+"company": "dtna"
+},
+"workday:my7elevenhr|wd12|careers:6829": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Analyst",
+"company": "my7elevenhr"
+},
+"workday:myhrhome|wd1|onemaincareers:R2612-53525": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Finance Analyst Intern",
+"company": "myhrhome"
+},
+"workday:ngc|wd1|northrop_grumman_external_site:R10264097": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Management Analyst",
+"company": "ngc"
+},
+"workday:ngc|wd1|northrop_grumman_external_site:R10264237": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Program Cost and Schedule Control Finance Analyst - Level 3",
+"company": "ngc"
+},
+"workday:ngc|wd1|northrop_grumman_external_site:R10264172": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Program Planning and Scheduling Analyst - Level 2 or 3",
+"company": "ngc"
+},
+"workday:ngc|wd1|northrop_grumman_external_site:R10261208": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Program Cost Control Finance Analyst - Level 2 or 3",
+"company": "ngc"
+},
+"workday:procore|wd12|procore_external_careers:R0018916": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Pricing Strategy Analyst (Remote)",
+"company": "procore"
 }
 }

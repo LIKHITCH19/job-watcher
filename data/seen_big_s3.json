@@ -298,5 +298,60 @@
 "first_seen": "2026-12-16T03:01Z",
 "title": "*REVISED* Financial Aid Verification Analyst, UNLV Financial Aid [R0153137]",
 "company": "nshe"
+},
+"greenhouse:allworthfinancial:8988421002": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Financial Planning Intern - Albuquerque, NM (Summer 2027)",
+"company": "Allworth Financial"
+},
+"workday:avnet|wd1|external:JR-025386": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Customer Operations Analyst",
+"company": "avnet"
+},
+"workday:elementfleet|wd3|external_career_site:R106102": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Analyst, Billing Operations",
+"company": "elementfleet"
+},
+"workday:skadden|wd5|skadden_careers:2705-1": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "New Business Conflicts Clearance Analyst",
+"company": "skadden"
+},
+"workday:son|wd108|nebraskastatecareers:JR2026-00031173": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "IT Business Systems Analyst Supervisor - Office of Economic Assistance",
+"company": "son"
+},
+"workday:sysco|wd5|syscocareers:R279566": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Analyste Pricing",
+"company": "sysco"
+},
+"workday:sysco|wd5|syscocareers:R278255": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Inventory Analyst",
+"company": "sysco"
+},
+"workday:sysco|wd5|syscocareers:R267115": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Finance Analyst",
+"company": "sysco"
+},
+"workday:sysco|wd5|syscocareers:R274528-1": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Analyst, Revenue Management",
+"company": "sysco"
+},
+"workday:wwecorp|wd5|on_location:R0009020-1": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Business Operations Strategist / Airtable",
+"company": "wwecorp"
+},
+"workday:yeticoolers|wd5|yeti:JR102563": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Technology Business Analyst Intern",
+"company": "yeticoolers"
 }
 }

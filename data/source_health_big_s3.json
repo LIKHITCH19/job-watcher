@@ -2,7 +2,67 @@
 "greenhouse:carvana": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"greenhouse:sonymusicentertainment": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"ashby:8fleet-inc": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"ashby:harvey": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"ashby:lotushealth": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 1
+},
+"workday:accelentertainment|wd12|accelentertainment_careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:americanfidelity|wd5|external": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:emerysapp|wd501|ess": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:gmh|wd12|external_careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:medaviehs|wd10|medavie_external": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:nshe|wd1|unlv-external": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
 "greenhouse:layerzerolabs": {
@@ -10,30 +70,6 @@
 "matches": 0,
 "checked": "2026-12-15T10:00Z",
 "fails_in_row": 1
-},
-"greenhouse:roku": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
-},
-"ashby:harvey": {
-"status": "ok",
-"matches": 4,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
-},
-"workday:emerysapp|wd501|ess": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
-},
-"workday:medaviehs|wd10|medavie_external": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
 },
 "ashby:ansiblehealth": {
 "status": "http 404",

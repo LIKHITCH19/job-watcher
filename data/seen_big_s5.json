@@ -328,5 +328,40 @@
 "first_seen": "2026-12-16T03:01Z",
 "title": "Customer Facing Logistics Coordinator",
 "company": "Rectangle Health"
+},
+"greenhouse:agwestfarmcredit:4551593009": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Finance Treasury Analyst",
+"company": "AgWest Farm Credit"
+},
+"greenhouse:lucidmotors:5327138007": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Indirect Procurement Intern",
+"company": "Lucid Motors"
+},
+"greenhouse:merceradvisors:5505316008": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Service Operations Associate (Austin, TX)",
+"company": "Mercer Advisors"
+},
+"ashby:hellohera:c56bf9b0-0f8a-4b36-a911-51a9511c164d": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "BizOps (Apollo Unit)",
+"company": "hellohera"
+},
+"workday:michaels|wd5|external:R00329860": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Transportation Analyst",
+"company": "michaels"
+},
+"workday:ppg|wd5|ppg_careers:JR2613905": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Pricing Analyst",
+"company": "ppg"
+},
+"workday:ppg|wd5|ppg_careers:JR2614823": {
+"first_seen": "2026-12-16T19:53Z",
+"title": "Demand Planner",
+"company": "ppg"
 }
 }

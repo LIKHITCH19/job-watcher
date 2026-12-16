@@ -2,19 +2,73 @@
 "greenhouse:accenturefederalservices": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"greenhouse:northmarq": {
+"greenhouse:clearwayjobs": {
 "status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
+"matches": 2,
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"greenhouse:stripe": {
+"lever:ppfa": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"ashby:etched": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"ashby:openai": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:astound|wd108|astound_careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:empower|wd12|empower": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:gentex|wd5|gentex": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:republic|wd5|republic": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:seminolehardrock|wd503|seminolehardrockcareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:tapestry|wd108|tapestry_careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 0
+},
+"workday:workday|wd5|workday": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
 "lever:orbitalsidekick": {
@@ -22,30 +76,6 @@
 "matches": 0,
 "checked": "2026-12-15T10:00Z",
 "fails_in_row": 1
-},
-"ashby:eliseai": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
-},
-"workday:astro|wd3|astro_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
-},
-"workday:msk|wd108|mskcc_careers_primary": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
-},
-"workday:tapestry|wd108|tapestry_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
-"fails_in_row": 0
 },
 "greenhouse:dnascript": {
 "status": "http 404",

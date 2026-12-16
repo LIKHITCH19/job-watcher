@@ -238,5 +238,55 @@
 "first_seen": "2026-12-15T10:00Z",
 "title": "IT Business Analyst",
 "company": "nrel"
+},
+"greenhouse:altentechnologyusa:5327567007": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Analyst",
+"company": "ALTEN Technology USA"
+},
+"ashby:plaid:6b08e0e9-2159-4002-bf54-b30dd5bda80c": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Operations",
+"company": "plaid"
+},
+"ashby:united-talent-agency:25e5ca95-d9ff-4e2a-960e-eb4dcf69030b": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Associate, Growth Strategy",
+"company": "united-talent-agency"
+},
+"ashby:webai:0ef0e622-d125-430f-8f19-3fb6c95ef8c7": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Business Analyst",
+"company": "webai"
+},
+"workday:bannerhealth|wd108|sonoraquestcareers:R4463783": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Revenue Cycle Data Analyst",
+"company": "bannerhealth"
+},
+"workday:bloomenergy|wd1|bloomenergycareers:JR-26063-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Procurement Data Analyst Intern",
+"company": "bloomenergy"
+},
+"workday:ghr|wd1|us-emplsv:26043801": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Operations Analyst",
+"company": "ghr"
+},
+"workday:ghr|wd1|us-emplsv:26044580": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Account Management Ops Analyst - Loan Management Account Operations",
+"company": "ghr"
+},
+"workday:ghr|wd1|us-emplsv:26044499": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Operations Analyst - Hampton Rd Market",
+"company": "ghr"
+},
+"workday:ghr|wd1|us-emplsv:26044218-1": {
+"first_seen": "2026-12-16T03:01Z",
+"title": "Litigation Operations Support Analyst - Subpoena",
+"company": "ghr"
 }
 }

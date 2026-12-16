@@ -1,50 +1,56 @@
 {
-"greenhouse:builtinintegrationsandbox": {
+"greenhouse:altentechnologyusa": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"greenhouse:choreo": {
+"greenhouse:manychat-featured": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-16T03:01Z",
+"fails_in_row": 1
+},
+"ashby:plaid": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"greenhouse:datasystemsanalystsinc": {
+"ashby:united-talent-agency": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"ashby:phil": {
+"ashby:webai": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"ashby:radiant-industries": {
+"workday:bannerhealth|wd108|sonoraquestcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"workday:cincinnatichildrens|wd5|careersatcincinnatichildrens": {
+"workday:bloomenergy|wd1|bloomenergycareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
 "workday:columbiabank|wd108|columbia": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-15T10:00Z",
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
-"workday:nrel|wd5|nlr": {
+"workday:ghr|wd1|us-emplsv": {
 "status": "ok",
-"matches": 1,
-"checked": "2026-12-15T10:00Z",
+"matches": 4,
+"checked": "2026-12-16T03:01Z",
 "fails_in_row": 0
 },
 "greenhouse:outlier-growth": {

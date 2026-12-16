@@ -1,0 +1,40 @@
+name: Wide sweep (about 27,500 employer boards)
+
+on:
+  schedule:
+    - cron: "11 10,15,19 * * *"   # 4:11 AM, 9:11 AM, 1:11 PM Central: three wide sweeps a day (free in a public repo)
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days to look back"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sweep one sixth of the list
+        run: timeout 30m python3 watcher/watch.py --big --shard ${{ matrix.shard }} --shards 6 --days "${{ github.event.inputs.days || '2' }}"
+      - name: Commit this part
+        if: always()
+        run: |
+          git config user.name "job-agent-watcher"
+          git config user.email "job-agent-watcher@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Wide sweep part ${{ matrix.shard }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 10 + 5)); done

@@ -1,0 +1,158 @@
+# Known staffing, recruiting and job-aggregator names (one per line). Postings from these are skipped from
+# the results list without opening them, and still logged as Skipped. Add new ones when you find them.
+ATC
+Applicantz
+Bytenest US
+CFS
+Divine Talent
+RemoteHunter
+Venteon
+Kforce
+R&R Human Resources Solutions
+Jobot
+Robert Half
+TEKsystems
+Insight Global
+Randstad
+Actalent
+Aerotek
+Allegis
+Dexian
+CyberCoders
+Beacon Hill
+Vaco
+Addison Group
+Hays
+Michael Page
+Adecco
+Kelly Services
+Manpower
+Experis
+Apex Systems
+Motion Recruitment
+Lensa
+Jobs via Dice
+Talentify
+Hired by Matrix
+Akkodis
+Collabera
+Mindlance
+Diverse Lynx
+Synergy Global Solutions
+Modis
+TheCorporate
+Torentify
+Geneva Search Partners
+Setec Alpha
+AllSTEM Connections
+gpac
+TalentAlly
+TalentHop
+RGP
+Turnberry Solutions
+DLC (Addison Group company)
+Movement Search & Delivery
+MeeBoss
+AARATECH
+Consulting Solutions
+Integrated Resources, Inc ( IRI )
+Emonics LLC
+Sherpa
+LHH
+ektello
+Advantage Global Resources
+ShrinQ Consulting Group
+Aroghia Group
+American Unit
+Connect Search
+Haystack
+Intelliswift
+Scalence
+Sunrise Systems
+The Judge Group
+Halian
+ApTask
+Matricstek
+Ledgent Technology
+memoryBlue
+RADcube
+STI
+Saransh Inc
+Astir IT Solutions
+CTG
+Joblet-AI
+HireArt
+Jobgether
+Delta System & Software
+Aequor
+Coastal Elite Pro
+TSP Talent
+OpTalent
+Indotronix Avani Group
+KPG99 INC
+Matlen Silver
+The AES Group
+Century Group
+Headhunters International
+topGrads
+HTC Global Services
+Fidler and Associates
+The Pivot Group
+Continuum Solutions
+RapidCrew Solutions
+Theoris
+Mintex Tech
+KMK Consulting
+TeleSolv Consulting
+Murray Resources
+Netrolynx AI
+Fidler and Associates
+SGS Consulting
+Ultimate Staffing
+STS Technical Services
+Planet Pharma
+Hirevantis
+Fortray Global Service
+Radiant Digital
+7Seventy Recruiting
+Q1 Technologies
+HCLTech
+G3 Tech Consultants
+Info Origin
+Satwic
+Diversified Systems
+COGENT DATA SOLUTIONS
+The Midtown Group
+Xlysi
+SMART TECH SKILLS
+Grayson Search Partners
+TaskVerse
+Expo Experts
+IntePros
+EPITEC
+Tundra Technical Solutions
+Arkhya Tech Inc.
+Seneca Resources Company, LLC
+GEE Group
+Russell Tobin
+Superworq
+A Full Renovation – Project Services
+Evlo AI
+Fortray Global Service Limited
+RK Infotech LLC
+Inceed
+Goodwin Recruiting
+DSJ Global
+Amoha Recruitment Services LLC
+Hirevantis LLC
+WECTEC Staffing Services
+Piper Companies
+Intelliswift
+Benda Infotech
+MillenniumSoft
+AbilityLinks
+Mitchell Martin
+Engineering Search Firm
+Zobility
+MetaxurX Technologies
+Scalence

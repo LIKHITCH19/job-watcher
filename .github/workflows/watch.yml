@@ -1,0 +1,47 @@
+name: Watch job feeds
+
+on:
+  schedule:
+    # Public repo: Actions minutes are free, so the core list runs every hour, 5 AM to 6 PM Central (UTC-6 in
+    # winter). GitHub may start scheduled runs late; the daily runs also start this workflow themselves.
+    - cron: "23 11-23 * * 1-5"
+    - cron: "23 13,19 * * 0,6"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days to look back"
+        required: false
+        default: "3"
+      refill:
+        description: "Only refill missing descriptions"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull job feeds
+        run: |
+          if [ "${{ github.event.inputs.refill }}" = "yes" ]; then python3 watcher/watch.py --refill
+          else python3 watcher/watch.py --days "${{ github.event.inputs.days || '3' }}"; python3 watcher/watch.py --refill; fi
+      - name: Commit new postings
+        run: |
+          git config user.name "job-agent-watcher"
+          git config user.email "job-agent-watcher@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Watcher run $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

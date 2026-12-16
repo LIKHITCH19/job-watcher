@@ -1,0 +1,86 @@
+aberdeen
+alexandria
+athens
+bedford
+bella vista
+birmingham
+brent
+brighton
+bristol
+burlington
+cambridge
+chelmsford
+chesterfield
+coventry
+derby
+dublin
+dunedin
+florence
+geneva
+georgetown
+gloucester
+hamilton
+hobart
+kingston
+lima
+lincoln
+los angeles
+los banos
+manchester
+mansfield
+melbourne
+milton
+miramar
+monrovia
+moscow
+munster
+naples
+newport
+newton
+nogales
+northampton
+norwich
+oakville
+oviedo
+oxford
+panama city
+paris
+parma
+plymouth
+portsmouth
+reading
+richmond
+richmond hill
+rome
+rotterdam
+saint paul
+saint peters
+salem
+san carlos
+san fernando
+san jose
+san juan
+san lorenzo
+san luis
+san mateo
+san pablo
+san pedro
+san rafael
+santa ana
+santa clara
+santa cruz
+santa fe
+santa maria
+santa rosa
+soledad
+toledo
+valencia
+valparaiso
+vancouver
+victoria
+wakefield
+waterloo
+wellington
+windsor
+worcester
+york

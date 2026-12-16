@@ -1,0 +1,977 @@
+{
+"ashby:transfr:7d371eca-4bf1-499e-bf15-914c27476fa8": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Revenue Operations Analyst",
+"company": "Transfr"
+},
+"greenhouse:andurilindustries:5312278007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "2027 Division Operations Intern",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5316170007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Deployment Operations & Logistics Associate",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5316993007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Finance Associate, Production",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5313466007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Finance Business Systems Analyst, Oracle Fusion ERP, Finance PMO",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5293996007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst II, Connected Warfare",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5316144007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst II, Maneuver Dominance",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5308393007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Operations Associate, Corporate Technology (Rotational Program)",
+"company": "Anduril Industries"
+},
+"greenhouse:andurilindustries:5315926007": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Production Operations Analyst",
+"company": "Anduril Industries"
+},
+"greenhouse:capco:8475757": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Finance Change Analyst",
+"company": "Capco"
+},
+"greenhouse:cityoffortworth:8231681003": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Process Analyst I  - GIS",
+"company": "The City of Fort Worth"
+},
+"greenhouse:convera:5057074101": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Compliance Operations Associate",
+"company": "Convera"
+},
+"greenhouse:convera:5054983101": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Compliance Operations Associate",
+"company": "Convera"
+},
+"greenhouse:convera:5045228101": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Procure-to-Pay Associate",
+"company": "Convera"
+},
+"greenhouse:spacex:8967351002": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Operations Analyst (Human Data)",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8965291002": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Operations Analyst II (Starlink/Starmind/Terafab)",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8974927002": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Operations Analyst (SpaceXSI)",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8969242002": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst",
+"company": "SpaceX"
+},
+"greenhouse:tactilemedical:4532425009": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Process Analyst Intern",
+"company": "Tactile Medical"
+},
+"greenhouse:tactilemedical:4526676009": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Finance Intern",
+"company": "Tactile Medical"
+},
+"greenhouse:tactilemedical:4523825009": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Supply Chain Intern",
+"company": "Tactile Medical"
+},
+"smartrecruiters:CityOfNewYork:3743990017389931": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Data Analyst",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017389396": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Budget Analyst for the Division of Budget & Program Operations (City HAP Program)",
+"company": "City of New York"
+},
+"smartrecruiters:SolarisOilfieldInfrastructureLLC:3743990017202926": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Intern, Commercial",
+"company": "Solaris Energy Infrastructure"
+},
+"smartrecruiters:WingsCreditUnion:744000166736409": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "ALM/Capital Planning Analyst",
+"company": "Wings Credit Union"
+},
+"smartrecruiters:WingsCreditUnion:744000166736234": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "ALM/Capital Planning Analyst",
+"company": "Wings Credit Union"
+},
+"smartrecruiters:WingsCreditUnion:744000166735300": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "ALM/Capital Planning Analyst",
+"company": "Wings Credit Union"
+},
+"workday:acushnetgolf|wd12|acu:Req102079": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "International Logistics Operations Analyst",
+"company": "Acushnet Company"
+},
+"workday:aep|wd1|AEPCareerSite:R19950": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Supply Chain Intern- Columbus, OH",
+"company": "American Electric Power"
+},
+"workday:aep|wd1|AEPCareerSite:R21528": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Finance & Structuring Intern- Summer 2027",
+"company": "American Electric Power"
+},
+"workday:aero|wd5|External:R017443": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Counterspace Operations Analyst",
+"company": "The Aerospace Corporation"
+},
+"workday:aero|wd5|External:R017423": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "2027 Business Operations Intern",
+"company": "The Aerospace Corporation"
+},
+"workday:aksteel|wd1|careers:R14207": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Associate Manufacturing Planning Planner",
+"company": "Cleveland-Cliffs"
+},
+"workday:andersen|wd12|andersen_external_career_site:R-9386": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Internal Operations Supervisor I- Plymouth",
+"company": "Renewal by Andersen"
+},
+"workday:basecamp|wd1|ECMC:R4922": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst",
+"company": "ECMC Group"
+},
+"workday:broadridge|wd5|careers:JR1087921": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst, Procurement",
+"company": "Broadridge"
+},
+"workday:broadridge|wd5|careers:JR1088094": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Production Equipment Inventory Analyst",
+"company": "Broadridge"
+},
+"workday:cbrlgroup|wd503|CrackerBarrelExternal:JR20535": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst",
+"company": "Cracker Barrel"
+},
+"workday:corebridgefinancial|wd1|corebridgefinancial:JR2601066": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Analyst",
+"company": "Corebridge Financial"
+},
+"workday:curtisswright|wd1|CW_External_Career_Site:JR14495-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Intern, Supply Chain & Operations - Brecksville, OH",
+"company": "Curtiss-Wright Corporation"
+},
+"workday:gdit|wd5|external_career_site:RQ232835": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Cyber Operations Analyst II",
+"company": "General Dynamics Information Technology"
+},
+"workday:genpt|wd1|Careers:0000029427-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Analyst - Workday - Global Industrial",
+"company": "Motion"
+},
+"workday:genpt|wd1|Careers:0000029125-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Analyst - Workday - Global Industrial",
+"company": "Motion"
+},
+"workday:genpt|wd1|Careers:0000026270": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "GPC Lease Financial Analyst",
+"company": "Motion"
+},
+"workday:hec|wd5|Hilcorp_Energy_Company:R006575-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "26-744.U1 - Compensation & Benefits Business Accountant/Analyst",
+"company": "Hilcorp"
+},
+"workday:lambweston|wd1|Lamb_External:Req-272273": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst - FP&A",
+"company": "Lamb Weston"
+},
+"workday:livenation|wd503|LNExternalSite:JR-94316": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Promoted Ads || Business Analyst",
+"company": "Live Nation Entertainment"
+},
+"workday:livenation|wd503|LNExternalSite:JR-94525": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Strategy and Analytics Intern",
+"company": "Live Nation Entertainment"
+},
+"workday:lumaenergy|wd1|lumacareers:JR106471": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Analyst Procurement & Supply Chain",
+"company": "LUMA Energy"
+},
+"workday:marmon|wd501|marmon_careers:JR0000047483": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Intelligence Analyst II",
+"company": "Marmon Utility LLC"
+},
+"workday:marmon|wd501|marmon_careers:JR0000046991": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "FP&A Analyst - Operations",
+"company": "Marmon Utility LLC"
+},
+"workday:marmon|wd501|marmon_careers:JR0000047446-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Analyst Intern",
+"company": "Marmon Utility LLC"
+},
+"workday:mgic|wd5|MGIC:R2266": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Corporate Financial Analyst",
+"company": "MGIC"
+},
+"workday:mpc|wd1|mpccareers:00025592": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Strategic Finance Analyst",
+"company": "Marathon Petroleum Corporation"
+},
+"workday:nclh|wd108|ncl_shoreside_careers:JR02497": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "IT Financial Operations Analyst",
+"company": "Norwegian Cruise Line Holdings Ltd."
+},
+"workday:ourhrconnect|wd501|SCBlues:R1052912-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Analyst I",
+"company": "BlueCross BlueShield of South Carolina"
+},
+"workday:psecu|wd12|psecu:JR101107": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "FP&A Analyst",
+"company": "PSECU"
+},
+"workday:psecu|wd12|psecu:JR101141": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Procurement Sourcing Analyst",
+"company": "PSECU"
+},
+"workday:razer|wd3|careers:JR2026008143": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Product Intern",
+"company": "Razer"
+},
+"workday:resonantclinical|wd108|external:JR100796": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Inventory Control Associate",
+"company": "Resonant Clinical Solutions"
+},
+"workday:salesforce|wd12|external_career_site:JR340479-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Development Associate (Early Career)",
+"company": "Salesforce"
+},
+"workday:spscommerce|wd108|SPS:R-001597": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Operations Systems Analyst",
+"company": "SPS Commerce"
+},
+"workday:spscommerce|wd108|SPS:R-001469": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Revenue Operations Analyst",
+"company": "SPS Commerce"
+},
+"workday:texascapitalbank|wd12|Careers:JR106329": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Banking Operations Analyst",
+"company": "Texas Capital"
+},
+"workday:texascapitalbank|wd12|Careers:JR106486": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Private Bank Operations Analyst",
+"company": "Texas Capital"
+},
+"workday:texascapitalbank|wd12|Careers:JR106074": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Enablement Analyst",
+"company": "Texas Capital"
+},
+"workday:texascapitalbank|wd12|Careers:JR106478": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Business Control Associate",
+"company": "Texas Capital"
+},
+"workday:treehouse|wd1|TreeHouseCareers:R30954": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst",
+"company": "TreeHouse Foods"
+},
+"workday:treehouse|wd1|TreeHouseCareers:R31223": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Financial Analyst - Procurement",
+"company": "TreeHouse Foods"
+},
+"workday:valeris|wd108|valeris:JR649-1": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Commercial Insights Analyst",
+"company": "Valeris"
+},
+"workday:vfc|wd5|vfc_careers:R-20261204-0016-3": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Smartwool & icebreaker: Planning Analyst (Americas)",
+"company": "VF Corporation"
+},
+"workday:xenergy|wd5|x-energyus:R101521": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Growth & Strategy Intern",
+"company": "X-energy"
+},
+"workday:xenergy|wd5|x-energyus:R101482": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Commercial Strategy & Ops Intern",
+"company": "X-energy"
+},
+"greenhouse:anthropic:5507727008": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Discovery Operations Analyst",
+"company": "Anthropic"
+},
+"ashby:cohere:f483b800-eff5-4f3f-a4e2-3d344b972a29": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Revenue Operations Analyst, Reporting & Insights",
+"company": "Cohere"
+},
+"greenhouse:n26:8456046": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Sanctions Operations Analyst",
+"company": "N26"
+},
+"ashby:doctolib:c2ef8ded-5efb-44d2-b289-3efd69aeee3d": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Marketplace Operations Intern (x/f/m)",
+"company": "Doctolib"
+},
+"ashby:pleo:2e9e0af8-6bc9-4f8d-999b-acba739ef609": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Revenue Analyst (CX)",
+"company": "Pleo"
+},
+"ashby:nubank:459ad232-b82d-4799-a711-c7d7c91a747c": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Procurement Associate",
+"company": "Nubank"
+},
+"greenhouse:ebanx:8219821003": {
+"first_seen": "2026-12-11T20:38Z",
+"title": "Finance Data Transformation Analyst (Mid Level)",
+"company": "EBANX"
+},
+"smartrecruiters:WingsCreditUnion:744000166742911": {
+"first_seen": "same posting, other city",
+"title": "ALM/Capital Planning Analyst",
+"company": "Wings Credit Union"
+},
+"smartrecruiters:WingsCreditUnion:744000166744009": {
+"first_seen": "same posting, other city",
+"title": "ALM/Capital Planning Analyst",
+"company": "Wings Credit Union"
+},
+"workday:carmax|wd1|external:JR-175855": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate - Part Time",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-180265": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate - Part Time",
+"company": "CarMax"
+},
+"workday:livenation|wd503|lnexternalsite:JR-94316": {
+"first_seen": "same posting, other city",
+"title": "Promoted Ads || Business Analyst",
+"company": "Live Nation Entertainment"
+},
+"smartrecruiters:WingsCreditUnion:744000166744065": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "ALM/Capital Planning Analyst",
+"company": "Wings Credit Union"
+},
+"workday:ally|wd1|Ally:R2600051": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Summer 2027 Internship \u2013 Auto Finance: Business Systems Management",
+"company": "Ally"
+},
+"workday:boeing|wd1|external_careers:JR2026529689-1": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Associate Integrated Planning & Scheduling Specialist",
+"company": "Boeing"
+},
+"workday:boeing|wd1|external_careers:JR2026529693-2": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Associate or Mid-Level Integrated Planning & Scheduling Specialist",
+"company": "Boeing"
+},
+"workday:carmax|wd1|external:JR-179232": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Automotive Inventory Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-120154": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Business Operations Associate - Part Time",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-165194": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Business Office Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-177842": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Business Operations Associate - Full Time",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-182793": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-178942": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Part Time Business Operations Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-191466": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "CarMax Auto Finance, Technology Intern",
+"company": "CarMax"
+},
+"workday:centene|wd5|Centene_External:1667715": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Strategic IT Portfolio Management Intern (Undergraduate Summer 2027)",
+"company": "Centene Corporation"
+},
+"workday:davita|wd1|dkc_external:R0489275": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Analyst, Reporting (ROPS)",
+"company": "DaVita Kidney Care"
+},
+"workday:davita|wd1|dkc_external:R0475962": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Analyst, Business (ROPS)",
+"company": "DaVita Kidney Care"
+},
+"workday:dtna|wd5|DTNA_external:DT-21076": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Technical Business Analyst Intern",
+"company": "Daimler Truck North America"
+},
+"workday:generac|wd5|External:JR19048-1": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Operations Intern",
+"company": "Generac"
+},
+"workday:hcmportal|wd5|search:R26039790-1": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Reporting Developer Analyst- Finance Technology",
+"company": "UPS"
+},
+"workday:kbi|wd5|Kontoor:R-20261208-0006": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "D&A Logistics Analyst",
+"company": "Kontoor Brands, Inc."
+},
+"workday:martinmarietta|wd5|Martin_Marietta_Careers:JR024262": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Associate, Strategy & Development",
+"company": "Martin Marietta"
+},
+"workday:massgeneralbrigham|wd1|mgbexternal:RQ4080029": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Financial Analyst II, Emergency Medicine",
+"company": "Mass General Brigham"
+},
+"workday:mcw|wd503|externalcareers:JR104362": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Practice Operations Intern - MCW Medical Group",
+"company": "Medical College of Wisconsin"
+},
+"workday:mpc|wd1|mpccareers:00025608": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Business Systems Analyst",
+"company": "Marathon Petroleum Corporation"
+},
+"workday:mwe|wd5|mwe_careers:R-101015": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Accounting & Finance Systems Analyst",
+"company": "McDermott Will & Schulte"
+},
+"workday:relx|wd3|relx:R122223-2": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Responsable Commercial(e)/Business Developper International(e) - Salon Expoprotection - CDI",
+"company": "RELX"
+},
+"workday:tysonfoods|wd5|TSN:R0500860-2": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Fleet Operations - Year Round Intern",
+"company": "Tyson Foods"
+},
+"workday:valeris|wd108|valeris:JR1246": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Data and Reporting Analyst",
+"company": "Valeris"
+},
+"workday:visa|wd5|Visa:REF091502W": {
+"first_seen": "2026-12-12T02:29Z",
+"title": "Pricing Analyst,  Global Interchange Compliance",
+"company": "Visa"
+},
+"workday:bayer|wd103|Bayer_External_Career_Site:JR10003356-1": {
+"first_seen": "2026-12-12T03:48Z",
+"title": "Business Support Junior Associate",
+"company": "Bayer"
+},
+"workday:gdit|wd5|external_career_site:RQ233671-1": {
+"first_seen": "same posting, other city",
+"title": "Logistics Analyst",
+"company": "General Dynamics Information Technology"
+},
+"workday:haier|wd3|GE_Appliances:REQ-26923-1": {
+"first_seen": "2026-12-12T03:48Z",
+"title": "Commercial Year-Round Co-Op (January 2027 Start)",
+"company": "GE Appliances, a Haier company"
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-210896": {
+"first_seen": "2026-12-12T03:48Z",
+"title": "Court Operations Associate",
+"company": "State of Oregon"
+},
+"workday:trimble|wd1|TrimbleCareers:R52851": {
+"first_seen": "2026-12-12T03:48Z",
+"title": "Revenue Operations Analyst",
+"company": "Trimble Inc."
+},
+"greenhouse:anthropic:5506867008": {
+"first_seen": "2026-12-12T03:48Z",
+"title": "Safeguards Enforcement Analyst, Geo Operations",
+"company": "Anthropic"
+},
+"workday:trimble|wd1|TrimbleCareers:R58593": {
+"first_seen": "same posting, other city",
+"title": "Operations Management Intern",
+"company": "Trimble Inc."
+},
+"workday:trimble|wd1|TrimbleCareers:R58596": {
+"first_seen": "same posting, other city",
+"title": "Operations Management Intern",
+"company": "Trimble Inc."
+},
+"workday:trimble|wd1|TrimbleCareers:R58595-1": {
+"first_seen": "same posting, other city",
+"title": "Operations Management Intern",
+"company": "Trimble Inc."
+},
+"workday:genpt|wd1|careers:0000029427-1": {
+"first_seen": "2026-12-12T04:02Z",
+"title": "Business Analyst - Workday - Global Industrial",
+"company": "Genuine Parts Company"
+},
+"workday:trimble|wd1|TrimbleCareers:R58594": {
+"first_seen": "2026-12-12T04:02Z",
+"title": "Operations Management Intern",
+"company": "Trimble Inc."
+},
+"smartrecruiters:CityOfNewYork:3743990017413496": {
+"first_seen": "2026-12-12T14:46Z",
+"title": "Associate Commissioner of Programs Strategy and Operations",
+"company": "City of New York"
+},
+"workday:generac|wd5|External:JR17507-1": {
+"first_seen": "2026-12-12T14:46Z",
+"title": "Financial Analyst",
+"company": "Generac"
+},
+"workday:jci|wd5|jci:WD30282325-1": {
+"first_seen": "2026-12-12T14:46Z",
+"title": "Inventory Optimization Analyst",
+"company": "Johnson Controls"
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-210862": {
+"first_seen": "2026-12-13T04:43Z",
+"title": "Operations and Policy Analyst 2 (OPA 2) - Two Positions: Portland Harbor Records Coordinator & Records and Policy Analyst",
+"company": "State of Oregon"
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-210934-1": {
+"first_seen": "2026-12-13T04:43Z",
+"title": "Technical Program Specialist 3, Operations & Policy Analyst 3 Job Rotation opportunity for ODOC or OCE employees (Wilsonville)",
+"company": "State of Oregon"
+},
+"workday:carmax|wd1|external:JR-172865-1": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-182314-1": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:ameriprise|wd5|Ameriprise:4818": {
+"first_seen": "same posting, other city",
+"title": "Financial Advisor Associate",
+"company": "Ameriprise Financial"
+},
+"workday:bbinsurance|wd1|Careers:0000002599": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Business Systems Analyst",
+"company": "Brown & Brown"
+},
+"workday:boeing|wd1|external_careers:JR2026530972-1": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Supply Chain Analyst",
+"company": "Boeing"
+},
+"workday:boeing|wd1|external_careers:JR2026522133-1": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Associate Supply Chain Management Analyst",
+"company": "Boeing"
+},
+"workday:carmax|wd1|external:JR-188072": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:gdit|wd5|External_Career_Site:RQ233671-1": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Logistics Analyst",
+"company": "General Dynamics Information Technology"
+},
+"workday:cranecompany|wd5|Careers:JR103094": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Financial Planning Analyst",
+"company": "Crane Company"
+},
+"workday:gentex|wd5|Gentex:REQ026889": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Supply Chain Analyst",
+"company": "Gentex Corporation"
+},
+"workday:gentex|wd5|Gentex:REQ027237": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Financial Reporting and Controls Analyst",
+"company": "Gentex Corporation"
+},
+"workday:ameriprise|wd5|Ameriprise:4784-1": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Business Systems Analyst I",
+"company": "Ameriprise Financial"
+},
+"workday:ameriprise|wd5|Ameriprise:4811": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Financial Advisor Associate",
+"company": "Ameriprise Financial"
+},
+"workday:conagrabrands|wd1|careers_us:Req-041549": {
+"first_seen": "2026-12-14T03:53Z",
+"title": "Associate Financial Analyst, Plant Accounting",
+"company": "Conagra Brands"
+},
+"greenhouse:sparksoftcorporation:5324631007": {
+"first_seen": "2026-12-14T14:49Z",
+"title": "Pricing & Budget Analyst",
+"company": "Sparksoft Corporation"
+},
+"greenhouse:spotandtango:4763263005": {
+"first_seen": "2026-12-14T14:49Z",
+"title": "AI Operations Analyst (CX)",
+"company": "Spot & Tango"
+},
+"ashby:zuru:53b5e6e3-ce4c-4ace-9d91-b85cda7e415d": {
+"first_seen": "same posting, other city",
+"title": "Business Analyst",
+"company": "ZURU"
+},
+"ashby:zuru:35a4eeb0-bdf4-4e8a-94f3-955e214777e1": {
+"first_seen": "in an earlier Excel tracker",
+"title": "Business Analyst",
+"company": "ZURU"
+},
+"greenhouse:amwins:4551933009": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Associate Underwriter - Commercial Lines",
+"company": "Amwins"
+},
+"greenhouse:spacex:8986213002": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Procurement Specialist, Construction",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8986212002": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Procurement Specialist, Infrastructure (Supercomputer)",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8983724002": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Supply Chain Planner, Information Technology",
+"company": "SpaceX"
+},
+"greenhouse:stubhubinc:5060154101": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Strategic Finance Associate",
+"company": "StubHub"
+},
+"smartrecruiters:CityOfNewYork:3743990017448056": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Human Services Procurement Analyst",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017448046": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Infrastructure Procurement Analyst",
+"company": "City of New York"
+},
+"smartrecruiters:NBCUniversal3:744000167051044": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Inventory Control Analyst",
+"company": "NBCUniversal"
+},
+"smartrecruiters:PilotCompany:744000167018919": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Analyst II, Financial Planning and Analysis",
+"company": "Pilot Company"
+},
+"smartrecruiters:RedBull:744000167090869": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "2027 Internship, Summer - RDS Operations",
+"company": "Red Bull"
+},
+"workday:andersen|wd12|andersen_external_career_site:R-9553": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Internal Operations Supervisor",
+"company": "Renewal by Andersen"
+},
+"workday:carmax|wd1|external:JR-175251": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:davita|wd1|dkc_external:R0489555-1": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Financial Analyst",
+"company": "DaVita Kidney Care"
+},
+"workday:davita|wd1|dkc_external:R0488974": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Associate Analyst, Business (ROPS)",
+"company": "DaVita Kidney Care"
+},
+"workday:davita|wd1|dkc_external:R0490105": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Analyst II, Financial (Lab)",
+"company": "DaVita Kidney Care"
+},
+"workday:genpt|wd1|careers:0000038771": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Inventory Stock Associate",
+"company": "Genuine Parts Company"
+},
+"workday:lambweston|wd1|Lamb_External:Req-272294": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Inventory Planning Intern",
+"company": "Lamb Weston"
+},
+"workday:salesforce|wd12|external_career_site:JR368698": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "GTM Strategy and Operations Associate Analyst",
+"company": "Salesforce"
+},
+"workday:vfc|wd5|vfc_careers:R-20261021-0036-1": {
+"first_seen": "in an earlier Excel tracker",
+"title": "Altra: Analyst, FP&A",
+"company": "VF Corporation"
+},
+"workday:xenergy|wd5|x-energyus:R100972": {
+"first_seen": "2026-12-15T14:42Z",
+"title": "Associate II, Commercial Strategy",
+"company": "X-energy"
+},
+"workday:genpt|wd1|careers:0000038070": {
+"first_seen": "same posting, other city",
+"title": "Inventory Stock Associate",
+"company": "Genuine Parts Company"
+},
+"workday:genpt|wd1|careers:0000028407": {
+"first_seen": "same posting, other city",
+"title": "Inventory Stock Associate",
+"company": "Genuine Parts Company"
+},
+"greenhouse:curaleaf:8986702002": {
+"first_seen": "same posting, other city",
+"title": "Logistics Coordinator",
+"company": "Curaleaf "
+},
+"workday:broadridge|wd5|careers:JR1087989": {
+"first_seen": "2026-12-15T15:19Z",
+"title": "Financial Analyst, Sales Compensation & Analytics (Hybrid)",
+"company": "Broadridge"
+},
+"workday:centene|wd5|Centene_External:1679919-1": {
+"first_seen": "2026-12-15T15:19Z",
+"title": "Business Analyst II",
+"company": "Centene Corporation"
+},
+"workday:gdit|wd5|external_career_site:RQ232178-1": {
+"first_seen": "2026-12-15T15:19Z",
+"title": "Program Analyst Financial",
+"company": "General Dynamics Information Technology"
+},
+"workday:interpublic|wd5|OMC:R20259-1": {
+"first_seen": "2026-12-15T15:19Z",
+"title": "Associate, Integrated Media Planning",
+"company": "Omnicom Media"
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-211104": {
+"first_seen": "2026-12-15T15:19Z",
+"title": "*Business Analyst (Operations & Policy Analyst 2)",
+"company": "State of Oregon"
+},
+"workday:wintrust|wd1|Search:262332": {
+"first_seen": "2026-12-15T15:19Z",
+"title": "Strategy Business Analyst - WLF",
+"company": "Wintrust Financial Corporation"
+},
+"workday:agoc|wd5|external:R-2665": {
+"first_seen": "2026-12-15T15:30Z",
+"title": "Purchasing Specialist",
+"company": "Armstrong Group"
+},
+"workday:analogdevices|wd1|external:R268687": {
+"first_seen": "2026-12-15T15:30Z",
+"title": "Government Pricing Analyst",
+"company": "Analog Devices"
+},
+"workday:curtisswright|wd1|CW_External_Career_Site:JR13690": {
+"first_seen": "2026-12-15T15:30Z",
+"title": "Material/Production Planner",
+"company": "Curtiss-Wright Corporation"
+},
+"workday:dtna|wd5|DTNA_external:DT-21103-1": {
+"first_seen": "2026-12-15T15:30Z",
+"title": "Aftermarket Procurement Intern",
+"company": "Daimler Truck North America"
+},
+"workday:lumaenergy|wd1|lumacareers:JR106615-1": {
+"first_seen": "2026-12-15T15:30Z",
+"title": "Associate Advisor, Revenue Protection",
+"company": "LUMA Energy"
+},
+"workday:cranecompany|wd5|Careers:JR102693": {
+"first_seen": "2026-12-15T15:30Z",
+"title": "Production Planner I/II - Brake Control Unit",
+"company": "Crane Company"
+},
+"greenhouse:curaleaf:8987176002": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Logistics Coordinator",
+"company": "Curaleaf "
+},
+"smartrecruiters:RedBull:744000167248279": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Distribution Analyst",
+"company": "Red Bull"
+},
+"workday:cbrlgroup|wd503|CrackerBarrelExternal:JR20436": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Food Cost Analyst",
+"company": "Cracker Barrel"
+},
+"workday:centene|wd5|Centene_External:1679744-1": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Business Analyst II",
+"company": "Centene Corporation"
+},
+"workday:centene|wd5|Centene_External:1680026": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Business Technical Analyst",
+"company": "Centene Corporation"
+},
+"workday:centene|wd5|Centene_External:1672445": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Population Health Business Analyst",
+"company": "Centene Corporation"
+},
+"workday:davita|wd1|dkc_external:R0490033": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Hospital Services Strategy and Operations Analyst",
+"company": "DaVita Kidney Care"
+},
+"workday:dtna|wd5|DTNA_external:DT-21054": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
+"company": "Daimler Truck North America"
+},
+"workday:haier|wd3|GE_Appliances:REQ-27565": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Business Analyst, P2P/Oracle Finance",
+"company": "GE Appliances, a Haier company"
+},
+"workday:jci|wd5|jci:WD30285948-1": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Financial Analyst",
+"company": "Johnson Controls"
+},
+"workday:mcw|wd503|externalcareers:JR104216": {
+"first_seen": "in an earlier Excel tracker",
+"title": "Financial Analyst - Financial Operations",
+"company": "Medical College of Wisconsin"
+},
+"workday:mpc|wd1|mpccareers:00025690": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Corporate Strategy Support Business Analyst",
+"company": "Marathon Petroleum Corporation"
+},
+"workday:mydpr|wd5|11212017:JR-18629": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "CEPP Procurement Specialist",
+"company": "DPR Construction"
+},
+"workday:sentryinsurance|wd1|sentrycareers:JR-143419": {
+"first_seen": "2026-12-15T20:06Z",
+"title": "Financial Analyst-Statutory Reporting",
+"company": "Sentry"
+}
+}

@@ -1213,5 +1213,40 @@
 "first_seen": "2026-12-17T01:27Z",
 "title": "Transportation Associate - Logistics (Corporate 412 West)",
 "company": "Tyson Foods"
+},
+"workday:davita|wd1|dkc_external:R0486765": {
+"first_seen": "same posting, other city",
+"title": "Business Analyst - Revenue Operations",
+"company": "DaVita Kidney Care"
+},
+"greenhouse:andurilindustries:5243376007": {
+"first_seen": "2026-12-17T17:14Z",
+"title": "Operations Analyst, Quality Control",
+"company": "Anduril Industries"
+},
+"smartrecruiters:CityOfNewYork:3743990017504161": {
+"first_seen": "2026-12-17T17:14Z",
+"title": "Procurement Analyst",
+"company": "City of New York"
+},
+"workday:davita|wd1|dkc_external:R0490300": {
+"first_seen": "2026-12-17T17:14Z",
+"title": "Business Analyst, Revenue Operations",
+"company": "DaVita Kidney Care"
+},
+"workday:haier|wd3|GE_Appliances:REQ-27345": {
+"first_seen": "2026-12-17T17:14Z",
+"title": "Finance Internship (Summer 2027)",
+"company": "GE Appliances, a Haier company"
+},
+"workday:mcw|wd503|externalcareers:JR104558": {
+"first_seen": "2026-12-17T17:14Z",
+"title": "Sourcing Specialist I - Financial Operations",
+"company": "Medical College of Wisconsin"
+},
+"workday:treehouse|wd1|TreeHouseCareers:R31406": {
+"first_seen": "2026-12-17T17:14Z",
+"title": "Material Planner",
+"company": "TreeHouse Foods"
 }
 }

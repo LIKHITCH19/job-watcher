@@ -1,0 +1,20 @@
+{
+"successfactors:jobs.paracel.com.py": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-17T08:28Z",
+"fails_in_row": 1
+},
+"paylocity:cdb8741d-cd4b-44ff-bb65-a01df4df2a36": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:28Z",
+"fails_in_row": 0
+},
+"oraclecloud:ertd.fa.us2.oraclecloud.com/CX_1001": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:28Z",
+"fails_in_row": 0
+}
+}

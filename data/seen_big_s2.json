@@ -338,5 +338,40 @@
 "first_seen": "2026-12-17T08:10Z",
 "title": "Finance & Accounting Business Analyst",
 "company": "IMEG"
+},
+"greenhouse:appian:8498199": {
+"first_seen": "same posting, other city",
+"title": "Sales Operations Analyst",
+"company": "Appian Corporation "
+},
+"greenhouse:appian:8498173": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Sales Operations Analyst",
+"company": "Appian Corporation "
+},
+"workday:dinebrands|wd503|dinecareers:JR2342": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Financial Reporting Analyst",
+"company": "dinebrands"
+},
+"workday:jabil|wd5|jabil_careers:J2475681": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Inventory Analyst",
+"company": "jabil"
+},
+"workday:micron|wd1|external:JR112110-1": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Identity Strategy and Governance Analyst",
+"company": "micron"
+},
+"workday:childrensnational|wd108|CN_Careers:R-003203": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Financial Analyst II Grants",
+"company": "Children's National"
+},
+"workday:saabgroup|wd116|Saab_careers:48461": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Strategic Market & Competitive Intelligence Analyst",
+"company": "Saab"
 }
 }

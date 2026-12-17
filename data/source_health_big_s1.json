@@ -1,116 +1,188 @@
 {
-"greenhouse:bestpass": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-16T19:53Z",
-"fails_in_row": 0
-},
 "greenhouse:cooksys": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:corcepttherapeutics": {
 "status": "ok",
 "matches": 3,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"greenhouse:dlhcorporation": {
+"greenhouse:crfamilyofcompanies": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:greenpointtechnologies": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"greenhouse:sharkninjaoperatingllc": {
+"greenhouse:spyretherapeutics": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-16T19:53Z",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:tegnainc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
-"fails_in_row": 0
-},
-"greenhouse:weee": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:yieldmo": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "lever:deltasands": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"ashby:industrious": {
+"lever:torchdental": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"ashby:hims-and-hers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "ashby:lambda": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "workday:anglefinance|wd105|angle_auto_career_opportunities": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "workday:beautyhealth|wd12|beautyhealthcareer": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"workday:clark|wd503|clarkexternal": {
+"greenhouse:alchemer": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"workday:crowe|wd12|external_careers": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-16T19:53Z",
-"fails_in_row": 0
+"greenhouse:blueshift": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
 },
-"workday:discoverylandco|wd5|dlc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-16T19:53Z",
-"fails_in_row": 0
+"greenhouse:edgeengineeringandscience": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
 },
-"workday:ghr|wd1|lateral-us": {
+"greenhouse:hankooktireamericacorp": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"greenhouse:inorsa": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"greenhouse:interstates": {
 "status": "ok",
 "matches": 4,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"workday:tdwilliamson|wd1|tdwcareers": {
+"greenhouse:truelayer": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"lever:celerocommerce": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"lever:echtra": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"lever:epm": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:Cedar": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:context": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:nylon": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:thirdlaw": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:trychroma": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"smartrecruiters:Konecranes": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"workday:aah|wd115|External": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"workday:genmills|wd1|GMI_External_Careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:manychat": {

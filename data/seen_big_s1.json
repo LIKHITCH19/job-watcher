@@ -293,5 +293,65 @@
 "first_seen": "2026-12-16T19:53Z",
 "title": "Strategic Planning Analyst",
 "company": "tdwilliamson"
+},
+"greenhouse:interstates:4554063009": {
+"first_seen": "same posting, other city",
+"title": "Supply Chain Coordinator",
+"company": "Interstates"
+},
+"greenhouse:interstates:4554163009": {
+"first_seen": "same posting, other city",
+"title": "Supply Chain Coordinator",
+"company": "Interstates"
+},
+"greenhouse:interstates:4554172009": {
+"first_seen": "same posting, other city",
+"title": "Supply Chain Coordinator",
+"company": "Interstates"
+},
+"greenhouse:crfamilyofcompanies:8237332003": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Pricing Analyst",
+"company": "The Copper River Family of Companies"
+},
+"greenhouse:spyretherapeutics:5508862008": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Translational Sample Operations Associate",
+"company": "Spyre Therapeutics"
+},
+"lever:torchdental:ad789ce5-1033-42bb-947a-c47394b9e08f": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Strategy and Operations Associate",
+"company": "torchdental"
+},
+"ashby:hims-and-hers:6f36b83d-5941-46ec-8eb4-67dc0cf42ffc": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Operations Planner, Demand Planning",
+"company": "hims-and-hers"
+},
+"greenhouse:alchemer:8487705": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Sales Operations Analyst",
+"company": "Alchemer"
+},
+"greenhouse:interstates:4554205009": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Supply Chain Coordinator",
+"company": "Interstates"
+},
+"smartrecruiters:Konecranes:744000167533769": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Production Planner - Watertown, WI",
+"company": "Konecranes"
+},
+"workday:aah|wd115|External:R290038": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Business Analyst, Strategic Analytics",
+"company": "Advocate Health"
+},
+"workday:genmills|wd1|GMI_External_Careers:10131596-1": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Inventory Analyst",
+"company": "General Mills"
 }
 }

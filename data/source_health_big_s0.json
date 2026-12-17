@@ -2,97 +2,169 @@
 "greenhouse:godaddy": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:hebrewpublic": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:lightfeatheriollc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:quisitivejobs": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"greenhouse:smxtech": {
+"greenhouse:tyreeanddangelo": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"lever:sfgiants": {
+"lever:dadavidson": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "workday:abbott|wd5|abbottcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"workday:alterra|wd1|mammothmountain": {
+"workday:dtna|wd5|dtna_affiliate": {
 "status": "ok",
-"matches": 1,
-"checked": "2026-12-16T19:53Z",
-"fails_in_row": 0
-},
-"workday:amfam|wd1|careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-16T19:53Z",
-"fails_in_row": 0
-},
-"workday:asu|wd1|asustaffcareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-16T19:53Z",
+"matches": 2,
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "workday:huntington|wd12|hnbcareers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-16T19:53Z",
-"fails_in_row": 0
-},
-"workday:nyuhs|wd12|nyuhscareers1": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "workday:procore|wd12|procore_external_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"workday:starfish|wd501|careers": {
+"greenhouse:amca": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"greenhouse:loopycases": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"greenhouse:neosecurityinc": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"greenhouse:octant-labs": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"lever:aogarciaagency": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-16T19:53Z",
+"matches": 18,
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"workday:syneoshealth|wd12|syneos_health_external_site": {
+"lever:expansia": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"lever:quixel": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"lever:runlaminar": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
-"workday:yearup|wd503|yearup": {
+"ashby:linkt": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:omadaai": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:parasail": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-16T19:53Z",
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"ashby:tolken": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:tribalhealthconnections": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 1
+},
+"ashby:xnrgy-climate-systems": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"smartrecruiters:BEUMERGroup1": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"smartrecruiters:endava": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"smartrecruiters:Eurofins": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
+"fails_in_row": 0
+},
+"workday:freight|wd108|FXF_External_Career_Site": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:10Z",
 "fails_in_row": 0
 },
 "greenhouse:workboard": {

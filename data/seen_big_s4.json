@@ -305,7 +305,7 @@
 "company": "Accenture Federal Services"
 },
 "greenhouse:clearwayjobs:5327910007": {
-"first_seen": "2026-12-16T03:01Z",
+"first_seen": "same posting, other city",
 "title": "Analyst, Resource Planning & Grid Integration",
 "company": "Clearway Energy"
 },
@@ -483,5 +483,75 @@
 "first_seen": "2026-12-17T16:28Z",
 "title": "Intern- Operations and Energy Management System",
 "company": "Vermont Electric Power Company"
+},
+"greenhouse:accenturefederalservices:4737279006": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "ServiceNow Business Analyst",
+"company": "Accenture Federal Services"
+},
+"greenhouse:chicory:6292403004": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Advertising Campaign Operations Associate",
+"company": "Chicory "
+},
+"greenhouse:stripe:8325189": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Finance & Strategy Analyst Rotational Program",
+"company": "Stripe"
+},
+"greenhouse:stripe:8496305": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Finance & Strategy Intern",
+"company": "Stripe"
+},
+"greenhouse:veterinaryemergencygroupst:6284170004": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Summer Business Intern",
+"company": "Veterinary Emergency Group (VEG)"
+},
+"ashby:eliseai:a9f880a6-6dfd-4e12-91a4-87ae2d491285": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Revenue Operations Associate",
+"company": "eliseai"
+},
+"ashby:jump-app:9cfff883-cab8-45c0-9a73-fcec4141c22a": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Billing Operations Analyst",
+"company": "jump-app"
+},
+"workday:clearesult|wd1|clearesult_external_careers:R0018435": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Program Analyst",
+"company": "clearesult"
+},
+"workday:openlane|wd115|openlane_careers:R-255479": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Revenue Operations Analyst - Independent",
+"company": "openlane"
+},
+"workday:pattersoncompanies|wd501|pdco:R112061": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Pricing & Costing Analyst",
+"company": "pattersoncompanies"
+},
+"greenhouse:boldin:4559238009": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Operations Investment Specialist: Client Services Associate",
+"company": "Boldin"
+},
+"greenhouse:uberfreight:5503865008": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Logistics Specialist II",
+"company": "Uber Freight"
+},
+"smartrecruiters:expeditors:744000167744209": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Logistics Coordinator - Customs Brokerage",
+"company": "Expeditors"
+},
+"smartrecruiters:NorthwesternMedicine:744000167761804": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Business Analyst Associate",
+"company": "Northwestern Memorial Healthcare"
 }
 }

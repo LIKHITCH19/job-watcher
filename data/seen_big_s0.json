@@ -413,5 +413,70 @@
 "first_seen": "2026-12-17T08:10Z",
 "title": "Assoc Analyst-Revenue Quality",
 "company": "FedEx Freight"
+},
+"lever:aogarciaagency:73f0010f-608d-4ebf-8834-fbe59cabbe54": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:ce3200dd-81a2-4bb1-8974-91b56bd47b06": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:b53a6f74-59fe-47fd-9e3c-c9644ccbb5f4": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:fc347796-bce8-44fa-b180-fe4d39c69022": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:add8a5af-a269-43f2-992d-5b79ba93d4ff": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:b381ca83-380d-43c1-921b-86583a80d376": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:b6b4675c-3f26-4b01-ba4b-e4952138474d": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:106ba354-21c2-48eb-958d-68e11cd7fafb": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:19077b9d-23fc-4cf8-9f19-84a3a83acae6": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"workday:nc|wd108|nc_careers:JR-130773": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "IT Business Analyst II",
+"company": "nc"
+},
+"greenhouse:cyclicmaterialsinc:4470881009": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Operations Intern - Metallurgy Hub500",
+"company": "Cyclic Materials Inc."
+},
+"greenhouse:obracapitalinc:4528536009": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "2027 Summer Analyst, Operations",
+"company": "Obra Capital, Inc"
+},
+"workday:freight|wd108|FXF_External_Career_Site:RC6513": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Analyst-Revenue Quality",
+"company": "FedEx Freight"
 }
 }

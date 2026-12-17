@@ -1,1 +1,2 @@
 {"run_at": "2026-12-17T08:31Z", "sweep": "big 6 of 8", "companies": 2203, "boards_read": 2076, "feeds_ok": 14, "matches": 19, "new": 19, "flagged_sources": []}
+{"run_at": "2026-12-17T18:04Z", "sweep": "big 6 of 8", "companies": 2202, "boards_read": 2058, "feeds_ok": 18, "matches": 23, "new": 4, "flagged_sources": ["successfactors:careers.acg-world.com", "paylocity:b4b3329b-31f8-47c4-a71d-fd3eb9aba67d", "paylocity:174aac10-2bd9-46d5-8e65-6c908166d57a", "workable:tehora", "paylocity:d4fba02f-6358-4f78-ad96-4d83829c47e2"]}

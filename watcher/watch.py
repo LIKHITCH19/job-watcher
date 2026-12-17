@@ -370,6 +370,255 @@ def workday(c, cutoff_days):
     return out
 
 
+# ---- More employer systems (12/17/2026). Request shapes follow the open-source career-ops providers (MIT,
+# github.com/santifer/career-ops): public, no sign-in endpoints of each employer's own career site, one board at a time.
+BROWSER_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+
+
+def fetch(url, data=None, headers=None, tries=2, want="json"):
+    """GET or POST. want: json | text | (text, final_url) when want == 'page'. 404/410/400 are raised at once."""
+    h = {"User-Agent": BROWSER_UA, "Accept": "application/json" if want == "json" else "text/html,*/*", "Accept-Language": "en-US"}
+    if data is not None:
+        h["Content-Type"] = "application/json"
+    h.update(headers or {})
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, data=json.dumps(data).encode() if data is not None else None, headers=h)
+            with urllib.request.urlopen(req, timeout=15) as r:
+                body = r.read(6_000_000).decode("utf-8", "replace")
+                if want == "json":
+                    return json.loads(body)
+                return (body, r.geturl()) if want == "page" else body
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410, 400):
+                raise
+            time.sleep(2 * (i + 1))
+        except Exception:
+            time.sleep(2 * (i + 1))
+    raise RuntimeError("failed after retries")
+
+
+def _gone(url):
+    raise urllib.error.HTTPError(url, 404, "board not found", None, None)
+
+
+def _ld(page):
+    """(datePosted YYYY-MM-DD or '', description text) from a job page's JSON-LD or meta tags."""
+    posted, desc = "", ""
+    m = re.search(r'"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})', page) or re.search(r'itemprop="datePosted"[^>]*content="(\d{4}-\d{2}-\d{2})', page) \
+        or re.search(r'content="(\d{4}-\d{2}-\d{2})[^"]*"[^>]*itemprop="datePosted"', page)
+    if m:
+        posted = m.group(1)
+    for blob in re.findall(r'<script[^>]*application/ld\+json[^>]*>([\s\S]*?)</script>', page):
+        try:
+            j = json.loads(blob)
+        except Exception:
+            continue
+        for x in (j if isinstance(j, list) else [j]):
+            if isinstance(x, dict) and x.get("description"):
+                desc = text_of(html.unescape(str(x["description"])))
+                posted = posted or str(x.get("datePosted") or "")[:10]
+    if not desc:
+        m = re.search(r'itemprop="description"[^>]*>([\s\S]{200,40000}?)</(?:span|div|section)>\s*</', page)
+        desc = text_of(m.group(1)) if m else ""
+    return posted, desc[:20000]
+
+
+def workable(c, cutoff):
+    j = fetch(f"https://apply.workable.com/api/v1/widget/accounts/{c['id']}?details=true")
+    out, done = [], set()
+    for x in j.get("jobs") or []:
+        t, pub = x.get("title"), str(x.get("published_on") or "")[:10]
+        country = str(x.get("country") or "")
+        loc = ", ".join(filter(None, [x.get("city"), x.get("state"), country, "Remote" if x.get("telecommuting") else ""]))
+        code = x.get("shortcode") or x.get("shortlink") or x.get("url")
+        if code in done or not title_ok(t) or (pub and pub < cutoff):
+            continue
+        if country and country.lower() not in ("united states", "usa", "us", "united states of america"):
+            continue
+        if not country and not us_ok(loc):
+            continue
+        done.add(code)
+        out.append(job("workable", c, t, loc, pub, x.get("url") or x.get("shortlink"), x.get("shortcode"), text_of(x.get("description") or "")))
+    return out
+
+
+_ORA_FACETS = "LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS"
+
+
+def oraclecloud(c, cutoff):
+    host, site = c["id"].split("/", 1)
+    base = f"https://{host}/hcmRestApi/resources/latest"
+    out = []
+    for offset in (0, 200):
+        url = (f"{base}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.secondaryLocations"
+               f"&finder=findReqs;siteNumber={site},facetsList={_ORA_FACETS},limit=200,sortBy=POSTING_DATES_DESC,offset={offset}&limit=200&offset={offset}")
+        items = (fetch(url).get("items") or [{}])
+        rows = (items[0] or {}).get("requisitionList") or []
+        old = False
+        for x in rows:
+            t, pub, loc = x.get("Title"), str(x.get("PostedDate") or "")[:10], str(x.get("PrimaryLocation") or "")
+            if pub and pub < cutoff:
+                old = True
+                continue
+            if not title_ok(t) or not us_ok(loc):
+                continue
+            rid = str(x.get("Id"))
+            desc = text_of(html.unescape(str(x.get("ShortDescriptionStr") or "")))
+            try:
+                d = fetch(f'{base}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22{rid}%22,siteNumber={site}')
+                it = (d.get("items") or [{}])[0]
+                full = "\n\n".join(text_of(html.unescape(str(it.get(k) or ""))) for k in
+                                   ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr", "CorporateDescriptionStr"))
+                desc = full.strip() or desc
+            except Exception:
+                pass
+            out.append(job("oraclecloud", c, t, loc, pub, f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}", rid, desc))
+        if old or len(rows) < 200:
+            break
+    return out
+
+
+def paylocity(c, cutoff):
+    url = f"https://recruiting.paylocity.com/Recruiting/Jobs/All/{c['id']}"
+    page, final = fetch(url, want="page")
+    if "JobNotFound" in final:
+        _gone(url)
+    m = re.search(r"window\.pageData\s*=\s*(\{[\s\S]*?\});\s*</script>", page)
+    if not m:
+        raise RuntimeError("no pageData")
+    out = []
+    for x in json.loads(m.group(1)).get("Jobs") or []:
+        if not isinstance(x, dict) or x.get("IsInternal") is True:
+            continue
+        t, pub = x.get("JobTitle"), str(x.get("PublishedDate") or "")[:10]
+        L = x.get("JobLocation") or {}
+        loc = str(x.get("LocationName") or "") or ", ".join(filter(None, [L.get("City"), L.get("State")]))
+        if L.get("State") and str(L.get("State")) not in loc:
+            loc = f"{loc}, {L.get('State')}"
+        if not title_ok(t) or (pub and pub < cutoff) or not pub or not us_ok(loc):
+            continue
+        ju = f"https://recruiting.paylocity.com/Recruiting/Jobs/Details/{x.get('JobId')}"
+        try:
+            _, desc = _ld(fetch(ju, want="text"))
+        except Exception:
+            desc = ""
+        out.append(job("paylocity", c, t, loc, pub, ju, x.get("JobId"), desc))
+    return out
+
+
+def jazzhr(c, cutoff):
+    base = f"https://{c['id']}.applytojob.com"
+    page = fetch(base + "/apply", want="text")
+    out, done = [], set()
+    for m in re.finditer(r'<a[^>]+href="(https?://[^"]*applytojob\.com/apply/([A-Za-z0-9]+)/[^"]*)"[^>]*>([\s\S]*?)</a>([\s\S]{0,400})', page):
+        ju, jid, t, tail = m.group(1), m.group(2), text_of(m.group(3)).strip(), m.group(4)
+        if jid in done or not title_ok(t):
+            continue
+        done.add(jid)
+        lm = re.search(r'fa-map-marker[^>]*></i>\s*([^<]{2,80})<', tail)
+        loc = html.unescape(lm.group(1)).strip() if lm else ""
+        if loc and not us_ok(loc):
+            continue
+        try:
+            pub, desc = _ld(fetch(ju, want="text"))
+        except Exception:
+            continue
+        if not pub or pub < cutoff:   # no date on the page = cannot prove it is fresh, so it is not queued
+            continue
+        out.append(job("jazzhr", c, t, loc, pub, ju, jid, desc))
+        if len(out) >= 15:
+            break
+    return out
+
+
+def adp_myjobs(c, cutoff):
+    api = "https://myjobs.adp.com/public/staffing/v1"
+    org = str(fetch(f"{api}/career-site/{c['id']}").get("orgoid") or "").strip()
+    if not org:
+        raise RuntimeError("no orgoid")
+    h = {"orgoid": org}
+    j = fetch(f"{api}/job-requisitions?rb=CareerSite&$top=200&$skip=0", headers=h)
+    out = []
+    for x in j.get("jobRequisitions") or []:
+        t = x.get("jobTitle") or x.get("publishedJobTitle") or x.get("requisitionTitle")
+        rid = str(x.get("reqId") or "")
+        places = []
+        for w in x.get("workLocations") or x.get("requisitionLocations") or []:
+            a = (w or {}).get("address") or w or {}
+            sub = a.get("countrySubdivisionLevel1") or {}
+            places.append(", ".join(filter(None, [str(a.get("cityName") or ""), str(sub.get("codeValue") or sub.get("shortName") or "") if isinstance(sub, dict) else str(sub)])))
+        loc = " | ".join(p for p in places if p)
+        if not rid or not title_ok(t) or (loc and not us_ok(places[0])):
+            continue
+        try:
+            d = (fetch(f"{api}/job-requisitions/{rid}?rb=CareerSite&lang=en_US", headers=h).get("jobRequisitions") or [{}])[0]
+        except Exception:
+            continue
+        pub = str(d.get("postingDate") or x.get("postingDate") or "")[:10]
+        if not pub or pub < cutoff:
+            continue
+        out.append(job("adp-myjobs", c, t, loc, pub, f"https://myjobs.adp.com/{c['id']}/cx/job-details?reqId={rid}", rid, text_of(str(d.get("jobDescription") or ""))))
+        if len(out) >= 15:
+            break
+    return out
+
+
+def successfactors(c, cutoff):
+    origin = f"https://{c['id']}"
+    out, done = [], set()
+    try:   # newer sites: JSON search, newest first, carries the start date
+        for kw in ("analyst", "planner"):
+            j = fetch(f"{origin}/services/recruiting/v1/jobs", data={"keywords": kw, "locale": "en_US", "location": "", "pageNumber": 0, "sortBy": "recent"})
+            for r in j.get("jobSearchResult") or []:
+                x = (r or {}).get("response") or {}
+                t, jid = x.get("unifiedStandardTitle") or x.get("title"), str(x.get("id") or "")
+                m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{2,4})", str(x.get("unifiedStandardStart") or ""))
+                pub = f"{int(m.group(3)) % 100 + 2000:04d}-{int(m.group(1)):02d}-{int(m.group(2)):02d}" if m else ""
+                locs = x.get("jobLocationShort") or []
+                loc = " | ".join(html.unescape(str(v)) for v in locs) if isinstance(locs, list) else str(locs)
+                if not jid or jid in done or not title_ok(t) or not pub or pub < cutoff or not us_ok(loc.split(" | ")[0]):
+                    continue
+                done.add(jid)
+                slug = re.sub(r"[^A-Za-z0-9-]+", "-", str(x.get("unifiedUrlTitle") or x.get("urlTitle") or "job")).strip("-") or "job"
+                ju = f"{origin}/job/{slug}/{jid}-en_US"
+                try:
+                    _, desc = _ld(fetch(ju, want="text"))
+                except Exception:
+                    desc = ""
+                out.append(job("successfactors", c, t, loc, pub, ju, jid, desc))
+        if out:
+            return out
+    except urllib.error.HTTPError as e:
+        if e.code not in (404, 400):
+            raise
+    except Exception:
+        pass
+    # older sites: an HTML list with no dates; a posting is queued only if its own page states a posting date
+    page = fetch(f"{origin}/tile-search-results/?q=analyst&sortColumn=referencedate&sortDirection=desc&startrow=0", want="text")
+    for block in re.findall(r'<li class="job-tile job-id-\d+\b[\s\S]*?</li>', page)[:40]:
+        um, tm = re.search(r'data-url="([^"]+)"', block), re.search(r'class="jobTitle-link[^"]*"[^>]*>([\s\S]*?)</a>', block)
+        if not um or not tm:
+            continue
+        t, ju = text_of(tm.group(1)).strip(), origin + html.unescape(um.group(1))
+        if ju in done or not title_ok(t):
+            continue
+        done.add(ju)
+        try:
+            dp = fetch(ju, want="text")
+        except Exception:
+            continue
+        pub, desc = _ld(dp)
+        lm = re.search(r'itemprop="(?:jobLocation|addressLocality)"[^>]*content="([^"]+)"', dp) or re.search(r'class="jobGeoLocation"[^>]*>([^<]+)<', dp)
+        loc = html.unescape(lm.group(1)).strip() if lm else ""
+        if not pub or pub < cutoff or not us_ok(loc):
+            continue
+        out.append(job("successfactors", c, t, loc, pub, ju, ju.rstrip("/").split("/")[-1], desc))
+        if len(out) >= 10:
+            break
+    return out
+
+
 def refill():
     """Fill in missing Workday descriptions in every queue file (slowly, one at a time)."""
     if ON_GITHUB:
@@ -412,6 +661,7 @@ def main():
     ap.add_argument("--days", type=int, default=3)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--big", action="store_true", help="wide sweep over watchlist_big.json (once a day)")
+    ap.add_argument("--list", default="big", help="which wide list: big (watchlist_big.json) or more (watchlist_more.json)")
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
     a = ap.parse_args()
@@ -421,16 +671,16 @@ def main():
         return refill()
     now = dt.datetime.utcnow()
     cutoff = iso(now - dt.timedelta(days=a.days))
-    wl = json.load(open(os.path.join(ROOT, "watchlist_big.json" if a.big else "watchlist.json")))["companies"]
+    wl = json.load(open(os.path.join(ROOT, f"watchlist_{a.list}.json" if a.big else "watchlist.json")))["companies"]
     if a.shards > 1:
         wl = wl[a.shard::a.shards]
     if a.limit:
         wl = wl[: a.limit]
-    tag = f"_big_s{a.shard}" if a.big else ""
+    tag = f"_{a.list}_s{a.shard}" if a.big else ""
     dead = {}
     if a.big:  # boards that answered "not found" before are gone; skip them and carry the record forward
         import glob
-        for f in glob.glob(os.path.join(ROOT, "data", "source_health_big_s*.json")):
+        for f in glob.glob(os.path.join(ROOT, "data", f"source_health_{a.list}_s*.json")):
             for k, v in json.load(open(f)).items():
                 if v.get("status", "").startswith(("http 404", "http 410")):
                     dead[k] = v
@@ -448,7 +698,9 @@ def main():
     found = []
 
     def run(c):
-        f = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters}.get(c["ats"])
+        f = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters,
+             "workable": workable, "oraclecloud": oraclecloud, "paylocity": paylocity, "jazzhr": jazzhr,
+             "adp-myjobs": adp_myjobs, "successfactors": successfactors}.get(c["ats"])
         try:
             res = workday(c, a.days) if c["ats"] == "workday" else f(c, cutoff)
             return c, res, "ok"

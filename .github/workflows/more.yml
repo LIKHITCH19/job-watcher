@@ -1,0 +1,44 @@
+name: More employer systems (Oracle, Workable, ADP, SuccessFactors, JazzHR, Paylocity)
+
+on:
+  schedule:
+    - cron: "41 12,18 * * *"   # 6:41 AM and 12:41 PM Central
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days to look back"
+        required: false
+        default: "2"
+      limit:
+        description: "Boards per part (0 = all)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sweep one quarter of the list
+        run: timeout 30m python3 watcher/watch.py --big --list more --shard ${{ matrix.shard }} --shards 4 --days "${{ github.event.inputs.days || '2' }}" --limit "${{ github.event.inputs.limit || '0' }}"
+      - name: Commit this part
+        if: always()
+        run: |
+          git config user.name "job-agent-watcher"
+          git config user.email "job-agent-watcher@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "More systems part ${{ matrix.shard }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 10 + 5)); done

@@ -785,7 +785,7 @@
 "company": "Renewal by Andersen"
 },
 "workday:carmax|wd1|external:JR-175251": {
-"first_seen": "2026-12-15T14:42Z",
+"first_seen": "same posting, other city",
 "title": "Business Operations Associate",
 "company": "CarMax"
 },
@@ -1248,5 +1248,85 @@
 "first_seen": "2026-12-17T17:14Z",
 "title": "Material Planner",
 "company": "TreeHouse Foods"
+},
+"workday:carmax|wd1|external:JR-185529": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-191458": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-186367-1": {
+"first_seen": "same posting, other city",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"greenhouse:amwins:4435095009": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Finance Operations Specialist",
+"company": "Amwins"
+},
+"smartrecruiters:NBCUniversal3:744000167742022": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Inventory Control Analyst",
+"company": "NBCUniversal"
+},
+"workday:bbinsurance|wd1|Careers:0000004289-2": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Financial Analyst",
+"company": "Brown & Brown"
+},
+"workday:carmax|wd1|external:JR-149020": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Business Operations Associate - Full Time",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-188006-1": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-179207": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Supply Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-185027": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Business Analyst Intern - Richmond, VA",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-191656": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Full-Time Business Operations Associate",
+"company": "CarMax"
+},
+"workday:dtna|wd5|DTNA_external:DT-20982-2": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Pricing Strategy and Planning Analyst II",
+"company": "Daimler Truck North America"
+},
+"workday:dtna|wd5|DTNA_external:DT-20190-2": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Treasury Financial Specialist",
+"company": "Daimler Truck North America"
+},
+"workday:healthcare|wd1|Search:R01135658": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "FP&A Analyst",
+"company": "Solventum"
+},
+"workday:plantemoran|wd1|pmexternalcareers:JR-03478": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Internal Accounting Operations Coordinator - Mumbai",
+"company": "Plante Moran"
+},
+"workday:primetherapeutics|wd1|PrimeTherapeuticsCareers:R-17225": {
+"first_seen": "2026-12-17T21:17Z",
+"title": "Pricing Analyst - MAC - Remote",
+"company": "Prime Therapeutics"
 }
 }

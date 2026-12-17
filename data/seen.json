@@ -905,7 +905,7 @@
 "company": "Crane Company"
 },
 "greenhouse:curaleaf:8987176002": {
-"first_seen": "2026-12-15T20:06Z",
+"first_seen": "same posting, other city",
 "title": "Logistics Coordinator",
 "company": "Curaleaf "
 },
@@ -1138,5 +1138,80 @@
 "first_seen": "2026-12-16T20:19Z",
 "title": "Summer 2027 Intern - Finance Operations Associate",
 "company": "Salesforce"
+},
+"workday:bayer|wd103|Bayer_External_Career_Site:JR10003909": {
+"first_seen": "same posting, other city",
+"title": "Operations Associate II",
+"company": "Bayer"
+},
+"greenhouse:andurilindustries:5329475007": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Strategic Supply Chain, Business Operations",
+"company": "Anduril Industries"
+},
+"smartrecruiters:RedBull:744000167524060": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "2027 Internship, Summer - Control Room Operations",
+"company": "Red Bull"
+},
+"smartrecruiters:RedBull:744000167524519": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "2027 Internship, Summer - Event Operations",
+"company": "Red Bull"
+},
+"workday:bayer|wd103|Bayer_External_Career_Site:JR10002964": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Operations Associate II",
+"company": "Bayer"
+},
+"workday:copeland|wd5|copeland_external_careers_page:JR118253": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Treasury Analyst",
+"company": "Copeland"
+},
+"workday:copeland|wd5|copeland_external_careers_page:JR119257": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Supply Chain Specialist",
+"company": "Copeland"
+},
+"workday:daikinapplied|wd1|daikin-careers:R004766-1": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Sourcing Operations Analyst",
+"company": "Daikin Applied Americas"
+},
+"workday:davita|wd1|dkc_external:R0490473": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Operations Analyst I (DCR)",
+"company": "DaVita Kidney Care"
+},
+"workday:davita|wd1|dkc_external:R0490588": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Division Finance Analyst (DFA)",
+"company": "DaVita Kidney Care"
+},
+"workday:maricopa|wd1|mc_external:JR26930": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Business Analyst",
+"company": "Maricopa County"
+},
+"workday:massgeneralbrigham|wd1|mgbexternal:RQ4084759": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Business Planning Analyst, Sustain Analytics",
+"company": "Mass General Brigham"
+},
+"workday:nclh|wd108|ncl_shoreside_careers:JR03164": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Financial Analyst",
+"company": "Norwegian Cruise Line Holdings Ltd."
+},
+"workday:tysonfoods|wd5|TSN:R0500888-2": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Corporate Finance Year-round Intern",
+"company": "Tyson Foods"
+},
+"workday:tysonfoods|wd5|TSN:R0500649-2": {
+"first_seen": "2026-12-17T01:27Z",
+"title": "Transportation Associate - Logistics (Corporate 412 West)",
+"company": "Tyson Foods"
 }
 }

@@ -395,7 +395,7 @@
 "company": "vst"
 },
 "greenhouse:bradken:5079836101": {
-"first_seen": "2026-12-17T08:10Z",
+"first_seen": "same posting, other city",
 "title": "Treasury Operations Analyst",
 "company": "Bradken"
 },
@@ -468,5 +468,40 @@
 "first_seen": "2026-12-17T16:28Z",
 "title": "Commercial Operations Analyst",
 "company": "ClickHouse"
+},
+"greenhouse:msfcareers:5513917008": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Strategic Engagement Associate",
+"company": "Medecins Sans Frontieres (Doctors Without Borders) - United States"
+},
+"greenhouse:planetlabs:8448331": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Intern, GTM Business Systems & Automation",
+"company": "Planet"
+},
+"greenhouse:strategichr:8237972003": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Materials Planner / Buyer",
+"company": "Strategic HR Client Job Openings"
+},
+"workday:kslaw|wd1|careers:R585": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Financial Analyst",
+"company": "kslaw"
+},
+"greenhouse:bradken:5079837101": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Treasury Operations Analyst",
+"company": "Bradken"
+},
+"greenhouse:high-volume:8499625": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Operations Associate Team Member - Mahwah",
+"company": "DoorDash High Volume"
+},
+"lever:distro:7962ebab-9c6f-44cc-b1ec-311739d3e1a2": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Production Scheduler",
+"company": "Distro"
 }
 }

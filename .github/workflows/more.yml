@@ -20,19 +20,19 @@ permissions:
 jobs:
   sweep:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 50
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 8
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Sweep one quarter of the list
-        run: timeout 30m python3 watcher/watch.py --big --list more --shard ${{ matrix.shard }} --shards 4 --days "${{ github.event.inputs.days || '2' }}" --limit "${{ github.event.inputs.limit || '0' }}"
+      - name: Sweep one eighth of the list
+        run: timeout 45m python3 watcher/watch.py --big --list more --shard ${{ matrix.shard }} --shards 8 --days "${{ github.event.inputs.days || '2' }}" --limit "${{ github.event.inputs.limit || '0' }}"
       - name: Commit this part
         if: always()
         run: |

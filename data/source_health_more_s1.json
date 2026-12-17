@@ -1,0 +1,14 @@
+{
+"paylocity:14bb98e5-6efc-4bd8-b6d7-b899ea185e15": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:28Z",
+"fails_in_row": 0
+},
+"workable:cannon-industries-2": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-17T08:28Z",
+"fails_in_row": 0
+}
+}

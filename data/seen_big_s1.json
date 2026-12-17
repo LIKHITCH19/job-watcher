@@ -335,7 +335,7 @@
 "company": "Alchemer"
 },
 "greenhouse:interstates:4554205009": {
-"first_seen": "2026-12-17T08:10Z",
+"first_seen": "same posting, other city",
 "title": "Supply Chain Coordinator",
 "company": "Interstates"
 },
@@ -393,5 +393,35 @@
 "first_seen": "2026-12-17T16:28Z",
 "title": "Community Development Grants Financial Analyst",
 "company": "Richland County"
+},
+"greenhouse:schonfeld:8498226": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "2027 Equity Middle Office Operations Intern",
+"company": "Schonfeld "
+},
+"workday:nature|wd108|externalcareers:JR104543-1": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Finance Specialist",
+"company": "nature"
+},
+"workday:phsorg|wd1|careers:R-8164": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Medical Economics Business Insights Analyst",
+"company": "phsorg"
+},
+"greenhouse:firy:8497180": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "FP&A Analyst",
+"company": "FIRY"
+},
+"smartrecruiters:InternationalSOSGovernmentMedicalServices:744000167747409": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Pricing Analyst",
+"company": "International SOS Government Medical Services"
+},
+"smartrecruiters:newyorkpsychotherapyandcounselingcenter:744000167726629": {
+"first_seen": "2026-12-17T22:44Z",
+"title": "Business Solutions Analyst, Enterprise Platforms (Hybrid)",
+"company": "New York Psychotherapy and Counseling Center"
 }
 }

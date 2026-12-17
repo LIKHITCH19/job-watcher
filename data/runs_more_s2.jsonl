@@ -1,1 +1,2 @@
 {"run_at": "2026-12-17T08:28Z", "sweep": "big 3 of 4", "companies": 150, "boards_read": 149, "feeds_ok": 2, "matches": 2, "new": 2, "flagged_sources": []}
+{"run_at": "2026-12-17T08:31Z", "sweep": "big 3 of 8", "companies": 2203, "boards_read": 1989, "feeds_ok": 15, "matches": 17, "new": 15, "flagged_sources": ["successfactors:jobs.paracel.com.py"]}

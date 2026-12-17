@@ -353,5 +353,45 @@
 "first_seen": "2026-12-17T08:10Z",
 "title": "Inventory Analyst",
 "company": "General Mills"
+},
+"greenhouse:imafinancialgroup:5330006007": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Associate Financial Strategist",
+"company": "IMA Financial Group"
+},
+"workday:cisco|wd5|cisco_careers:2025739": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Business Analyst I (Full Time) United States",
+"company": "cisco"
+},
+"workday:ijm|wd5|careers-ijm:R-02763": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Insights & Analytics Specialist, Global People Support",
+"company": "ijm"
+},
+"workday:ijm|wd5|careers-ijm:R-02686": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "IT Operations & Support Associate",
+"company": "ijm"
+},
+"workday:sibelco|wd502|sibelco-careers:J018723": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "EMEA Pricing Specialist",
+"company": "sibelco"
+},
+"workday:usaa|wd1|usaajobswd:R0123133": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Business Applications Analyst I",
+"company": "usaa"
+},
+"smartrecruiters:HarvardUniversity:3743990017509076": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Financial Analyst/ Administrator",
+"company": "Harvard University"
+},
+"workday:richlandonline|wd5|richlandcountygovcareers:R2687": {
+"first_seen": "2026-12-17T16:28Z",
+"title": "Community Development Grants Financial Analyst",
+"company": "Richland County"
 }
 }

@@ -363,5 +363,50 @@
 "first_seen": "2026-12-16T19:53Z",
 "title": "Demand Planner",
 "company": "ppg"
+},
+"greenhouse:lucidmotors:5290756007": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Intern, IT Strategy Analyst, Summer 2027",
+"company": "Lucid Motors"
+},
+"workday:truist|wd1|careers:R0122689": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Insights & Reporting Analyst",
+"company": "truist"
+},
+"greenhouse:carleycorporation:4556345009": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Management Analyst | San Diego, CA (NAVWAR MPT)",
+"company": "Carley Corporation"
+},
+"greenhouse:castelioncorporation:4554739009": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Intern, Flight Operations",
+"company": "Castelion Corporation"
+},
+"greenhouse:emittechnologiesinc:4556995009": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Master Scheduler",
+"company": "EMIT Technologies, Inc."
+},
+"ashby:replimune:1f078ab8-1cc6-4215-8e4d-96e10fec9696": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Associate II, QA Operations",
+"company": "Replimune"
+},
+"smartrecruiters:BoydGaming:3743990017497496": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Data Strategies Analyst",
+"company": "Boyd Gaming"
+},
+"workday:harfordcountymd|wd503|Harford_County_External_Career_Site:JR000494": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Business Analyst (Temp/FT/Benefits)",
+"company": "Harford County"
+},
+"workday:uw|wd5|UWHires:REQ-0000136601-1": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Business Systems Analyst - Population Health",
+"company": "University of Washington"
 }
 }

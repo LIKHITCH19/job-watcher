@@ -363,5 +363,80 @@
 "first_seen": "2026-12-16T19:53Z",
 "title": "Financial Analyst I",
 "company": "schreiberfoods"
+},
+"greenhouse:vulcanelements:5480909008": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Strategic Finance Associate",
+"company": "Vulcan Elements"
+},
+"workday:vst|wd5|vistra_careers:40017151-1": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Major Projects - Cost Analyst at Davis Besse Nuclear",
+"company": "vst"
+},
+"workday:vst|wd5|vistra_careers:40017150-3": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Major Projects - Cost Analyst at Beaver Valley Nuclear",
+"company": "vst"
+},
+"greenhouse:arrowheadpharmacareers:5328507007": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Systems Analyst I, IT Lab Operations",
+"company": "Arrowhead Pharmaceuticals "
+},
+"greenhouse:brilliantearth:4556326009": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Merchandise Planning Analyst",
+"company": "Brilliant Earth"
+},
+"greenhouse:brilliantearth:4556574009": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Retail Operations Associate, Jewelry",
+"company": "Brilliant Earth"
+},
+"ashby:1x:be0af30f-be0c-44ec-917c-33a58359eefb": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Production Planner",
+"company": "1X"
+},
+"ashby:saronic:3cfa4ffe-1915-4efa-967b-fc8fcad51aa8": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Integrated Master Scheduler",
+"company": "Saronic Technologies"
+},
+"ashby:shield:58b58a54-bbdf-487b-823e-c20058ed5e5e": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Associate Sourcing Specialist, Mechanical",
+"company": "Shield"
+},
+"smartrecruiters:expeditors:744000167506849": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Logistics, Distribution Warehouse Analyst (On-site)",
+"company": "Expeditors"
+},
+"smartrecruiters:NorthwesternMedicine:744000167485289": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Supply Chain Specialist II Logistics - PRO Inventory Management, Full-time, Days",
+"company": "Northwestern Memorial Healthcare"
+},
+"workday:comcast|wd115|Comcast_Careers:R447126-1": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Analyst, Finance",
+"company": "Comcast"
+},
+"workday:greathearts|wd503|GreatHearts_Careers:R-1228": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "IT Operations Analyst",
+"company": "Great Hearts Academies"
+},
+"greenhouse:mongodb:8488379": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Business Operations Analyst",
+"company": "MongoDB"
+},
+"greenhouse:point72:8981328002": {
+"first_seen": "2026-12-17T08:10Z",
+"title": "Product Strategy Associate",
+"company": "Point72 "
 }
 }

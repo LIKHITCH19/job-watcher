@@ -468,5 +468,40 @@
 "first_seen": "2026-12-17T22:45Z",
 "title": "Business Analyst/Scrum Master",
 "company": "MKS2 Technologies"
+},
+"lever:jobgether:b272a369-7da2-4aa7-867b-e206855dcf23": {
+"first_seen": "same posting, other city",
+"title": "Reporting Analyst",
+"company": "jobgether"
+},
+"greenhouse:testnisc:8500921": {
+"first_seen": "same posting, other city",
+"title": "Production Scheduler (Production Support)",
+"company": "NISC"
+},
+"greenhouse:testnisc:8500930": {
+"first_seen": "same posting, other city",
+"title": "Production Scheduler (Production Support)",
+"company": "NISC"
+},
+"workday:cat|wd5|solarturbines:R0000409131": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Finance Technology & Transformation Analyst",
+"company": "cat"
+},
+"workday:alight|wd504|Careers:R-38825": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Analyst \u2013 Operations(T3) - Health Nav",
+"company": "Alight"
+},
+"workday:chathamfinancial|wd501|ChathamFinancial:R-100392": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Analyst, Finance & Accounting",
+"company": "Chatham Financial"
+},
+"greenhouse:testnisc:8500931": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Production Scheduler (Production Support)",
+"company": "NISC"
 }
 }

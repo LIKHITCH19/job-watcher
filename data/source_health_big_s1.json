@@ -1,74 +1,452 @@
 {
-"greenhouse:cooksys": {
+"greenhouse:bluestatedigital": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"greenhouse:corcepttherapeutics": {
-"status": "ok",
-"matches": 3,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
 "greenhouse:crfamilyofcompanies": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
-"greenhouse:greenpointtechnologies": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
+"greenhouse:daylight": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
 },
 "greenhouse:imafinancialgroup": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
 "greenhouse:plexusworldwidellc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
 "greenhouse:schonfeld": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
 "greenhouse:spyretherapeutics": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
-"greenhouse:tegnainc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
+"greenhouse:vecnyc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:velir-private": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:veracode": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:veriff": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:veritasvetpartners": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:verse": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:verusen": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:vestal": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:viaduct": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:vibesllc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:vilya": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:virbiotechnologyinc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:vitalcaringgroup": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:volastratherapeutics": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:vorbiopharma": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:voxel51": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:voyagertherapeutics": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:vtex": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wasabi": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:watsonsfriendsah": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wayvia": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:weave": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:webstacks": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:weee": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wellspringlearningcenters": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:westcancercenter": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wfclainc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wheelhousedmg": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:whitetech": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wight": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wildlifestudios": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wilsonelser": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wingspan": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wisconsinautotitleloansinc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:woltisrael": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:woo": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:world4822stri986des": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:worldsurfleague": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:wundercapital": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:xealth": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:xometryturkey": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:xtillion": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:yellowbrickdata": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
 },
 "greenhouse:yieldmo": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
 },
-"lever:deltasands": {
+"greenhouse:youngmindsdc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:ysoftcorporation": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:yuvohealthllc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:zenput": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:zetachain": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:zipcolimited": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:zoro": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"greenhouse:zuora": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"lever:qualdoc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
 "lever:torchdental": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:44Z",
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"ashby:hims-and-hers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"ashby:lambda": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"workday:abbott|wd5|abbottcareers2": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"workday:beautyhealth|wd12|beautyhealthcareer": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"workday:nature|wd108|externalcareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"workday:sibelco|wd502|sibelco-careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"workday:thgrp|wd12|envita": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"greenhouse:firy": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"greenhouse:modernmenopause": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 1
+},
+"ashby:fernstone": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:HarvardUniversity": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:InternationalSOSGovernmentMedicalServices": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:Konecranes": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-18T16:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:newyorkpsychotherapyandcounselingcenter": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T16:11Z",
 "fails_in_row": 0
 },
 "ashby:anagram": {
@@ -76,96 +454,6 @@
 "matches": 0,
 "checked": "2026-12-17T22:44Z",
 "fails_in_row": 1
-},
-"ashby:hims-and-hers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"ashby:lambda": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"workday:anglefinance|wd105|angle_auto_career_opportunities": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"workday:beautyhealth|wd12|beautyhealthcareer": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"workday:nature|wd108|externalcareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"workday:phsorg|wd1|careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"workday:sibelco|wd502|sibelco-careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"greenhouse:alchemer": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"greenhouse:firy": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"greenhouse:interstates": {
-"status": "ok",
-"matches": 4,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"smartrecruiters:HarvardUniversity": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"smartrecruiters:InternationalSOSGovernmentMedicalServices": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"smartrecruiters:Konecranes": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"smartrecruiters:newyorkpsychotherapyandcounselingcenter": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
-},
-"workday:aah|wd115|External": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:44Z",
-"fails_in_row": 0
 },
 "greenhouse:blueshift": {
 "status": "http 404",

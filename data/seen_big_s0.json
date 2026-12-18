@@ -375,12 +375,12 @@
 "company": "AO Garcia Agency"
 },
 "lever:aogarciaagency:a6b544d9-2fee-405c-bd50-6c0969edaa03": {
-"first_seen": "2026-12-17T08:10Z",
+"first_seen": "same posting, other city",
 "title": "Remote - Protection Planning Associate",
 "company": "AO Garcia Agency"
 },
 "lever:aogarciaagency:2726bf7d-2089-4b24-a425-749de111d9dc": {
-"first_seen": "2026-12-17T08:10Z",
+"first_seen": "same posting, other city",
 "title": "Remote - Protection Planning Specialist",
 "company": "AO Garcia Agency"
 },
@@ -523,5 +523,95 @@
 "first_seen": "2026-12-17T22:44Z",
 "title": "Insights Analyst",
 "company": "NielsenIQ"
+},
+"lever:aogarciaagency:72b5f38d-ffee-4beb-b028-29e942f7f4cb": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:bc6f3ed6-65ac-423c-bb75-1e0a3ed82526": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:fa969ec0-b576-4a91-9917-22fb5febaafe": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:37533777-c3af-4410-ad2d-0e555e93c892": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:f3efd57b-9fb9-430c-9f91-07e71dbd5377": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:2a08776f-bc24-4fe1-826a-adc237f6b129": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:9316dc66-87b0-41db-99e1-50275277b213": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"smartrecruiters:carlisle:3743990017534695": {
+"first_seen": "same posting, other city",
+"title": "Material Analyst I",
+"company": "Carlisle"
+},
+"smartrecruiters:carlisle:3743990017534665": {
+"first_seen": "same posting, other city",
+"title": "Material Analyst I",
+"company": "Carlisle"
+},
+"workday:ciena|wd5|careers:R031966": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Business Analyst, Service Logistics",
+"company": "ciena"
+},
+"workday:osu|wd1|osucareers:R163697-1": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Inventory Control and Analysis Analyst",
+"company": "osu"
+},
+"workday:osu|wd1|osucareers:R164061-1": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Campus Planning Specialist",
+"company": "osu"
+},
+"workday:osu|wd1|osucareers:R164446-1": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Reporting and Analytics Specialist",
+"company": "osu"
+},
+"lever:aogarciaagency:374df529-4da3-4085-ad67-b816f86cb358": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:23051aa8-f111-4d4d-8d1c-c839510f0e58": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"smartrecruiters:carlisle:3743990017534735": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Material Analyst I",
+"company": "Carlisle"
+},
+"smartrecruiters:SikaAG:744000167796899": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Logistics Coordinator",
+"company": "Sika AG"
+},
+"greenhouse:thenewyorktimes:4764809005": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Strategy and Operations Deputy, Business",
+"company": "The New York Times"
 }
 }

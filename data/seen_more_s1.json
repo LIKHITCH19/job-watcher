@@ -163,5 +163,35 @@
 "first_seen": "2026-12-18T17:54Z",
 "title": "Warehouse & Logistics Associate",
 "company": "NFI Corp"
+},
+"paylocity:77948d41-d359-4aff-9b51-d63292fb8cb1:4651074": {
+"first_seen": "same posting, other city",
+"title": "COMMERCIAL LINES ASSOCIATE",
+"company": "United Insurance"
+},
+"paylocity:77948d41-d359-4aff-9b51-d63292fb8cb1:4728828": {
+"first_seen": "same posting, other city",
+"title": "COMMERCIAL LINES ASSOCIATE",
+"company": "United Insurance"
+},
+"paylocity:77948d41-d359-4aff-9b51-d63292fb8cb1:4433511": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "COMMERCIAL LINES ASSOCIATE",
+"company": "United Insurance"
+},
+"oraclecloud:ehxr.fa.us2.oraclecloud.com/CX_1:34634": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "APD Data/Reporting Analyst I",
+"company": "City of Atlanta"
+},
+"oraclecloud:ebud.fa.us2.oraclecloud.com/CX_1:41498": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "Business Analyst Intern, Supply Chain",
+"company": "Quad"
+},
+"oraclecloud:ekcm.fa.us6.oraclecloud.com/CX:433360": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "Logistics Specialist I",
+"company": "Indiana University Health"
 }
 }

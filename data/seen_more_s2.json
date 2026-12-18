@@ -198,5 +198,25 @@
 "first_seen": "2026-12-18T17:54Z",
 "title": "Operations Associate",
 "company": "Vermont Law and Graduate School"
+},
+"oraclecloud:fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/floridablue:42517": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "Advanced IT Business System Analyst",
+"company": "Florida Blue"
+},
+"oraclecloud:fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/USF:45017": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "Fiscal & Business Analyst II",
+"company": "University of South Florida"
+},
+"oraclecloud:fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/USF:45031": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "Budget Analyst",
+"company": "University of South Florida"
+},
+"paylocity:4177bb5d-2ad2-44d6-8443-9bf5c9fe43bc:4423332": {
+"first_seen": "2026-12-18T22:26Z",
+"title": "Production Scheduler",
+"company": "VE Solutions"
 }
 }

@@ -503,5 +503,35 @@
 "first_seen": "2026-12-17T22:44Z",
 "title": "Production Scheduler",
 "company": "Distro"
+},
+"greenhouse:carvana:8499876": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Logistics Associate",
+"company": "Carvana"
+},
+"lever:xsolla:e3e9ed3c-64be-40ae-97e8-fc3e39e0b10f": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "IT Procurement Specialist",
+"company": "xsolla"
+},
+"workday:psu|wd1|psu_staff:0000084728-2": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Business Analyst - AI Portfolio Shared Services",
+"company": "psu"
+},
+"greenhouse:act1federal:4559847009": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Program Analyst",
+"company": "ACT1 Federal"
+},
+"greenhouse:comfrt:4559427009": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Demand Planner (Home)",
+"company": "Comfrt"
+},
+"ashby:neura-robotics-gmbh:7102f256-c869-4fe3-84b8-31c47ba56106": {
+"first_seen": "2026-12-18T16:11Z",
+"title": "Growth Strategy Intern (Mensch)",
+"company": "NEURA Robotics GmbH"
 }
 }

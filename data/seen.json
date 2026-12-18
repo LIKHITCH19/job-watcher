@@ -1423,5 +1423,70 @@
 "first_seen": "2026-12-18T00:42Z",
 "title": "Associate Business Service Analyst",
 "company": "Conagra Brands"
+},
+"smartrecruiters:CityOfNewYork:3743990017529996": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Financial Reporting Analyst",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017529906": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Business Intelligence Analyst",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017529856": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Budget Analyst",
+"company": "City of New York"
+},
+"workday:centene|wd5|Centene_External:1680287": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Finance Analyst II",
+"company": "Centene Corporation"
+},
+"workday:interpublic|wd5|OMC:R15785": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Media Operations Planner",
+"company": "Omnicom Media"
+},
+"workday:jci|wd5|jci:WD30288239": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "OTC Finance Associate",
+"company": "Johnson Controls"
+},
+"workday:medline|wd5|medline:R2624997": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Analyst Business Operations",
+"company": "Medline"
+},
+"workday:medline|wd5|medline:R2624152": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Demand & Supply Planner",
+"company": "Medline"
+},
+"workday:unum|wd1|External:836900": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Treasury Analyst",
+"company": "Unum"
+},
+"workday:xenergy|wd5|x-energyus:R101381": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Supply Chain Data Analytics Specialist",
+"company": "X-energy"
+},
+"workday:xenergy|wd5|x-energyus:R101529-2": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Operations Intern",
+"company": "X-energy"
+},
+"workday:ameriprise|wd5|Ameriprise:4268": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Operations and Financial Planning Specialist",
+"company": "Ameriprise Financial"
+},
+"workday:ameriprise|wd5|Ameriprise:4252": {
+"first_seen": "2026-12-18T16:49Z",
+"title": "Client Service Associate (CSA) / Financial Advisor Trainee",
+"company": "Ameriprise Financial"
 }
 }

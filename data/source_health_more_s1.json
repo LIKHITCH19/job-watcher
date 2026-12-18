@@ -1,956 +1,956 @@
 {
-"oraclecloud:fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/CX_1001": {
+"successfactors:jobs.sglcarbon.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:d84e1199-8d3d-4f55-a1ee-459d9e55feba": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
+},
+"successfactors:jobs.prezero.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.lcred.net": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.dentsplysirona.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.hartmann.info": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.shiseido.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:19192bf9-e591-4bb1-a378-1c5b5fedf827": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.sasgroup.net": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.fraunhofer.de": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.acea.it": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:198572c4-8ebf-49e8-8d96-6c31bfac9704": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:73df5c3f-b0c1-404d-a3f1-82e65dfa2a61": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:7143ab74-eaab-46cb-9ce7-751d584db8dc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:60c99687-001a-43d4-95dd-f7cfc61ba2b6": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:a34ec541-7492-447c-bb91-186d341fda08": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:a6aa39ea-f3ea-430e-9ac4-40adab00f2b9": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:91de4b0d-24e9-4502-be0c-6b3a8969817d": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:ee118ade-5e3a-4e58-ad1f-5ee549dd8fd8": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:d6bb6ed3-1c29-452e-9e39-62011118d7f3": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:f6d22ca3-99d4-4e4a-add6-b96b1842d182": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:3b196b0f-c615-4c20-b12b-9c68c4c41822": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:c872c779-c5d6-492d-a35e-b25283479615": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:4f6215d0-a914-4985-8146-0296121bd856": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:65036ea2-220e-4c21-bd0f-2c3a9369f75d": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:57ffc674-e48a-4e90-8e6a-a0e005b1a70e": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:6aadffe1-02a5-4788-b61a-48f95b49019e": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:d616af93-d69d-4459-ad03-f4409757a889": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:83a44c1a-9b44-4bc1-88de-829d230e7786": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:c27fb457-41c6-4ca7-a523-58fe336ef4f9": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.kern-liebers.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.rosler.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.fuchs.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.volvocars.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:5790eabe-32b9-4d29-bbb9-f129840dd4e7": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:d9cd83e8-378d-4789-8927-057087cf14b4": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:3ab0c505-9708-42cc-8c04-78d75725adc1": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:2a481bcd-54d3-4672-ae02-c83ff783daad": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:4078bf94-5c50-4f4b-8865-4f2a8b27bcc3": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:faf8b012-cbbe-4247-9020-416ff8cecf56": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:6ad4a933-f4da-44fe-a991-e2888950f36c": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:55280810-00a2-4199-b0ed-1506c70d08c6": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:62879c66-d2df-4113-a2d3-008e0e2dba80": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:25f35f9c-1dfd-4f91-a8ea-d6f94a17c6e1": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:d6fd9c60-dfa0-4d33-92f3-9b513ef873a8": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:d752ebdb-d02a-400a-88e2-f4107caf678e": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:career.keyence.de": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:17d7497e-b0ed-4cc3-8475-839a58057d18": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:51d09da2-aa30-4b2d-9b64-bfb1e293c606": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:8240a2d3-785a-4d60-a687-68d68db970bc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:71f564eb-c69d-4899-9ab6-a0129fbaf1f0": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:77948d41-d359-4aff-9b51-d63292fb8cb1": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.snb.ch": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.hydro.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:8985c3dc-a487-4087-bb76-98d4271bd4c6": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:6da792ae-57c2-4a86-927f-52f5d7ffaa84": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:ccb23b9b-d18a-41db-a778-f0662a254775": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:5c41c7b4-737b-465f-83f4-21eefc29fe8f": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.avoltaworld.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:0f97ddff-20ec-4570-85ea-f51977b7d770": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:7095e761-0bc3-4794-88d7-dd6dd2c73c72": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:7814d7d6-447d-4f0a-96f2-2a33fc5a0ba2": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:5a2ad5ea-037a-4c3e-a450-3002ec783a95": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:d8e13bf1-97a4-4e82-876d-98a7fdf646e5": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:187f6f5c-0f97-4518-85cd-6866e435ad33": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:9597a587-1c23-4def-9ecc-4901e647fab7": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:21932d3a-7429-4d1a-93d2-6692937a86da": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:career.deutz.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:1c1ac815-89c0-424a-bd66-e6e58d322ce3": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:f8b35d77-0a54-4829-bb66-259a00e40bd1": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.guerbet.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.dolcegabbana.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.safholland.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.sanctuary-group.co.uk": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
 },
 "paylocity:68a6042b-3c3f-40bb-8641-41a951d107ac": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
+},
+"paylocity:5880195d-734d-4f29-b0d4-6bdb6226d013": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:af1fe896-e027-4fc0-80e9-2611ee4b2aed": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:4f1b2577-2165-417c-bc17-fe57056c5ad6": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:ff9a1ccc-e46a-46ec-96f7-9a754fa8d5fc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.kerzner.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.camozzigroup.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:0fd2fced-adfa-4dc3-bf79-3ff0f39e0884": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.siegenia.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:9552f489-3156-4b62-ab84-07105e9db2e9": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.scania.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.oxea.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
 },
 "adp-myjobs:conair": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
+},
+"successfactors:careers.liebherr.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:e3b654ec-d134-4735-be49-a46c856857e3": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.adbsafegate.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
 },
 "oraclecloud:ehxr.fa.us2.oraclecloud.com/CX_1": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-17T22:29Z",
+"matches": 1,
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
 },
-"workable:resourcemanagementconcepts": {
+"paylocity:113458fb-a926-41b5-87f6-72ff2e1d7366": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:50a5f7f9-7920-4046-930d-1e894861c202": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.easa.europa.eu": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"oraclecloud:eklm.fa.us2.oraclecloud.com/CX": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-17T22:29Z",
+"matches": 1,
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
+},
+"successfactors:careers.melia.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"adp-myjobs:wenjaicareersite": {
+"status": "http 400",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.nagel-group.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.clarksons.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.pfeifergroup.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.grenke.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
 },
 "adp-myjobs:albanyjobs": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
 },
 "paylocity:982458aa-b6f0-46d1-b042-e6532a991232": {
 "status": "ok",
-"matches": 3,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 0
-},
-"paylocity:1a004cdc-6bd0-4304-af0c-ffb4d3c3b5cb": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:3c3051b6-d941-4f7f-bf91-b3e16d35eb6f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:5106d477-1920-4d44-91ec-cf0210ea4956": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:1c045ae7-5c43-489b-b9f4-600cfb7dc1a9": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:352103dc-2e79-4f46-a4fc-7add44acd124": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:f75bfd2a-6a5d-4b7d-afec-efc011ac1152": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:c113fc99-65c6-4e6a-950d-b161d0606d86": {
-"status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
 },
-"paylocity:70fb64d6-862c-4872-b439-1b6849eba981": {
+"paylocity:3cd0d054-df5c-4c0f-8172-fbc9ac308139": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:669bb4a7-9e52-4321-9e9a-beeb8a18a1ae": {
+"paylocity:0c6e953e-969a-4bb6-a5ec-6ca8b1ad0436": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:e102f0fd-4eff-4ca9-a527-7d5c0642a78a": {
+"paylocity:561d9d6b-36e5-4500-9983-705917ff907b": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:f418ad40-3564-4462-a999-f41b4279534f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:c84b3dcc-edda-44dd-8f86-24061653e90f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:3811a7de-0909-4ba8-9e61-be1c94388bc3": {
+"successfactors:jobs.enersys.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:9c4dc365-4f85-4c1c-8d42-e4a720a58c58": {
+"successfactors:jobs.dlg.dk": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:37449ce7-3fdf-4c33-9b83-e1aaf96b7deb": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:aca7e6c9-68b4-4295-be4f-48b2cee30470": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:8936d5ed-0553-4950-addd-92fcaef291c5": {
+"successfactors:careers.kerryprops.com.cn": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:ca0a9912-82bc-47c5-bb7a-444e7b171fe9": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:5d52a176-bcd0-415c-afbd-450814828fdc": {
+"paylocity:8af6b8fe-dfcb-4da1-ac69-3fea628a2323": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:91da0822-fda6-40f2-8b1e-bd7a3ddb61fd": {
+"successfactors:jobs.lear.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:638acb37-4203-4795-b55f-6c97d760a497": {
+"successfactors:jobs.ecotone.bio": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:b51947e6-ad71-475d-ae2a-4fa2b5c3693a": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.boi.org.il": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:be1b589f-dbe7-42f1-ba5a-3985e6aea0a3": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:jobs.sizewellc.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
 },
 "paylocity:aebc3730-35c1-4e7e-a724-77eeb3338e54": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 4
 },
-"paylocity:d60e4f7f-db56-4f52-99c3-3486391ff076": {
+"paylocity:4ea35c0c-40a7-4e34-a485-5828e96d428f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:1bdf0ecb-0466-4acc-9db8-eb4147d5e346": {
+"successfactors:career.zambon.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:05310146-493d-4571-baac-bc2db233e19e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:d6486792-0b66-4493-a43f-c1fa351ed37f": {
+"successfactors:careers.chainiq.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:520781c0-51e4-4101-8d5b-d040be277812": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:ad970bb9-eee7-4399-94eb-c34009471e1d": {
+"successfactors:stellenangebote.wgv.de": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:bc9ecbdd-8536-4a10-bd46-0a0988ffe47c": {
+"successfactors:jobs.adamed.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:166807f1-aa37-437d-850d-574006357319": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:1a295711-58a0-41bb-9334-47600de7f88f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:3050b41f-84c6-46f2-9c06-b3daec977d34": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:0c075460-bd88-4a26-a401-0acb8ae5214e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
-},
-"paylocity:6f27b469-27ef-404b-af40-8414ef0e6f49": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:866f238e-5a7b-4a32-8c2c-650ad773ca5c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:950e834d-c43d-4b29-acc7-2376e288af0c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:8759d8d9-b6f5-49b5-b817-f3c4f69a25ed": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:85ab43b8-e4e1-41eb-beec-6f41e30ec246": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:61be8b88-d3b7-46a3-9c5c-4f40d98d89d4": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:73f9065b-6bf1-43be-89ae-4d45b5db3894": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:2f02e7cb-ced0-4521-b3b3-87ca0c0aac4d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:d41cfe64-1dc9-420c-8d79-e98f168d48fa": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:3f73085e-862d-4e0b-86ff-bdef434162a4": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:7bcfd442-bb4d-42bd-9517-fefbec2e7ab4": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "adp-myjobs:synovuscareers": {
 "status": "ok",
-"matches": 8,
-"checked": "2026-12-17T22:29Z",
+"matches": 6,
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
-},
-"paylocity:968b133e-2e9f-408f-9b67-1a4cf70a1fc2": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:111bda20-bd30-437f-9f6d-b64af014e1db": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:3fe5dc60-4b27-412a-b92a-6ab57bf18726": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:3901bae9-0c29-44e6-8255-63f4547b1375": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:0e6a6581-4e43-48b1-9529-609436dc6b95": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:65febc04-1381-4996-8424-cdc86e86c348": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:4c10c96f-c3fa-48d5-bf32-60101c3dcba1": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:c20c9bd5-9efa-4ff9-ae77-45d621863f0c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:598fdabe-b84f-4130-b9aa-b0562e553759": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:b7472f4a-363b-4372-a739-b029535a3d2f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:a157d509-0d89-4b1a-afc7-47ce714e68fa": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
 },
 "paylocity:df9ac8b8-ea19-417c-b352-fd56bf123501": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:563a7c7d-3184-41bd-956a-081ff3c25f45": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:3c1c4408-ec1a-4976-9971-95be18ae5834": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:4cc980a5-5a14-4b8a-b85a-98a8919ad401": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:2a2d93f1-c6bb-4a39-b614-40652ddbe17f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 2
-},
-"paylocity:407882ca-e340-4003-9ce5-8b8dceeed61b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:9d0b1804-9690-494b-beb3-28ead020f67f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:1e0f844c-6a0e-4bbc-9427-1fd03c41216b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:184ecbfa-6424-456e-a45c-8b046ff48829": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:13291763-5bb3-4d18-b42f-b19eea9647ad": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:c6cb033e-2eac-46e4-bf84-e5cee498e41e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:25bdc022-ce95-4754-bd90-87eec279002d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:dd5a5d98-a63a-4b69-80d5-a0a31fc027c3": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:ea42250b-4dc7-4667-a227-b00b324d1d62": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:f710c300-cc77-4082-b6f0-4496ae1b034d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
 },
 "jazzhr:allenlundcompany": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
-},
-"paylocity:d1d0d1ae-6063-460c-b906-e628236aecd3": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:b7a7d802-7400-4992-92a0-11bc58eb2e2a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:25d9c4a6-9bf1-4859-a269-f9dbd4cabb2d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:08eac160-0a1e-4180-8eb0-8381757e63b5": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:e487105c-f7b0-4828-8ebe-e6c818334029": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
 },
 "paylocity:739acac3-ee9f-4861-859a-0b77ba17eb20": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 0
+},
+"successfactors:jobs.iadb.org": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
 },
 "adp-myjobs:bluskycareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
 },
-"paylocity:1cc46b5b-55ff-4f53-863e-89c7285b3dc5": {
+"successfactors:jobs.normagroup.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:bd6c2b0f-ca40-4e53-8202-142ffd1bbe16": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:96540be8-d2b7-471e-80b9-3e8ee97fa153": {
+"successfactors:careers.oq.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:1e03aa22-f2c9-4492-98ad-2c9110a67a9e": {
+"successfactors:careers.ltm.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:aa4edeb2-1943-468c-881a-7256d766ca23": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:6cc40b4f-c7a6-4ef6-b106-952730d7c238": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:bf3a9e6a-f79a-4062-b013-9585c34b876c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:31ab24f5-8194-4ae6-8b9e-937ff2225e86": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:2350b8a3-0cd0-416d-97dc-78cb2ceec4bc": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "adp-myjobs:heico": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 0
 },
-"paylocity:91b83643-05a2-43f2-ba40-d846d872c961": {
+"successfactors:jobs.honda.eu": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:02cb76da-18fd-4002-9eb6-627c2c28003b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:b64adfee-7efa-4231-9252-725d02d61410": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:aa9ce623-f74d-4b9b-afae-e27c4c8bb26f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:8a8ad9f8-5584-4341-a595-9cbddad89dc6": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:bb493b3c-033f-4ab1-9c49-1a94bd22ff01": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "paylocity:286390ee-ef1e-4dd7-a319-de0e6287c675": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 4
 },
-"paylocity:8dc10d09-f0a4-4958-97bb-c62cd15f0fd6": {
+"paylocity:ff7a3912-4c9a-497b-b99e-424bf0c287d9": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:cf44ef09-df8c-481b-be88-8a5292388246": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "paylocity:733954cc-4356-4984-b73e-929981bae0b5": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 2
 },
-"paylocity:c7475f2d-086b-4102-9492-9defceb8133c": {
+"successfactors:career.deutsche-boerse.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:55da25f4-3ecf-4858-a20f-2513a959ad0e": {
+"paylocity:506af32f-72ea-4e01-9e55-a3f3e4a9ecbc": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:7b1b90d3-cc76-45e9-b80b-304b9353390d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "paylocity:7fa05eab-a34b-4de5-8553-5b9055ad6d72": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:eb702a61-a521-4019-aaaf-3b4d5cae43ac": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:0655c0f8-4277-45f5-b8dc-45cd8f207d41": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:34172789-e8b9-42ec-8159-107cf773b474": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:39a933cc-d07e-4d3a-a804-d96eacfb8c14": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:b51fd197-8da9-4729-a262-4cd0a04dbb75": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 3
 },
 "paylocity:88a6ffc0-804c-4f34-8753-49d7058ef76a": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 2
+},
+"successfactors:jobs.koenig-bauer.com": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:aa57747f-b05a-414b-a208-90a6a3db7fc9": {
+"paylocity:dc20f907-3bdd-43a2-b821-21ae14f582f8": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
-},
-"paylocity:da0cee09-95c6-403b-bf34-12049a9dfe89": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:dc7bd0be-0844-441f-9d27-28974db5a5e9": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
-},
-"paylocity:e620422b-a536-4b6a-8c5d-07d7bdacd7a8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "paylocity:7796dc95-0dd3-4b9a-a42b-4713a5c6fbbf": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:7935bb0d-21dc-4cf4-8c00-7c1c6639d363": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 0
-},
-"paylocity:3dc2515a-d4ac-4aa2-bb20-4082610060f8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:1f8f8a47-a6a7-4fda-ac11-4dcc28611b8e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:42288997-2dac-4d68-809a-7e96f34db3eb": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:d5df647a-f169-4ffd-a795-0137159663a0": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 3
 },
-"paylocity:7005f470-37bb-4adb-aa28-e2ca06060e6f": {
+"paylocity:0fe25160-2fdc-4463-8886-028a240c27a0": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:3ddc7619-ec0b-49c1-9a24-d2e0ee97f56e": {
+"paylocity:5f3bcb5a-f2b3-4176-8b90-acc53a84d4ba": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:71d65233-3616-437a-bb34-e94a6684b36f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:941ddbac-3fba-4475-a10d-d9d3908dcb20": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:0c171d9b-c7db-4315-9ffc-83776e467d46": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:28f63f61-ae90-4262-877a-f42ba5c957ad": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "workable:clients-blackbox-inc": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 4
 },
-"paylocity:993d019b-741f-4968-a32f-daa156a73c14": {
+"successfactors:jobs.ottobock.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:c91d6352-bf31-402a-8d21-d05f06a66453": {
+"paylocity:5eb1cfbb-d35a-45ae-a616-b8143e7bbe83": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:28573e33-5c7a-424a-8327-f57407ebba72": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "paylocity:a242eb4e-03ae-410b-9a49-f10306e34664": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:f299dd43-a358-4bc3-80fc-004fb5abe103": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:b9105de4-1d3e-4885-b621-f941d5004446": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:22085c9a-af87-41a8-9daa-331dbbf3e809": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:2069d18b-373f-48c4-8560-0b96824bf058": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:d9b8974f-af66-48b9-905a-ef50ae0a4808": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:94886ffd-6cf5-4327-bca8-2534461534b1": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 2
 },
-"paylocity:736916ce-b44e-45ab-af8b-40892c92938a": {
+"paylocity:f069605a-7171-4e2a-9928-bab75bb6274c": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"successfactors:careers.nttdata.ro": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 1
+},
+"paylocity:74106375-4624-410b-893e-ef048b06f3b9": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "paylocity:7680f513-9834-43fe-9ec2-3eec668956aa": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
-},
-"paylocity:925888e3-0a0d-42ea-bc37-d65ba70853fd": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
-},
-"paylocity:6ee5f796-710f-4b98-bb74-12fecd7f404d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 4
 },
 "paylocity:b241eaf6-5f29-4237-8bd5-0e7ff4bac7be": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
+"checked": "2026-12-18T17:54Z",
+"fails_in_row": 4
 },
-"paylocity:bbe4dd12-69a5-420e-b09d-477effabdee4": {
+"successfactors:jobs.schumacher-online.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 2
-},
-"paylocity:ae6e9817-98ba-497f-add0-0ca33c205734": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:1650a1bd-75ae-4342-8eeb-659422eec14a": {
+"successfactors:careers.tecan.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:cce80c88-548a-4baa-b691-0772987fed95": {
+"paylocity:fb17a55a-613b-43cc-937a-2e2670186300": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:0041ad7a-38fe-4aee-a4fc-771dba449d56": {
+"successfactors:jobs.danishcrown.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
-"paylocity:cda77719-9034-4d4d-a2e1-359532d512f2": {
+"successfactors:jobs.cemex.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:52cc8373-3d45-409e-a0fa-e4ba406582af": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:732721d1-bd04-4fa7-bcf4-64a5e8738ad6": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:145d874d-6cee-4a51-b8b4-a7ae061cd97f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 3
-},
-"paylocity:42101e7b-b16e-40f6-8fe8-894f3d865541": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
-"fails_in_row": 1
-},
-"paylocity:3067e21b-5d1f-4ad2-8143-b324e0e407c6": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-17T22:29Z",
+"checked": "2026-12-18T17:54Z",
 "fails_in_row": 1
 },
 "successfactors:careers.girteka.eu": {

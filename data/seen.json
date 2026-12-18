@@ -1488,5 +1488,60 @@
 "first_seen": "2026-12-18T16:49Z",
 "title": "Client Service Associate (CSA) / Financial Advisor Trainee",
 "company": "Ameriprise Financial"
+},
+"greenhouse:andurilindustries:5330726007": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Financial Analyst II, Production",
+"company": "Anduril Industries"
+},
+"greenhouse:faropoint:5327216007": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Fund Finance Internship - Summer 2027",
+"company": "Faropoint"
+},
+"greenhouse:tactilemedical:4538021009": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "WFM Reporting Analyst",
+"company": "Tactile Medical"
+},
+"workday:aksteel|wd1|careers:R14259": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Commercial Administrator Analyst",
+"company": "Cleveland-Cliffs"
+},
+"workday:andersen|wd12|andersen_external_career_site:R-9016": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Supervisor I Internal Operations RbA",
+"company": "Renewal by Andersen"
+},
+"workday:cbrands|wd5|CBI_External_Careers:R-41484-1": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "3PM Supply Execution & Inventory Analyst",
+"company": "Constellation Brands"
+},
+"workday:dtna|wd5|DTNA_external:DT-21090": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Technical Business Systems Analyst II",
+"company": "Daimler Truck North America"
+},
+"workday:dtna|wd5|DTNA_external:DT-20206": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "ABS Transaction & Reporting Specialist",
+"company": "Daimler Truck North America"
+},
+"workday:kbi|wd5|Kontoor:R-20261216-0023": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Summer Intern, Corporate Financial Reporting",
+"company": "Kontoor Brands, Inc."
+},
+"workday:kbi|wd5|Kontoor:R-20261216-0006": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Summer Intern - DTC Omnichannel Strategy & Merchandising",
+"company": "Kontoor Brands, Inc."
+},
+"workday:salesforce|wd12|external_career_site:JR372169": {
+"first_seen": "2026-12-18T21:13Z",
+"title": "Analyst, Central Strategy - GPS",
+"company": "Salesforce"
 }
 }

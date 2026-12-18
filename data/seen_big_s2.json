@@ -345,7 +345,7 @@
 "company": "Appian Corporation "
 },
 "greenhouse:appian:8498173": {
-"first_seen": "2026-12-17T16:28Z",
+"first_seen": "same posting, other city",
 "title": "Sales Operations Analyst",
 "company": "Appian Corporation "
 },
@@ -473,5 +473,100 @@
 "first_seen": "2026-12-18T16:10Z",
 "title": "Change Analyst, Business Adoption",
 "company": "Johnson & Johnson"
+},
+"greenhouse:appian:8501987": {
+"first_seen": "same posting, other city",
+"title": "Sales Operations Analyst",
+"company": "Appian Corporation "
+},
+"greenhouse:appian:8501888": {
+"first_seen": "same posting, other city",
+"title": "Sales Operations Analyst",
+"company": "Appian Corporation "
+},
+"greenhouse:appian:8501947": {
+"first_seen": "same posting, other city",
+"title": "Sales Operations Analyst",
+"company": "Appian Corporation "
+},
+"greenhouse:appian:8501986": {
+"first_seen": "same posting, other city",
+"title": "Sales Operations Analyst",
+"company": "Appian Corporation "
+},
+"greenhouse:allenintegratedsolutions:8238929003": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Program Analyst: DoD/VA Program Office (DVPO) - #973",
+"company": "Allen Integrated Solutions"
+},
+"greenhouse:appian:8499570": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business Technology Analyst II",
+"company": "Appian Corporation "
+},
+"greenhouse:appian:8501970": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Sales Operations Analyst",
+"company": "Appian Corporation "
+},
+"greenhouse:keepersecurity:4560114009": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Deal Desk Analyst, Operations",
+"company": "Keeper Security"
+},
+"greenhouse:successacademycharterschool:5515180008": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Intern, Athletics Operations",
+"company": "Success Academy Charter Schools"
+},
+"greenhouse:urschellaboratoriesinc:4560277009": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Domestic Logistics Coordinator",
+"company": "Urschel Laboratories, Inc."
+},
+"lever:compassx:d9e9a8f6-0587-4de4-bc2c-71662bef84f7": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business Analyst - Agile Transformation (Extensive US Travel Required)",
+"company": "compassx"
+},
+"ashby:crusoe:e8033569-9faa-4432-9668-6d8e11d6b23e": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Procurement / Strategic Sourcing Intern, Summer 2027",
+"company": "crusoe"
+},
+"workday:eraneos|wd3|eraneos_external_career_site:JR100052": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business & Technology Analyst / Consultant (Entry Level)",
+"company": "eraneos"
+},
+"greenhouse:aoti:4559136009": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Warehouse & Logistics Associate",
+"company": "AOTI"
+},
+"smartrecruiters:ColetoBrands1:3743990017546964": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Demand Analyst",
+"company": "Coleto Brands"
+},
+"smartrecruiters:munsonhealthcare1:3743990017539986": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Medical Business Associate / Prior Authorization - Traverse Heart and Vascular",
+"company": "Munson Healthcare"
+},
+"smartrecruiters:munsonhealthcare1:3743990017537327": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Medical Business Associate - Urgent Care",
+"company": "Munson Healthcare"
+},
+"workday:genpact|wd108|External_Careers:JR10039333": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business Analyst - Enterprise Programs 4B",
+"company": "Genpact"
+},
+"greenhouse:natera:6291545004": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Logistics Coordinator 1 - Pleasanton, CA",
+"company": "Natera"
 }
 }

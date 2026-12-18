@@ -503,5 +503,85 @@
 "first_seen": "2026-12-18T16:11Z",
 "title": "Production Scheduler (Production Support)",
 "company": "NISC"
+},
+"greenhouse:acquia:8488139": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Cloud Financial Analyst (FinOps)",
+"company": "Acquia"
+},
+"greenhouse:axios:8502237": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Revenue Analyst",
+"company": "Axios"
+},
+"greenhouse:maravailifesciences:4762154005": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Logistics Coordinator II",
+"company": "Maravai LifeSciences"
+},
+"greenhouse:mechanicallicensingcollective:8239043003": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Royalty Finance  Analyst",
+"company": "Mechanical Licensing Collective"
+},
+"greenhouse:unanet:8234884003": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "AI Data Strategy Intern",
+"company": "Unanet"
+},
+"lever:lalamove:4fad6e36-9187-4f5c-b7f8-064c1299554c": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Driver Operations Associate",
+"company": "lalamove"
+},
+"ashby:agentmail:6dd66701-ba88-47a9-a497-b6f23585d26e": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Founding Strategy & Operations Associate",
+"company": "agentmail"
+},
+"ashby:savvy:e65d8aa4-59a6-4bcd-8c5b-86fa36ddfed2": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Strategy & Operations - GTM",
+"company": "savvy"
+},
+"workday:amerisbank|wd108|ameris_bank_careers:JR101352": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Premium Finance Financial Analyst",
+"company": "amerisbank"
+},
+"workday:avav|wd1|avav:9646": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Program Analyst",
+"company": "avav"
+},
+"workday:desjardins|wd10|desjardins2:R2615164": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business Analyst, Business Strategies",
+"company": "desjardins"
+},
+"workday:wwecorp|wd5|tko:R0009020-2": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business Operations Strategist / Airtable",
+"company": "wwecorp"
+},
+"ashby:sunset-studios:a252003c-1c56-4fc6-98e6-4cc453f4b74a": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "2027 NextGen Summer Internship - Studio Finance",
+"company": "Sunset Studios"
+},
+"workday:brunswick|wd1|search:JR-052404": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "IT Business Analyst - Transportation",
+"company": "Brunswick"
+},
+"workday:sorgenia|wd103|SorgeniaCareers:JR100073": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business Analyst",
+"company": "Sorgenia"
+},
+"greenhouse:oklo:6239167004": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Operations Associate",
+"company": "Oklo"
 }
 }

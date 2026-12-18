@@ -533,5 +533,70 @@
 "first_seen": "2026-12-18T16:11Z",
 "title": "Growth Strategy Intern (Mensch)",
 "company": "NEURA Robotics GmbH"
+},
+"greenhouse:humaninterest:8501650": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Recordkeeping Operations Associate",
+"company": "Human Interest"
+},
+"greenhouse:mbooth:8987775002": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Summer 2027 Intern, Strategic Partnerships",
+"company": "M Booth"
+},
+"greenhouse:seed:8239177003": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Strategy & Operations Associate",
+"company": "Seed"
+},
+"workday:capitalone|wd12|capital_one:R1008049-1": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Associate- Students & Grads Analyst Program Operations",
+"company": "capitalone"
+},
+"workday:emerysapp|wd501|ess:JR3636": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Job Cost Analyst",
+"company": "emerysapp"
+},
+"workday:emerysapp|wd501|ess:JR3486": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Project Cost Analyst - Heavy Civil Construction",
+"company": "emerysapp"
+},
+"workday:ercot|wd1|ercot_careers:R2582-1": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Settlements Verifiable Cost Analyst",
+"company": "ercot"
+},
+"workday:pg|wd5|1000:R000161521": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Business Technology Analyst,  Researcher- Product and Process Innovator",
+"company": "pg"
+},
+"workday:sunbeltrentals|wd1|sbcareers:2026-19538": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Pricing Analyst",
+"company": "sunbeltrentals"
+},
+"workday:zoll|wd5|zollmedicalcorp:R21169": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Inventory Control Analyst",
+"company": "zoll"
+},
+"lever:researchinnovations.com:ae220f59-a88e-4ad9-b848-a594e78f7a29": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Program Finance Analyst II",
+"company": "Research Innovations"
+},
+"smartrecruiters:IOTACommunitySchools:3743990017544456": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Front Operations Associate",
+"company": "IOTA Community Schools"
+},
+"workday:kendallgroup|wd503|Kendall_Careers:R-100993": {
+"first_seen": "2026-12-18T22:42Z",
+"title": "Procurement & Business Operations Coordinator",
+"company": "The Kendall Group"
 }
 }

@@ -595,7 +595,7 @@
 "company": "AO Garcia Agency"
 },
 "lever:aogarciaagency:23051aa8-f111-4d4d-8d1c-c839510f0e58": {
-"first_seen": "2026-12-18T16:11Z",
+"first_seen": "same posting, other city",
 "title": "Remote - Protection Planning Specialist",
 "company": "AO Garcia Agency"
 },
@@ -678,5 +678,70 @@
 "first_seen": "2026-12-18T22:42Z",
 "title": "Financial Crimes Quality Assurance (QA) Analyst II",
 "company": "Pathward, N.A. "
+},
+"lever:aogarciaagency:92eff988-e20e-41bd-9f39-f4de2b36bfa2": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:8af24fb5-3db6-4684-9c5f-af0b327e1432": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:b40d35c9-014d-467d-950f-9eabf74761ea": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:85f940c6-1e04-451d-854c-02e997ba5a5e": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:25003c85-830d-449f-9771-79845dd5d663": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:e3ed1b4a-62a4-498a-8086-57f60984fcf7": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"workday:dtna|wd5|dtna_affiliate:DT-20982": {
+"first_seen": "2026-12-19T15:26Z",
+"title": "Pricing Strategy and Planning Analyst II",
+"company": "dtna"
+},
+"workday:dtna|wd5|dtna_affiliate:DT-20190": {
+"first_seen": "2026-12-19T15:26Z",
+"title": "Treasury Financial Specialist",
+"company": "dtna"
+},
+"workday:jll|wd1|jllcareers:REQ555275": {
+"first_seen": "2026-12-19T15:26Z",
+"title": "Financial Analyst",
+"company": "jll"
+},
+"workday:usbank|wd1|us_bank_careers:2026-0036775": {
+"first_seen": "2026-12-19T15:26Z",
+"title": "Custody Operations Analyst",
+"company": "usbank"
+},
+"workday:usbank|wd1|us_bank_careers:2026-0038411-1": {
+"first_seen": "2026-12-19T15:26Z",
+"title": "Business Operations Analyst",
+"company": "usbank"
+},
+"lever:aogarciaagency:2192ea8c-bf3a-4043-8a04-5d49a9a00109": {
+"first_seen": "2026-12-19T15:26Z",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:1b1c6e55-5a87-49ef-9380-3861a6d69e26": {
+"first_seen": "2026-12-19T15:26Z",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
 }
 }

@@ -1,152 +1,158 @@
 {
+"greenhouse:armissecurity": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 1
+},
+"greenhouse:espresa": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 1
+},
 "greenhouse:pathward": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:pinterest": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"greenhouse:tyreeanddangelo": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"lever:dadavidson": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:paradigm": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 0
+},
+"workday:alterra|wd1|mammothmountain": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 0
+},
+"workday:bdx|wd1|external_career_site_spain": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:central1resources|wd10|central1": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
-"workday:enbridge|wd3|enbridge_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:huntington|wd12|hnbcareers": {
+"workday:dtna|wd5|dtna_affiliate": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
-"workday:moog|wd5|moog_external_career_site": {
+"workday:entandallergy|wd501|careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 0
+},
+"workday:jll|wd1|jllcareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 0
+},
+"workday:myhrhome|wd1|onemaincareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:nc|wd108|nc_careers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:starfish|wd501|careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:syneoshealth|wd12|syneos_health_external_site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 0
+},
+"workday:usbank|wd1|us_bank_careers": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:cyclicmaterialsinc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:electrosoft": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:obracapitalinc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "lever:aogarciaagency": {
 "status": "ok",
-"matches": 28,
-"checked": "2026-12-18T22:42Z",
+"matches": 26,
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "lever:grantstreet": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"smartrecruiters:BEUMERGroup1": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Bosch-HomeComfort": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:carlisle": {
 "status": "ok",
 "matches": 5,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"smartrecruiters:endava": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:NielsenIQ": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:SikaAG": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:VuoriInc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:freight|wd108|FXF_External_Career_Site": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-18T22:42Z",
+"matches": 1,
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:casestatus": {

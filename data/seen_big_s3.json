@@ -598,5 +598,50 @@
 "first_seen": "2026-12-18T22:42Z",
 "title": "Procurement & Business Operations Coordinator",
 "company": "The Kendall Group"
+},
+"workday:aig|wd1|aig:JR2604787": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Analyst, Financial Lines Underwriting",
+"company": "aig"
+},
+"workday:aig|wd1|aig:JR2603982": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Associate Actuary \u2013 A&H Pricing, North America",
+"company": "aig"
+},
+"workday:fiserv|wd5|ext:R-10408952": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Direct Express Operations Analyst",
+"company": "fiserv"
+},
+"workday:fiserv|wd5|ext:R-10403729": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Analyst II, Financial Crimes Compliance - Investigations",
+"company": "fiserv"
+},
+"workday:hrhub|wd3|euronext_career_page:R30351": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Finance processes analyst (V.I.E.)",
+"company": "hrhub"
+},
+"workday:pacificlife|wd1|pacificlifecareers:R18009": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Treasury Analyst",
+"company": "pacificlife"
+},
+"workday:umusic|wd5|umgus:UMG-28539": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Universal Music Group 2027 Summer Internship Program: Brand & Label Opportunities: Operations (Multiple Locations: CA, FL, NY & TN)",
+"company": "umusic"
+},
+"workday:umusic|wd5|umgus:UMG-28537": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Universal Music Group 2027 Summer Internship Program: Corporate Opportunities: Operations (Multiple Locations: CA, NY)",
+"company": "umusic"
+},
+"smartrecruiters:intuitive:744000168004679": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Brand and Content Strategy Intern",
+"company": "Intuitive"
 }
 }

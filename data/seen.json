@@ -1285,7 +1285,7 @@
 "company": "CarMax"
 },
 "workday:carmax|wd1|external:JR-188006-1": {
-"first_seen": "2026-12-17T21:17Z",
+"first_seen": "same posting, other city",
 "title": "Business Operations Associate",
 "company": "CarMax"
 },
@@ -1595,7 +1595,7 @@
 "company": "SpaceX"
 },
 "greenhouse:spacex:8994225002": {
-"first_seen": "2026-12-19T17:40Z",
+"first_seen": "same posting, other city",
 "title": "Supply Chain Planner (SpaceXSI)",
 "company": "SpaceX"
 },
@@ -1638,5 +1638,30 @@
 "first_seen": "2026-12-19T17:40Z",
 "title": "Financial Modeling Analyst \u2013 Affordable Housing Investments (St. Petersburg, FL)",
 "company": "Raymond James"
+},
+"workday:davita|wd1|dkc_external:R0466049": {
+"first_seen": "2026-12-19T22:16Z",
+"title": "Business Analyst, Strategic Insights",
+"company": "DaVita Kidney Care"
+},
+"workday:mpc|wd1|mpccareers:00025799": {
+"first_seen": "2026-12-19T22:16Z",
+"title": "Business Systems Analyst \u2013 Refining Digital Operations",
+"company": "Marathon Petroleum Corporation"
+},
+"workday:papajohns|wd1|PapaJohnsCareers:0000002176": {
+"first_seen": "2026-12-19T22:16Z",
+"title": "2027 Summer Intern - Supply Chain",
+"company": "Papa Johns"
+},
+"workday:revelyst|wd1|EXTERNAL_REVELYST:R0013713": {
+"first_seen": "2026-12-19T22:16Z",
+"title": "Demand Planner",
+"company": "Revelyst"
+},
+"workday:tysonfoods|wd5|TSN:R0497161-3": {
+"first_seen": "2026-12-19T22:16Z",
+"title": "Associate Administrator Operations - 2nd shift - Monroe Plant",
+"company": "Tyson Foods"
 }
 }

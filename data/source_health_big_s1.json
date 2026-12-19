@@ -2,169 +2,139 @@
 "greenhouse:avetta": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:bluestatedigital": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:cooksys": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"greenhouse:crfamilyofcompanies": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:housecall": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:imafinancialgroup": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:plexusworldwidellc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:rubrik": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:schonfeld": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"greenhouse:spyretherapeutics": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:try-picnic": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "lever:qualdoc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "lever:torchdental": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:davistechnologymanagement": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"ashby:hims-and-hers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"ashby:lambda": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:range": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
-"workday:beautyhealth|wd12|beautyhealthcareer": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:hyperiongrp|wd3|broadbean_external": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
+"ashby:rutter": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 1
 },
 "workday:nature|wd108|externalcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:sibelco|wd502|sibelco-careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:thgrp|wd12|envita": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:fernstone": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:sovra": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 0
+},
+"smartrecruiters:anpublishing1": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:HarvardUniversity": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:InternationalSOSGovernmentMedicalServices": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"smartrecruiters:Konecranes": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:newyorkpsychotherapyandcounselingcenter": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:daylight": {

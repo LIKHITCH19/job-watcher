@@ -1543,5 +1543,45 @@
 "first_seen": "2026-12-18T21:13Z",
 "title": "Analyst, Central Strategy - GPS",
 "company": "Salesforce"
+},
+"greenhouse:spacex:8993709002": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Production Scheduler (Starship Mechanisms)",
+"company": "SpaceX"
+},
+"workday:boeing|wd1|external_careers:JR2026527447-1": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Material Planner \u2013 Millennium Space Systems",
+"company": "Boeing"
+},
+"workday:carmax|wd1|external:JR-120064-1": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:galderma|wd3|external:JR022296-1": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Galderma Summer 2027 Intern: Finance",
+"company": "Galderma"
+},
+"workday:healthcare|wd1|Search:R01135972": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Logistics Transportation Analyst",
+"company": "Solventum"
+},
+"workday:healthcare|wd1|Search:R01136283": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Supply Chain Analyst",
+"company": "Solventum"
+},
+"workday:kla|wd1|search:2642208": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Trade Operations Analyst",
+"company": "KLA"
+},
+"workday:zebra|wd501|Zebra_careers:JR104407": {
+"first_seen": "2026-12-19T00:37Z",
+"title": "Sourcing and Procurement Specialist, II",
+"company": "Zebra Technologies"
 }
 }

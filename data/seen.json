@@ -1583,5 +1583,60 @@
 "first_seen": "2026-12-19T00:37Z",
 "title": "Sourcing and Procurement Specialist, II",
 "company": "Zebra Technologies"
+},
+"greenhouse:spacex:8994254002": {
+"first_seen": "same posting, other city",
+"title": "Supply Chain Planner (SpaceXSI)",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8994232002": {
+"first_seen": "same posting, other city",
+"title": "Supply Chain Planner (SpaceXSI)",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8994225002": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Supply Chain Planner (SpaceXSI)",
+"company": "SpaceX"
+},
+"smartrecruiters:CityOfNewYork:3743990017550461": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Analyst - Property and Aggregate Revenue",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017550521": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Data Analyst - Data Analytics and Reporting",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017550506": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Business Intelligence Analyst",
+"company": "City of New York"
+},
+"workday:curtisswright|wd1|CW_External_Career_Site:JR14585": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Financial Analyst",
+"company": "Curtiss-Wright Corporation"
+},
+"workday:gdit|wd5|external_career_site:RQ233824-1": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Logistics Analyst",
+"company": "General Dynamics Information Technology"
+},
+"workday:generac|wd5|External:JR19431": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Operations Strategy & Transformation Intern",
+"company": "Generac"
+},
+"workday:jci|wd5|jci:WD30279515": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Operations Analyst",
+"company": "Johnson Controls"
+},
+"workday:raymondjames|wd1|RaymondJamesCareers:R-0014204": {
+"first_seen": "2026-12-19T17:40Z",
+"title": "Financial Modeling Analyst \u2013 Affordable Housing Investments (St. Petersburg, FL)",
+"company": "Raymond James"
 }
 }

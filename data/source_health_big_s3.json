@@ -1,218 +1,158 @@
 {
-"greenhouse:allworthfinancial": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"greenhouse:alpaca": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
 "greenhouse:carvana": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
+},
+"greenhouse:hotmartcareersen": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 1
 },
 "greenhouse:humaninterest": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:intersystems": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:mbooth": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:msfcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:planetlabs": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:seed": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:strategichr": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "lever:xsolla": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:capitalone|wd12|capital_one": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:elementfleet|wd3|external_career_site": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:emerysapp|wd501|ess": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:ercot|wd1|ercot_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:pg|wd5|1000": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:psu|wd1|psu_staff": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:son|wd108|nebraskastatecareers": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-18T22:42Z",
+"matches": 1,
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "workday:sunbeltrentals|wd1|sbcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:wwecorp|wd5|on_location": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:zoll|wd5|zollmedicalcorp": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:act1federal": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:bradken": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:comfrt": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "greenhouse:high-volume": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "lever:distro": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "lever:researchinnovations.com": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:clickhouse": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"ashby:Coinflow": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:neura-robotics-gmbh": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
+},
+"ashby:wolfjaw-careers": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-19T15:26Z",
+"fails_in_row": 1
 },
 "smartrecruiters:Dungarvin": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:IOTACommunitySchools": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"smartrecruiters:SmithsGroup2": {
-"status": "ok",
-"matches": 5,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "smartrecruiters:TurnerTownsend": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:challengemfg|wd503|challenge-mfg_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
-"fails_in_row": 0
-},
-"workday:kendallgroup|wd503|Kendall_Careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:42Z",
+"checked": "2026-12-19T15:26Z",
 "fails_in_row": 0
 },
 "ashby:oligo": {

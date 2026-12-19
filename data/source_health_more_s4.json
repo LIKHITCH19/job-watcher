@@ -1,1053 +1,807 @@
 {
-"oraclecloud:eknh.fa.em2.oraclecloud.com/CX_6001": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
 "oraclecloud:ehtl.fa.us6.oraclecloud.com/CX": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 0
 },
 "paylocity:83b06726-55ad-44da-b5e8-7b109cf5039d": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 0
-},
-"oraclecloud:ebxr.fa.us2.oraclecloud.com/CX_1": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 0
-},
-"adp-myjobs:bradycorp": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 0
 },
 "jazzhr:guerrawealthadvisors": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 0
-},
-"paylocity:d2f1c9dc-8861-4f3c-8989-8484dbf55c98": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:698cec10-d0ae-478e-a7d4-3b2743634907": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:fda0ce0a-b845-4005-9725-e9ad1ac0dd3d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:b681971e-e0ad-4f0a-a458-a0a76bdd49d5": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:f415323c-8cf7-42b8-9a19-5238c0a96f7e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:4edeba66-aa68-4e4c-b0e8-1d552dd5739f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:b002fb25-95b0-4c7c-8a7a-2538d995d835": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:22857e96-d8ad-440b-adfe-d254d80c8b71": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:35dd981f-0dbf-4b80-9128-ea33a594fe3e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:67a844e1-08bc-4b2b-b25d-7100aefe6272": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:6492454a-d505-4907-ae94-cf0be22e4cc4": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:86e406e0-2bfb-46ff-b613-fa0bffe61f79": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:39202cec-baeb-4747-bdc5-2930c8f43a47": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
 },
 "oraclecloud:estm.fa.em2.oraclecloud.com/CX_1001": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 0
-},
-"paylocity:f5e3272d-43b9-4c97-aca3-490b1f48850b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:e48fa797-ce91-4d50-b81e-d93ea7e1a2e0": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:a2cef9c4-30e3-4528-9ed2-4982fea53b50": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:7e7e25ef-bf22-433d-83af-8366045fe215": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:1ae584bd-8abb-40de-ae75-92b04462eafa": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:79974b9e-ca6b-4f43-b986-c823f60f848c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:a8590bda-2f17-4a4e-8c2e-1c0225fe6969": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:5df03517-de61-43ad-bcc4-2de4f47eca7f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:30b707d9-db8f-4cde-8102-8a4f8c413252": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:9fc71fa4-9f39-401e-82e6-1c818d005220": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:eb6a0275-580d-4fdb-83bd-3fa6633603ef": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:7f991ae0-b9f2-433e-9da6-38e47ac85756": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:f2620717-15d0-464b-8442-a90f2d7c3695": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:45d5f3a0-2fbc-4bf7-ba3b-9bc52b55f513": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:0805c82f-506a-4f79-b0f3-40bfe2bc6e6b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:53ee1474-1182-440c-a6d5-6063f0649e4b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
 },
 "paylocity:52f88e5a-812f-4386-8ebe-7b27b0208700": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:0cd01fb3-5813-4df5-90f3-bee47a3edb76": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
 },
 "paylocity:cdf0d10b-307f-4f01-8344-5ef607ddafc8": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
-},
-"paylocity:ab8517c1-cc70-4aa5-9ff8-053bf360d231": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:50421ef9-e168-413a-9c43-68eabe0bd7b8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
-},
-"paylocity:0955774e-d520-4a0e-8145-02f77b09100a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 4
 },
 "paylocity:a6bb2c61-8ed5-4bd9-99d7-8aa25c93983f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
 },
 "paylocity:e7edcb75-3422-4196-acfe-479e1d1de3a4": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:a88eafd9-f1a5-46c2-a504-46f2ec8123f6": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:9f5f35fe-1c7a-42a4-8224-18397196af01": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:41c73a8c-e7e5-4e3e-940e-4377629ea5a8": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:c5c4137e-7077-4f4c-8541-534f75c7869e": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:1ace16ce-a27f-473a-8355-ca9c9c43a3c6": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:d56c755f-3b17-4a98-a50d-2d7cb90ed724": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 0
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:7015b41f-9cfe-4a68-838b-35dee30f38f9": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:9fcde0af-5ac5-4a9f-b9cd-ea39f9d52f94": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:beca8f87-7ec6-4e58-9d01-7f847e9b9b9f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 4
 },
-"paylocity:cc766b8a-5d71-4a55-89a7-51e61f2b32d6": {
+"paylocity:c723242e-c776-47b9-8825-20c1877c8ff3": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:33cbc989-07f1-4337-916f-1ef24ff3f3e3": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:3dc63d4f-ecf9-4130-832a-610103cef7d8": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:5399d07c-bf40-4e9c-935c-d246fca34123": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:fbe709c7-35b6-4ced-b75d-9087bb76a4e2": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:572c201f-7aa5-400a-936b-49418a8d98e1": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:cd26a34b-acbd-4a27-b6be-4393671609b7": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:8a87df2e-f8c5-4e4a-b7fb-4f2512a06a17": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:b5ff23e4-da00-4c18-807f-9a177383eccb": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:6515a201-4be2-4d08-a887-75956a98ab2e": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:0f3ed00e-4291-47c3-99cb-5d052bd19190": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
 },
-"paylocity:500f7cb9-4f4c-4d76-bd84-c71d1676731b": {
+"paylocity:64ade85b-177b-442d-80e5-b4a825a17953": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:7e60815e-c0c1-4d69-8693-8476df238fde": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:0a7d4d9a-bc92-4826-8481-a7946feb088e": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:5fa097b6-3efb-44e3-ac14-63b552482650": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:51ea68bb-1bab-467d-89a7-f55fce6e8647": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:94e30c7b-a1a0-4057-a153-fa7db7ee475a": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:fce89b6a-1b70-45b3-bfcb-c3b558989aac": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:26a109a2-880e-48e5-8daf-36ba19e2e553": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:5a86ce3c-035a-49df-a3bb-5ba54ca73f7e": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:1dcc0001-1f08-4cc9-b1d8-a858aa208494": {
+"paylocity:1d806205-e411-49a1-be73-702909af61eb": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:819ea64f-aa09-4c16-a452-831cdb4d8a2a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:beb98d2c-b30f-47df-adee-d9c41622f147": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:a172cfa2-cb42-4e4b-b8b4-10df5f7328c4": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:bed7180f-4212-4fdf-bae9-920532f9571c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:a406a686-5bb4-41c4-9886-5b2c10945a3b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:8c76dc85-791d-403f-847d-925ade19b8fc": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
-},
-"paylocity:b1b730d9-e7ef-4895-8aa2-f8c9a7e6f6f1": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:d030057c-f5a9-4605-8476-8cce4ce29ba8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:dd292f87-127a-4efe-9d6c-4357bf4d425a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:097dd9d2-3aaa-4c17-af4e-7fd72c47f764": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:ef4027d9-717d-4479-a76d-d54dc57ee004": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 4
 },
 "paylocity:5c837d21-9fb0-46c6-9723-03362ec5874f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:0af1930b-37e8-454b-8696-70102f9dd43d": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:5683180c-b06e-4958-9822-4ce3d4bfcad8": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:a85199a3-9d37-497d-9d03-ff2214cca4cb": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:83c7c95c-27a1-4b11-9be6-f6db51069573": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:3586cd88-7e92-4017-a05a-db0d4658c449": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
+},
+"paylocity:4031df96-4a00-499b-9c42-f997ed89c743": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:0eb7cb65-ba5e-4694-a74f-130dbd3a7e32": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:304a2a70-2ace-4d86-bccf-f5dde92934c2": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:df12c878-b0e7-4233-859f-1a043354e45a": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:b54bab45-1e0b-4926-870f-bbfece25eebd": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
+},
+"paylocity:a267d910-0c23-4273-bbc9-e84387b4f1c6": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:9514fccb-e497-4346-a3c1-2fecea3544cf": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:b41970ef-a669-4fcb-adee-49e43cd8844e": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:df3323b9-e77c-4d93-8a04-04a42f6948a4": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:c9927c35-aadf-4ad5-8b9f-4f8529dd4668": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:89a267cd-78d9-467b-aadd-371d3a0cc575": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
 },
-"paylocity:076ee35d-2815-45ca-a6dc-38be74644a87": {
+"paylocity:cfd0cb36-a4e2-433c-8f0d-9a6624a22e3f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:9027c53c-ce14-483d-9b35-e47dc561ea30": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:bbadc809-9079-4672-a357-494bcff0179d": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:65cfc784-10e9-4c9c-bf99-d03397d6baf9": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:c7f14e48-912c-4674-8cb0-226ee8c6ff90": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
+},
+"paylocity:d7b1e79c-6dc2-4c5b-9478-35c4c44cbcae": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:542f58fe-ec31-4724-adba-0f61f7004e1a": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:ff87d053-3776-4092-933a-9065bc0c6316": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:7685f94c-8425-442b-af1b-819c21902c16": {
 "status": "ok",
 "matches": 3,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 0
 },
-"paylocity:72cbfb95-4d79-4227-9f07-921dacc58b17": {
+"paylocity:ce06498c-4f70-4f08-a17f-130970ed1e48": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:3ddc80ce-76e0-4b3e-9e84-0b5790483e5b": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:b538b5f4-6262-48d4-8fb2-12c7fe64c3ba": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:5ab73699-5803-4141-b75b-f22668098de5": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:ca3794dd-0ba1-4022-a734-6b353b5ed91f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:49907d9f-fe18-492f-a368-688c3a413624": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:e1fe1c1a-c33a-454f-b0b5-7fe339baea20": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
-"paylocity:f0ae6af9-ab0c-49f7-abec-b90466df0668": {
+"paylocity:f634b139-f69a-45fe-9da7-c60d7f867abe": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:2c578601-247b-4c50-a202-4f760901e2bc": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "adp-myjobs:wwtexternalcareersite": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 0
-},
-"paylocity:b20c20aa-08e8-4814-a8a3-8db2c7dfe049": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:c54936f6-0e3d-4058-8d7a-786237806b57": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
 },
 "paylocity:ce6a4fc7-9d89-4ff8-8c4b-5e9928a90ea1": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:92c73243-af6d-405b-a26c-ad3a1b7fc354": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:2cdcc2e0-8670-471b-a491-34ac12ac8e3a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
 },
 "paylocity:90bb59e0-b895-476c-9c77-244a064b81fa": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
-"paylocity:fb62ec41-f2e2-4ab5-a79c-540cb3c81e04": {
+"paylocity:dde15210-4675-4273-9417-3dded7e99ae6": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
-},
-"paylocity:125fd2ad-76c1-4a6c-8aac-05b75d70fd70": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:70960cce-183b-48d4-8d50-4a1142fbed76": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:7d207554-7189-44d5-a691-0d6822ee19d8": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "jazzhr:superordinarytalentllc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 0
 },
 "paylocity:935c0926-1226-41a1-9f2f-665b35aca424": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:425f75ee-0834-47a1-987c-e3efcce27e44": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:2f14caa2-2549-4831-bf0e-ad51c4acfde5": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:8bcecd4e-3452-4804-9d66-13d3fc1fb5de": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:6628a42c-fccd-4034-9b23-5471e453706f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:2ad821a8-5e70-4e61-9b8e-0ae33b7a75b0": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:ae500842-1870-48f7-9506-f08c4f0881b8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:6f09a60e-20ba-46fa-97d5-c37accd84f7c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 3
 },
-"paylocity:7ae93f7d-fb67-4fac-bcfe-5a637a4c91ce": {
+"paylocity:870ce23f-ab49-4da1-8a69-17c67f08920c": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:eed47214-11e4-4768-a2c5-617ce325e5f2": {
+"paylocity:0e3a60a3-c58a-453a-bb2d-d5ec531fdf71": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:2a10ee52-37ca-4888-b8e2-197d664f2110": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:d68dbe21-3f33-4fed-b4a2-c83710ed47b2": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:e94008a0-59fb-4dd9-b245-84ba4e9191c9": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:1ce5e4ec-7fcf-4f8f-afbc-c3ed1bd2c9cd": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:ada482e9-bd3d-44da-b423-a474229954d5": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:342e5e9c-bc18-4202-97b7-bf360ffbf0bc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:723be166-2e0d-442f-8e6d-5fa66d109392": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:c18ffa1e-448b-4f9e-b3c8-1ecde2d59268": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 4
 },
 "paylocity:2bedc2ba-fcbe-4f09-84ac-14add1c2f9f4": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
-"paylocity:d4447541-be32-4a64-81e4-fa735e6e2ec4": {
+"paylocity:a9042417-a453-4272-92a0-ed40b432be41": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:719113c6-23ec-462a-bddc-77b89ee37aae": {
+"paylocity:e6faad5a-c054-4149-a329-b2ed10cea1e6": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:af8dc71e-ca4f-4ae7-95bb-3de8cde5682a": {
+"paylocity:a924d177-86e7-415a-b2b2-9fa769eb65e0": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:2d62d866-080b-491e-b84f-e48990b09fb6": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:9477211d-50e9-41e3-96e7-bb392bb3d02f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
+},
+"paylocity:d146b230-a1f6-4feb-b84d-990ec03628c0": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:46a221a4-fcb5-417e-bf52-c07f0b91f3e9": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:e3032e51-b6c3-4071-887e-2ea4e78f14d3": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:5794162e-d3af-435d-9590-08ddd47da05c": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:c5db6eed-86b4-4e41-9e44-16cf7128b263": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
 },
-"paylocity:de82d0a6-c916-4b5b-8a28-db0ecc80a630": {
+"paylocity:8f892f9e-0c5a-4476-9e1c-6e6fb08c5d84": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:0844bcbc-bc5c-45ed-8674-5fe440c4e57a": {
+"paylocity:825746d5-cff3-4fd5-9ab8-be15e073495d": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:475fc1a7-998e-4685-aa7d-3b65c7774a42": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:b0796f65-95c4-402b-93f3-625a91a7e3d8": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:28d6715c-0d26-427f-b4dd-4ac32280d20c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
 },
 "paylocity:b0c56ee3-5a77-434f-b388-5598738a647c": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
-"paylocity:2394fa76-b112-4697-b410-fab307ece264": {
+"paylocity:f6947323-dde7-440d-ad8c-4fcc452c55b1": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:8ea395c8-3d00-421a-a9f1-1b1c4058bb40": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:a8eef771-0c82-413f-954c-9d569d82b843": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 0
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:e8d735c9-75c7-4a85-9831-6567316a9d77": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
 },
-"paylocity:102517dc-20ab-4b97-8435-046ee9b7946d": {
+"paylocity:f6d1a895-3fd4-43c1-af7d-a535f4b51993": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:151d93a9-8478-4c9f-982a-58ebd763209c": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:036c6a45-95bf-4988-856e-5d0a1c198827": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:c9ce5553-4bb0-44f9-b18c-7d4be3425c23": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:b55a370b-735d-4e17-af58-69b05116be75": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
 },
-"paylocity:5e9db82c-7131-45f8-80ec-9d64a8a8232b": {
+"paylocity:000a8df3-4048-4f9a-b40d-ddfb0d3bdb62": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:c21cd705-6065-4009-bd75-877828b62921": {
+"paylocity:64931953-2b0a-4c21-8c2e-edd4c7977d3e": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:5f7191f3-a625-4cbf-a475-23d12369ca89": {
+"paylocity:70156c23-7b81-47ab-92da-a46113c55965": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:8b3e3c38-38f1-47a0-905d-d18f49566cc0": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
-"paylocity:c8e423db-a6bb-4e9f-9424-a47e3018a41c": {
+"paylocity:5dcee49c-68b1-43b5-8ac8-53a01b2a7045": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
-"paylocity:b995c428-7e07-4957-abb3-f1d2f73fac15": {
+"paylocity:88de2d76-3ddd-49b0-9458-9182012ed01a": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:00c39e06-8422-4122-8d62-d9bbfa004737": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:215ec5ba-df71-46b1-a872-74d662cec423": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:653443b5-a73b-4e00-a6ee-01d4e846e227": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:89f3b6a5-5f7d-43c5-8c0e-038900b718e8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
 },
 "paylocity:8b6e359a-3fa1-460f-8851-849ef2b341c0": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:3e463385-a437-418e-aba1-77374334b917": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:1a0be996-c080-4348-9253-eaa72a660ff1": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 2
 },
-"paylocity:9a00fc46-1d7b-4d65-9385-325bdc8268dc": {
+"paylocity:63df1d84-4869-4bff-ae1f-eb06301161d0": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:de683f38-674c-4e1e-897b-e915c6b3976a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
-},
-"paylocity:5aef4ebb-0631-470e-8967-8f19d7286b98": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:db80eaf1-d3cf-4b07-80f0-11eee91fe0c6": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
 },
-"paylocity:1931c402-02da-4eb0-8d78-961188f77ada": {
+"paylocity:898adfe4-a10b-4a31-8386-0781c64ab8bb": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:ac5ff452-c53e-4fde-b466-dc6f1ad1b827": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:0acb21f9-a779-4ccf-8fba-9d9bc3a24316": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:28d43e5b-64d9-4be7-ad85-472bf9ba4dac": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:d2af633d-7fac-4452-87e6-97d01e187ee8": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 4
 },
 "paylocity:583cbcec-2052-46af-a7d7-11e17bbcdaa7": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
-},
-"paylocity:1cff5ce9-dab2-438c-be4a-bb02f4e9b2cb": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 4
 },
 "paylocity:c656f99c-18e1-40a6-bb44-482b86df8a2f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 4
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 5
 },
-"paylocity:b1e8c19e-977f-41ec-89e7-a138ab6e72eb": {
+"paylocity:638d4357-04af-435d-91c9-609f179aa1e4": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
 },
 "paylocity:1cef3398-9589-4c13-9b32-d1344c186c71": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
-},
-"paylocity:c20c50e7-d8a9-4afb-9ce5-fed1e8d6f570": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 3
 },
 "paylocity:225dc00e-06dd-49e1-a0b9-08c738a67f1f": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 3
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 4
 },
 "paylocity:a7c78205-cf81-484c-ab9d-5301c351bbeb": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:fc47e7cf-876c-4e7c-94af-3059f1338401": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:4295ea55-0cdf-49e1-9699-86e4ed830863": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 5
-},
-"paylocity:a7a7fb3f-eafc-4853-9946-813fcdb09059": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:3f3855fd-0b1d-4579-9c78-1f6bbd1aae0d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:045b4d7e-6699-47fd-8952-b6ef922dc24d": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
-},
-"paylocity:9043d9d5-bb4e-488a-9d0e-404bdca74565": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "paylocity:6ae71e34-7c28-47ad-9dd6-84d920ac5cee": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
+},
+"paylocity:fa6440b1-78e6-470a-9af2-01516b11dfde": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 1
+},
+"paylocity:8b0eeb43-0438-4b4e-9fac-5f3070b0cd7b": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:f909a982-c5bb-4d29-a483-318519acb064": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 2
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 3
 },
-"oraclecloud:iaaley.fa.ocs.oraclecloud.com/CX_1": {
+"paylocity:b3066bdd-4d2c-4760-817a-0480eee0b467": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
+"checked": "2026-12-19T17:17Z",
 "fails_in_row": 1
 },
 "paylocity:dc35b8ac-ef09-474e-9653-0b45daebda10": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-18T22:26Z",
-"fails_in_row": 1
+"checked": "2026-12-19T17:17Z",
+"fails_in_row": 2
 },
 "workable:staff4me": {
 "status": "http 404",

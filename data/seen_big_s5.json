@@ -588,5 +588,25 @@
 "first_seen": "2026-12-19T15:27Z",
 "title": "FP&A Analyst",
 "company": "johnsonbrothers"
+},
+"workday:jsrglobal|wd1|kbi_biopharma:R00008841": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "SAP Systems Analyst (Finance & Integration)",
+"company": "jsrglobal"
+},
+"workday:jsrglobal|wd1|kbi_biopharma:R00008842": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "SAP Systems Analyst (Supply Chain & Logistics)",
+"company": "jsrglobal"
+},
+"workday:shelterinsurance|wd5|careers:R0009393": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Financial Operations Specialist I",
+"company": "shelterinsurance"
+},
+"workday:thrivent|wd5|external:REQ-49388-1": {
+"first_seen": "2026-12-19T22:01Z",
+"title": "Financial Services Field Internship - Nashville or Fairview, TN",
+"company": "thrivent"
 }
 }

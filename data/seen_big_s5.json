@@ -613,5 +613,50 @@
 "first_seen": "2026-12-20T15:39Z",
 "title": "Customer Care Business Analyst (REMOTE)",
 "company": "signetjewelers"
+},
+"workday:globalhr|wd5|rec_rtx_ext_gateway:01892318": {
+"first_seen": "same posting, other city",
+"title": "Financial Analyst (P2), Program Controls *HYBRID*",
+"company": "globalhr"
+},
+"workday:bcbst|wd1|external:R-52379-1": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Financial Analyst",
+"company": "bcbst"
+},
+"workday:corteva|wd5|corteva:248549W": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Production Planner/Regional Planner",
+"company": "corteva"
+},
+"workday:corteva|wd5|corteva:248548W": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Production Scheduler/Production Planner",
+"company": "corteva"
+},
+"workday:ghr|wd1|lateral-emea:25045043-1": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Finance Analyst",
+"company": "ghr"
+},
+"workday:globalhr|wd5|rec_rtx_ext_gateway:01894706": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Financial Analyst (P2), Program Controls *HYBRID*",
+"company": "globalhr"
+},
+"workday:hl|wd1|lateral:R3825": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Financial Analyst, Dispute Resolution Consulting",
+"company": "hl"
+},
+"workday:hysteryale|wd1|hyster-yalecareers:R8681": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Parts Inventory Analyst I-II",
+"company": "hysteryale"
+},
+"workday:sou|wd1|southern_oregon_university:R0001249": {
+"first_seen": "2026-12-20T22:17Z",
+"title": "Budget Analyst",
+"company": "sou"
 }
 }

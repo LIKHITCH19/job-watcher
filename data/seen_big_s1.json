@@ -513,5 +513,15 @@
 "first_seen": "2026-12-19T22:01Z",
 "title": "Pricing Analyst",
 "company": "nationalindemnity"
+},
+"workday:bcbsmn|wd5|bluecrossmn:R0006978-1": {
+"first_seen": "2026-12-20T15:39Z",
+"title": "Associate Operations Business Analyst - Claims",
+"company": "bcbsmn"
+},
+"workday:bcbsmn|wd5|bluecrossmn:R0006903": {
+"first_seen": "2026-12-20T15:39Z",
+"title": "Pharmacy Business Segment Analyst",
+"company": "bcbsmn"
 }
 }

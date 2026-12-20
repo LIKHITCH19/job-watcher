@@ -1,81 +1,99 @@
 {
-"greenhouse:defenseunicorns": {
-"status": "http 404",
-"matches": 0,
-"checked": "2026-12-20T15:39Z",
-"fails_in_row": 1
-},
 "greenhouse:humaninterest": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
 },
 "greenhouse:mbooth": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
-},
-"greenhouse:ultimate": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-20T15:39Z",
-"fails_in_row": 1
-},
-"greenhouse:umojabiopharma": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-20T15:39Z",
-"fails_in_row": 1
-},
-"greenhouse:understoodcare": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-20T15:39Z",
-"fails_in_row": 1
 },
 "workday:capitalone|wd12|capital_one": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
+"fails_in_row": 0
+},
+"workday:emerysapp|wd501|ess": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-20T22:17Z",
+"fails_in_row": 0
+},
+"workday:gevernova|wd5|only_confidential_executive_recruiting": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-20T22:17Z",
+"fails_in_row": 0
+},
+"workday:parexel|wd1|parexel_external_careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
 },
 "workday:son|wd108|nebraskastatecareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
+"fails_in_row": 0
+},
+"workday:thehartford|wd5|careers_external": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-20T22:17Z",
+"fails_in_row": 0
+},
+"workday:umusic|wd5|umgus": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
 },
 "greenhouse:act1federal": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
 },
 "lever:researchinnovations.com": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
 },
 "ashby:neura-robotics-gmbh": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
 },
 "smartrecruiters:intuitive": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
 },
 "smartrecruiters:IOTACommunitySchools": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T15:39Z",
+"checked": "2026-12-20T22:17Z",
 "fails_in_row": 0
+},
+"workday:kendallgroup|wd503|Kendall_Careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-20T22:17Z",
+"fails_in_row": 0
+},
+"greenhouse:defenseunicorns": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-20T15:39Z",
+"fails_in_row": 1
 },
 "greenhouse:hotmartcareersen": {
 "status": "http 404",

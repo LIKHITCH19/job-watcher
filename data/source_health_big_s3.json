@@ -1,188 +1,80 @@
 {
-"greenhouse:carvana": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
+"greenhouse:defenseunicorns": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-20T15:39Z",
+"fails_in_row": 1
 },
 "greenhouse:humaninterest": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"greenhouse:intersystems": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "greenhouse:mbooth": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
-"greenhouse:msfcareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
+"greenhouse:ultimate": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-20T15:39Z",
+"fails_in_row": 1
 },
-"greenhouse:planetlabs": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
+"greenhouse:umojabiopharma": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-20T15:39Z",
+"fails_in_row": 1
 },
-"greenhouse:seed": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"greenhouse:strategichr": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"lever:xsolla": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:aig|wd1|aig": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
+"greenhouse:understoodcare": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-20T15:39Z",
+"fails_in_row": 1
 },
 "workday:capitalone|wd12|capital_one": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:emerysapp|wd501|ess": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:ercot|wd1|ercot_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:fiserv|wd5|ext": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:hrhub|wd3|euronext_career_page": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:pacificlife|wd1|pacificlifecareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "workday:son|wd108|nebraskastatecareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:umusic|wd5|umgus": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "greenhouse:act1federal": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"greenhouse:bradken": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"greenhouse:comfrt": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"greenhouse:high-volume": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"lever:distro": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "lever:researchinnovations.com": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"ashby:clickhouse": {
-"status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "ashby:neura-robotics-gmbh": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"smartrecruiters:Dungarvin": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "smartrecruiters:intuitive": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "smartrecruiters:IOTACommunitySchools": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"smartrecruiters:TurnerTownsend": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
-"fails_in_row": 0
-},
-"workday:kendallgroup|wd503|Kendall_Careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-19T22:01Z",
+"checked": "2026-12-20T15:39Z",
 "fails_in_row": 0
 },
 "greenhouse:hotmartcareersen": {

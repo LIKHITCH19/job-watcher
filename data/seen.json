@@ -1663,5 +1663,25 @@
 "first_seen": "2026-12-19T22:16Z",
 "title": "Associate Administrator Operations - 2nd shift - Monroe Plant",
 "company": "Tyson Foods"
+},
+"workday:cardinalhealth|wd1|ext:20186343": {
+"first_seen": "2026-12-20T17:50Z",
+"title": "Operations Internship (Summer 2027)",
+"company": "Cardinal Health"
+},
+"workday:hcmportal|wd5|search:R26046629": {
+"first_seen": "2026-12-20T17:50Z",
+"title": "Airline Financial Planning & Analysis (FP&A) Supervisor | 202",
+"company": "UPS"
+},
+"workday:trimble|wd1|TrimbleCareers:R58432": {
+"first_seen": "2026-12-20T17:50Z",
+"title": "Business Analyst - Managed Services",
+"company": "Trimble Inc."
+},
+"workday:vfc|wd5|vfc_careers:R-20261210-0017-1": {
+"first_seen": "2026-12-20T17:50Z",
+"title": "Kipling: Financial Analyst, FP&A",
+"company": "VF Corporation"
 }
 }

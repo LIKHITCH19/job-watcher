@@ -1693,5 +1693,65 @@
 "first_seen": "2026-12-21T14:07Z",
 "title": "Procurement Analyst",
 "company": "American Electric Power"
+},
+"workday:genpt|wd1|Careers:0000041317": {
+"first_seen": "same posting, other city",
+"title": "Distribution Center Inventory Control Associate",
+"company": "Motion"
+},
+"workday:genpt|wd1|careers:0000041317": {
+"first_seen": "same posting, other city",
+"title": "Distribution Center Inventory Control Associate",
+"company": "Genuine Parts Company"
+},
+"workday:ourhrconnect|wd501|SCBlues:R1053498-1": {
+"first_seen": "same posting, other city",
+"title": "Analyst, Business Test II",
+"company": "BlueCross BlueShield of South Carolina"
+},
+"ashby:zuru:5e10f689-a841-4d32-b97e-7ee1f29fe8a4": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Logistics Analyst",
+"company": "ZURU"
+},
+"workday:carmax|wd1|external:JR-191954": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:copeland|wd5|copeland_external_careers_page:JR120348": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Logistics Coordinator",
+"company": "Copeland"
+},
+"workday:genpt|wd1|Careers:0000038340": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Distribution Center Inventory Control Associate",
+"company": "Motion"
+},
+"workday:genpt|wd1|careers:0000038340": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Distribution Center Inventory Control Associate",
+"company": "Genuine Parts Company"
+},
+"workday:marmon|wd501|marmon_careers:JR0000047459-1": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Material Management / Inventory Control Intern",
+"company": "Marmon Utility LLC"
+},
+"workday:ourhrconnect|wd501|SCBlues:R1053497-1": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Analyst, Business Test II",
+"company": "BlueCross BlueShield of South Carolina"
+},
+"workday:salesforce|wd12|external_career_site:JR373393-2": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Technical Operations Analyst",
+"company": "Salesforce"
+},
+"greenhouse:anthropic:5515221008": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Sanctions Operations Analyst",
+"company": "Anthropic"
 }
 }

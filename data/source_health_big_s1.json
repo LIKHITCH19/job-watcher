@@ -1,80 +1,20 @@
 {
-"greenhouse:avetta": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:cooksys": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:housecall": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:rubrik": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:try-picnic": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"lever:qualdoc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"ashby:davistechnologymanagement": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"ashby:range": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"workday:chevron|wd5|jobs": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"workday:thgrp|wd12|envita": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"ashby:fernstone": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"ashby:sovra": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:hive": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-21T14:07Z",
+"fails_in_row": 1
 },
 "smartrecruiters:anpublishing1": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T22:17Z",
+"checked": "2026-12-21T14:07Z",
+"fails_in_row": 0
+},
+"workday:southeastwater|wd103|South_East_Water_Careers_site": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-21T14:07Z",
 "fails_in_row": 0
 },
 "greenhouse:interwellhealth": {

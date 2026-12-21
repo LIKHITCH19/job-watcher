@@ -2,127 +2,43 @@
 "greenhouse:aclu": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T22:17Z",
+"checked": "2026-12-21T14:07Z",
 "fails_in_row": 0
 },
-"greenhouse:allenintegratedsolutions": {
+"greenhouse:unybrands": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T22:17Z",
+"checked": "2026-12-21T14:07Z",
 "fails_in_row": 0
 },
-"greenhouse:americaninstitutesforresearch": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"lever:acselhealth": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-21T14:07Z",
+"fails_in_row": 1
 },
-"greenhouse:appian": {
-"status": "ok",
-"matches": 6,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"lever:f8-federal": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-21T14:07Z",
+"fails_in_row": 1
 },
-"greenhouse:clear": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:keepersecurity": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:natera": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:successacademycharterschool": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:trinitylogistics": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:urschellaboratoriesinc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"lever:kyivstar": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"ashby:crusoe": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"workday:storaenso|wd502|stora_enso_site_opportunities": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:aoti": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"greenhouse:transcendeducation": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"lever:pyka": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"lever:grapesworldwide": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-21T14:07Z",
+"fails_in_row": 1
 },
 "ashby:clera": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-20T22:17Z",
+"checked": "2026-12-21T14:07Z",
 "fails_in_row": 0
 },
 "smartrecruiters:ColetoBrands1": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"smartrecruiters:munsonhealthcare1": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"workday:genpact|wd108|External_Careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
-},
-"workday:jj|wd5|JJ": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-20T22:17Z",
+"checked": "2026-12-21T14:07Z",
 "fails_in_row": 0
 },
 "greenhouse:guardianrestoration": {

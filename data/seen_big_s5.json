@@ -668,5 +668,15 @@
 "first_seen": "2026-12-21T14:07Z",
 "title": "CBO Business Process Analyst",
 "company": "St. Elizabeth Healthcare"
+},
+"greenhouse:nebius:5032878101": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Logistics Planning Specialist",
+"company": "Nebius"
+},
+"workday:desjardins|wd10|desjardins2:R2615341": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Post grant Analyst (Business)",
+"company": "desjardins"
 }
 }

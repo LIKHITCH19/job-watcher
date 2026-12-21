@@ -233,5 +233,25 @@
 "first_seen": "2026-12-21T19:08Z",
 "title": "Financial Analyst",
 "company": "Arkansas Foodbank"
+},
+"oraclecloud:iadugs.fa.ocs.oraclecloud.com/CX_1001:1968": {
+"first_seen": "2026-12-21T21:18Z",
+"title": "Global Logistics Specialist",
+"company": "BTicino"
+},
+"paylocity:69d98c99-efa5-4d90-9f43-72c981e6ae71:4441327": {
+"first_seen": "2026-12-21T21:18Z",
+"title": "Production Planner",
+"company": "Aero Industries, Inc."
+},
+"paylocity:7016bea2-43b3-4728-b2d6-ef438a621e35:4748240": {
+"first_seen": "2026-12-21T21:18Z",
+"title": "Supply Chain & Procurement Systems Intern",
+"company": "PURIS"
+},
+"paylocity:504d8fdb-ccb2-46d4-8da4-23ad3a13be37:1447884": {
+"first_seen": "2026-12-21T21:18Z",
+"title": "Golf Operations - Guest Services Associate",
+"company": "Erin Hills"
 }
 }

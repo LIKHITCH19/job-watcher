@@ -83,5 +83,30 @@
 "first_seen": "2026-12-18T22:26Z",
 "title": "Operations Associate",
 "company": "Berger Transfer & Storage, Inc."
+},
+"oraclecloud:ebwb.fa.us2.oraclecloud.com/CX:13038": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Capital Equipment Logistics Coordinator",
+"company": "Hologic"
+},
+"paylocity:0257995d-8779-4557-9bcc-ef50d4a7da60:4741512": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Master Scheduler",
+"company": "PacAero Mission"
+},
+"oraclecloud:eppr.fa.us2.oraclecloud.com/CX_2:157473": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Associate Financial Services Representative, Hybrid (TEMP)",
+"company": "Northwell Health"
+},
+"oraclecloud:eppr.fa.us2.oraclecloud.com/CX_2:207107": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Associate Financial Services Representative - FlexStaff",
+"company": "Northwell Health"
+},
+"workable:celsius:B349429C38": {
+"first_seen": "2026-12-21T19:08Z",
+"title": "Finance Intern",
+"company": "Celsius"
 }
 }

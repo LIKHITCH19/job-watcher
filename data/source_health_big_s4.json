@@ -1,93 +1,177 @@
 {
-"greenhouse:accenturefederalservices": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:westsidedermatology": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"greenhouse:doordashusa": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:willow-blossom": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"greenhouse:eositsolutions": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:winton": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"greenhouse:gusto": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:wizixtechnologygroupinc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"greenhouse:revolutionmedicines": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:wonderschool": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"greenhouse:scoutmotors": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:workatbackbase": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"ashby:openai": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:workhelix": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"workday:msk|wd108|mskcc_careers_primary": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:workrightnw": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"workday:schreiberfoods|wd115|schreiber_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:worksite": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"workday:seminolehardrock|wd503|seminolehardrockcareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:worldquant": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"ashby:1x": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:wundermanthompson": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"ashby:hudson-pacific-properties": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:xantium": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"smartrecruiters:expeditors": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:xendit": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"smartrecruiters:NorthwesternMedicine": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:xohealthinc": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
-"workday:astemo|wd102|Global_Career_Site": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-20T22:17Z",
-"fails_in_row": 0
+"greenhouse:xphealth": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:yaleinvestmentsoffice": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:yipitdatajobs": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:youcom": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:yousician": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:yuma": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zambold": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zeals": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zencoder": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zennioptical": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zestai": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zinniaintern": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zocalohealth": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:zoo": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
+},
+"lever:metopera": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-21T14:08Z",
+"fails_in_row": 1
 },
 "greenhouse:ossiumhealth": {
 "status": "http 404",

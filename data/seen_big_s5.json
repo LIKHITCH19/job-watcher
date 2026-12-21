@@ -678,5 +678,20 @@
 "first_seen": "2026-12-21T19:08Z",
 "title": "Post grant Analyst (Business)",
 "company": "desjardins"
+},
+"workday:desjardins|wd10|desjardins2:R2615335": {
+"first_seen": "2026-12-21T19:46Z",
+"title": "Financing Analyst",
+"company": "desjardins"
+},
+"workday:rhsc|wd5|delta_dental_of_michigan:JR101576": {
+"first_seen": "2026-12-21T19:46Z",
+"title": "Government Programs Financial Analyst",
+"company": "rhsc"
+},
+"workday:rhsc|wd5|delta_dental_of_michigan:JR101575": {
+"first_seen": "2026-12-21T19:46Z",
+"title": "Associate Government Programs Financial Analyst",
+"company": "rhsc"
 }
 }

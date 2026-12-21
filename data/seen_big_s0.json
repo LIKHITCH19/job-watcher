@@ -828,5 +828,60 @@
 "first_seen": "2026-12-20T15:39Z",
 "title": "Remote - Protection Planning Associate",
 "company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:2e0aacae-7f5b-4953-a1cd-e286ff9b8450": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:6ba7c1d6-5535-4c46-b2c0-1b700f7f773d": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:cb70cd0c-0629-436f-a62f-bbaeb4667145": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:f39eba7d-3f57-47af-a91d-60374b904d34": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:3c494386-716d-4c4f-b132-b86abe168447": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:ce3af5ae-d46a-45a6-ae95-4b1a2a8e7250": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:7fa1c2aa-07d0-4568-88f5-5d79d41d30d4": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:9f901c2b-422c-40fe-bd15-37ffa4a01598": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:f4abf5fc-c681-4898-a466-b87944c66912": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"workday:intel|wd1|external:JR0288787": {
+"first_seen": "2026-12-21T14:07Z",
+"title": "Supply Chain Analyst",
+"company": "intel"
+},
+"workday:freight|wd108|FXF_External_Career_Site:RC7192": {
+"first_seen": "2026-12-21T14:07Z",
+"title": "Analyst-Revenue Quality",
+"company": "FedEx Freight"
 }
 }

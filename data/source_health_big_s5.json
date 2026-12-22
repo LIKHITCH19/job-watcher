@@ -1,38 +1,56 @@
 {
+"greenhouse:bettinghero": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:elementbiosciences": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T14:08Z",
+"fails_in_row": 0
+},
 "greenhouse:nebius": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-21T19:46Z",
+"checked": "2026-12-22T14:08Z",
 "fails_in_row": 0
 },
 "lever:jobgether": {
 "status": "ok",
-"matches": 8,
-"checked": "2026-12-21T19:46Z",
+"matches": 10,
+"checked": "2026-12-22T14:08Z",
+"fails_in_row": 0
+},
+"ashby:bjakcareer": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T14:08Z",
 "fails_in_row": 0
 },
 "workday:desjardins|wd10|desjardins2": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-21T19:46Z",
+"checked": "2026-12-22T14:08Z",
 "fails_in_row": 0
 },
-"workday:rhsc|wd5|delta_dental_of_michigan": {
+"greenhouse:williamblair": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-21T19:46Z",
+"matches": 1,
+"checked": "2026-12-22T14:08Z",
 "fails_in_row": 0
 },
 "workday:alight|wd504|Careers": {
 "status": "ok",
-"matches": 1,
-"checked": "2026-12-21T19:46Z",
+"matches": 2,
+"checked": "2026-12-22T14:08Z",
 "fails_in_row": 0
 },
 "workday:stelizabeth|wd115|StElizabethExternalCareerSite": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-21T19:46Z",
+"checked": "2026-12-22T14:08Z",
 "fails_in_row": 0
 },
 "lever:applike": {

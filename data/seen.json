@@ -1898,5 +1898,40 @@
 "first_seen": "2026-12-22T19:08Z",
 "title": "Finance Analyst II - Healthcare",
 "company": "Centene Corporation"
+},
+"greenhouse:cityoffortworth:8241983003": {
+"first_seen": "2026-12-22T23:14Z",
+"title": "Management Analyst I",
+"company": "The City of Fort Worth"
+},
+"greenhouse:spacex:8997577002": {
+"first_seen": "2026-12-22T23:14Z",
+"title": "Sourcing Specialist, Construction (SpaceXSI)",
+"company": "SpaceX"
+},
+"smartrecruiters:NBCUniversal3:744000168604079": {
+"first_seen": "2026-12-22T23:14Z",
+"title": "Analyst I, Technology Asset Supply Chain",
+"company": "NBCUniversal"
+},
+"workday:axos|wd5|Axos:JR6192": {
+"first_seen": "2026-12-22T23:14Z",
+"title": "Analyst - Operations",
+"company": "Axos Bank"
+},
+"workday:cambiahealth|wd504|External:R-7218": {
+"first_seen": "2026-12-22T23:14Z",
+"title": "Business Systems Analyst - Support Services",
+"company": "Cambia Health Solutions"
+},
+"workday:galderma|wd3|external:JR021597-1": {
+"first_seen": "2026-12-22T23:14Z",
+"title": "Demand Planner",
+"company": "Galderma"
+},
+"workday:cranecompany|wd5|Careers:JR103198": {
+"first_seen": "2026-12-22T23:14Z",
+"title": "Operations Analyst Intern",
+"company": "Crane Company"
 }
 }

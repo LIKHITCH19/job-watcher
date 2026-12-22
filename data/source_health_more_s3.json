@@ -1,345 +1,75 @@
 {
+"paylocity:b83cc2c1-e27c-45d5-a695-84c71b33312f": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 0
+},
 "adp-myjobs:dfa": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "successfactors:careers.asmodee.com": {
 "status": "error RuntimeError",
 "matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 13
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 14
+},
+"jazzhr:xenithsolutions": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 0
 },
 "paylocity:bb5fb5f2-6241-4f11-99fe-95346c32eee9": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
-"workable:new-flyer": {
+"paylocity:6700b7de-f621-401a-8e48-bbbc208543bd": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "workable:prepass": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "paylocity:fc9de51d-ce12-41b0-b617-53f000f8328c": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "adp-myjobs:wabashcareers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
-},
-"paylocity:7f102b65-dfe3-4b7a-877c-7db6c26ae0b8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:956f6c6d-a82c-4465-a861-062bc3140c54": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:2611b514-711d-48be-b48f-1fb61affc553": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:059ed7f7-c7b1-400b-b2f0-d9140c2f3467": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:c507f3f1-5e6c-45ce-8c56-1db72ce8c505": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:2ef5f14d-ffcd-49ea-9c3f-0819609f3bbb": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 2
-},
-"paylocity:3dd8e5ac-a746-46a1-a449-b9ca39e50aac": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:6176e84a-d9ba-4ab1-a1dd-3b7394a78f22": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:3f5782f4-5af2-45be-a750-121f364b5c8e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:c6e96dcd-42b3-4741-bfa2-0daad4ae0d6f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:80158f57-bc22-4895-9a1a-4f6dcb020a23": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
 },
 "oraclecloud:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
 "status": "ok",
-"matches": 3,
-"checked": "2026-12-22T14:08Z",
+"matches": 4,
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
-},
-"paylocity:c9386d78-feae-4b83-86ca-39a669b44ece": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 2
-},
-"paylocity:8dbf92ff-b2af-44ff-8b99-9aae7fa8973f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:6f60d32a-8ab7-46df-b3cd-0fd961a51030": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:37ac9788-cf47-4464-800b-eaf45f308a2d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:7786137e-4f93-454a-8cb3-7c01ce50e2c8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:ca940285-6bf0-4c81-9b1b-7c947c61ffa8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:1ef88afc-5e65-4162-b663-39ec7a23e6b4": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:9e8c7af4-5954-4a17-b723-4ab5b096f384": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:6d9d6b53-e0d7-4b13-b52f-7ae3b84b5c64": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:5bfe6480-2c71-40ed-86c0-d1367380b835": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
 },
 "jazzhr:icpgroup": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
-"paylocity:9ea03aca-d282-4927-bee7-94bdfa6b29dc": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:0a35cfc3-ee6e-4a69-ba47-332d59c27e8c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:9b090e9c-e691-40c2-9225-a664d7023879": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:f963caf8-b203-4f74-a912-db2031e6800e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:8d56d770-cf62-4c96-b21c-6514d0065c29": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:a45ba3a3-0b9c-4c39-b549-a4ec90faac90": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:7ff8b36c-8c59-4870-accd-c0feb589dc4a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 3
-},
-"paylocity:270956d2-d7f0-462d-a6a1-67409df46d33": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:8fbf8e97-4373-4396-ad42-2413b09f5d9c": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:f98fa365-1cf0-4d1e-808a-29e15dcbf496": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:bf66d148-a1d9-4348-b393-b35cb6b646f2": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:2eebf3dd-df56-4603-afa7-28755caa6f12": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:bade5e1e-14d3-4e06-a164-90b69f59607e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:8d726e79-f246-4163-aa53-9b8e1160f9e5": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:1a54cff3-5791-4e45-817e-9fbbaedaf2c9": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:6429bf8b-f3b4-4d3b-b670-9280f0527752": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:d01e9632-d4e1-4975-81c1-d06ebdd68234": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:b87de297-38d4-4461-8e78-e0d5764f8d24": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:616200c3-e3bb-4bde-b2ca-e41b1ecd908a": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:87c433ae-2510-43da-970a-5e585d886419": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:e62c6d7a-e6d7-483e-ab98-ba3099f4cd4f": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:eea800f7-14ef-4a72-86da-8fdf6ac080be": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:df3330d4-f8fa-4d51-ab6c-6ca7896f235d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:9ce27d3d-4341-4073-9a98-c06508596f6e": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:84b94097-4c70-4a9a-ac35-40d1c86db101": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:eac8268e-82ba-45cd-b449-dee7a397c00d": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
-"paylocity:ae7e7230-66d3-4378-bec2-9239686a5ed8": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
+"oraclecloud:vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 0
 },
 "workable:jeenka": {
 "status": "http 404",

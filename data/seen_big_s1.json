@@ -618,5 +618,25 @@
 "first_seen": "2026-12-22T14:08Z",
 "title": "Production Planning Associate",
 "company": "Continental"
+},
+"workday:bbh|wd5|bbh:73270": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Treasury Analyst",
+"company": "bbh"
+},
+"workday:cisco|wd5|cisco_careers:2025010": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Finance Analyst",
+"company": "cisco"
+},
+"smartrecruiters:HarvardUniversity:3743990017586251": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Financial Analyst",
+"company": "Harvard University"
+},
+"smartrecruiters:newyorkpsychotherapyandcounselingcenter:744000168557807": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Business Solutions Analyst, EHR & Enterprise Platforms (Hybrid)",
+"company": "New York Psychotherapy and Counseling Center"
 }
 }

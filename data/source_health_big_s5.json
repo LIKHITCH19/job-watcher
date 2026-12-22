@@ -1,57 +1,99 @@
 {
-"greenhouse:bettinghero": {
-"status": "http 404",
-"matches": 0,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 1
-},
 "greenhouse:elementbiosciences": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
+},
+"greenhouse:glassdoor": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 1
 },
 "greenhouse:nebius": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
+},
+"greenhouse:sfox": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 1
 },
 "lever:jobgether": {
 "status": "ok",
 "matches": 10,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "ashby:bjakcareer": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"ashby:harmattan-ai": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:auroragov|wd1|careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:desjardins|wd10|desjardins2": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:michaels|wd5|external": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:vertexinc|wd1|referrals": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "greenhouse:williamblair": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"smartrecruiters:wabtec": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:alight|wd504|Careers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:stelizabeth|wd115|StElizabethExternalCareerSite": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
+},
+"greenhouse:bettinghero": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T14:08Z",
+"fails_in_row": 1
 },
 "lever:applike": {
 "status": "http 404",

@@ -708,5 +708,20 @@
 "first_seen": "2026-12-22T14:08Z",
 "title": "Associate \u2013 Operations T2 (Health Nav)",
 "company": "Alight"
+},
+"workday:auroragov|wd1|careers:JR109556-1": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Water Pricing Analyst",
+"company": "auroragov"
+},
+"workday:michaels|wd5|external:R00330504": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Financial Analyst",
+"company": "michaels"
+},
+"workday:vertexinc|wd1|referrals:JR102780": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Strategy Intern",
+"company": "vertexinc"
 }
 }

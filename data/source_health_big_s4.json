@@ -1,8 +1,98 @@
 {
+"greenhouse:dagsterlabs": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 1
+},
+"greenhouse:la28careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"greenhouse:phoenixcontact": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"greenhouse:pulse": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 1
+},
 "greenhouse:toast": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"greenhouse:uniswapfoundation": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 1
+},
+"ashby:openai": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:cesco|wd501|cescocareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:msk|wd108|mskcc_careers_primary": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:salesforce|wd12|futureforce_newgradroles": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:seminolehardrock|wd503|seminolehardrockcareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"greenhouse:bgeinccampus": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"greenhouse:tapestryenergy": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"greenhouse:uberfreight": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"smartrecruiters:NorthwesternMedicine": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"workday:greathearts|wd503|GreatHearts_Careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "lever:kokonetworks": {
@@ -11,53 +101,11 @@
 "checked": "2026-12-22T14:08Z",
 "fails_in_row": 1
 },
-"ashby:openai": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
-"workday:msk|wd108|mskcc_careers_primary": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
-"workday:salesforce|wd12|futureforce_newgradroles": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
-"workday:seminolehardrock|wd503|seminolehardrockcareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
-"greenhouse:bgeinccampus": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
 "greenhouse:getwhys": {
 "status": "http 404",
 "matches": 0,
 "checked": "2026-12-22T14:08Z",
 "fails_in_row": 1
-},
-"greenhouse:tapestryenergy": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
-"greenhouse:uberfreight": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
 },
 "lever:metopera": {
 "status": "http 404",

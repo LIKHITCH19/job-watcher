@@ -2,109 +2,127 @@
 "greenhouse:bgeinc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 0
+},
+"greenhouse:carvana": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:equipmentsharecom": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
+},
+"greenhouse:hcg": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 1
 },
 "greenhouse:proconex": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:shipbobinc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
+},
+"greenhouse:snowcompanies": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 1
 },
 "lever:agile-defense": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "workday:accelentertainment|wd12|accelentertainment_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
-"workday:keybank|wd5|external_career_site": {
+"workday:fiserv|wd5|ext": {
 "status": "ok",
-"matches": 1,
-"checked": "2026-12-22T17:30Z",
-"fails_in_row": 0
-},
-"workday:mccneb|wd5|mccnebjobs": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T17:30Z",
+"matches": 2,
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "workday:medaviehs|wd10|medavie_external": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
-"fails_in_row": 0
-},
-"workday:pzcussons|wd3|careerspzcussons": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "workday:son|wd108|nebraskastatecareers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "workday:wacounty|wd12|careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:labcentral": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
+},
+"greenhouse:remedyedgespain": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 1
+},
+"greenhouse:simplytold": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-22T19:08Z",
+"fails_in_row": 1
 },
 "lever:spineandsportsmed": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:drreddyslaboratorieslimited": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:intuitive": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Socotec": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "workday:gohrt|wd12|HRT": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T17:30Z",
+"checked": "2026-12-22T19:08Z",
 "fails_in_row": 0
 },
 "ashby:deel": {

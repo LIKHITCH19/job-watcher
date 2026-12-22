@@ -820,7 +820,7 @@
 "company": "wk"
 },
 "lever:aogarciaagency:217a3bc5-4a39-4db2-bfab-5363d5f93fd4": {
-"first_seen": "2026-12-20T15:39Z",
+"first_seen": "same posting, other city",
 "title": "Protection Planning Specialist - Remote",
 "company": "AO Garcia Agency"
 },
@@ -893,5 +893,100 @@
 "first_seen": "2026-12-21T19:46Z",
 "title": "Material Planner II",
 "company": "Rocket Lab Corporation"
+},
+"lever:aogarciaagency:42be0250-0584-435e-a0ba-2482738eae3d": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:4821186d-09c3-4661-be80-fcd769f986e1": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:ea1e22e6-8a04-4c42-be02-d41b7250153f": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:6619d461-6b1d-4bdf-b3c7-8cf6e1c661a3": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:e467610f-fc50-4974-a48e-a6d3e6497aba": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:9c9f5bfa-ad27-422c-a3e3-0dfc193ea5c8": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"ashby:omnea:2d858657-b82d-4c54-a067-023ed1b76326": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Founding Enterprise GTM Associate, Financial Services",
+"company": "omnea"
+},
+"workday:advanceauto|wd5|advanceexternalcareers:R-0624093": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Inventory Analyst",
+"company": "advanceauto"
+},
+"workday:brenntag|wd3|brenntag_jobs:JR113446": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Supply Chain Analyst",
+"company": "brenntag"
+},
+"workday:edwards|wd5|edwardscareers:Req-52990": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Analyst, Strategy",
+"company": "edwards"
+},
+"workday:huntington|wd12|hnbcareers:R0074952": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "2027 Finance Rotation Analyst - Commercial FP&A",
+"company": "huntington"
+},
+"workday:pae|wd1|amentum_careers:R0178338": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Power BI Business Intelligence Analyst",
+"company": "pae"
+},
+"workday:pae|wd1|amentum_careers:R0178933": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Financial Crimes Analyst (Junior)",
+"company": "pae"
+},
+"greenhouse:astronicscorporation:4555406009": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Production Planner",
+"company": "Astronics "
+},
+"lever:aogarciaagency:088df7f0-877c-40e1-8d50-7563baf52bbd": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:210238c6-dc13-4c3d-adbe-14c50fa160aa": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:063c4b1b-b23e-4048-8cf4-8c39691912af": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:ppse:eaccf409-18bc-4aeb-bf33-36899c654b78": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Finance & Systems Analyst",
+"company": "Planned Parenthood Southeast"
+},
+"workday:ntta|wd108|NTTA_Careers:00000382": {
+"first_seen": "2026-12-22T14:08Z",
+"title": "Procurement Processes Analyst",
+"company": "North Texas Tollway Authority"
 }
 }

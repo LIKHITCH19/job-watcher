@@ -703,5 +703,35 @@
 "first_seen": "2026-12-22T17:30Z",
 "title": "Technical Analyst- Commercial",
 "company": "WOW!"
+},
+"workday:boeing|wd1|external_ukcontingentworker:JR2026530763-1": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Finance Analyst",
+"company": "boeing"
+},
+"workday:copart|wd12|copart:JR111446": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Strategic Analyst Intern - Remote",
+"company": "copart"
+},
+"workday:generalmotors|wd5|careers_gm:JR-202626001-1": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Order Fulfillment Analyst",
+"company": "generalmotors"
+},
+"workday:generalmotors|wd5|careers_gm:JR-202624261-1": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "End-to-End Supply Chain Execution Analyst",
+"company": "generalmotors"
+},
+"workday:vanguard|wd5|vanguard_external:184732": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Category Analyst",
+"company": "vanguard"
+},
+"workday:vanguard|wd5|vanguard_external:184414-1": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Business Controls & Solutions Analyst",
+"company": "vanguard"
 }
 }

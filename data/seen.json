@@ -1878,5 +1878,25 @@
 "first_seen": "2026-12-22T17:59Z",
 "title": "Trust Operations Analyst",
 "company": "Plante Moran"
+},
+"workday:ally|wd1|Ally:R2601656": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Analyst II - Consumer Banking FP&A",
+"company": "Ally"
+},
+"workday:ally|wd1|Ally:R2600509": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Summer 2027 Internship - Finance (CLT)",
+"company": "Ally"
+},
+"workday:centene|wd5|Centene_External:1680631": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Business Technical Analyst",
+"company": "Centene Corporation"
+},
+"workday:centene|wd5|Centene_External:1678409": {
+"first_seen": "2026-12-22T19:08Z",
+"title": "Finance Analyst II - Healthcare",
+"company": "Centene Corporation"
 }
 }

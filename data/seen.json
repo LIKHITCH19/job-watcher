@@ -1848,5 +1848,35 @@
 "first_seen": "2026-12-22T14:08Z",
 "title": "Demand Planner",
 "company": "Conagra Brands"
+},
+"greenhouse:lgelectronics:5518582008": {
+"first_seen": "2026-12-22T17:59Z",
+"title": "Korean Bilingual Financial Analyst (FP&A)",
+"company": "LG Electronics"
+},
+"lever:zoox:8918884d-4ea5-45da-9634-84e57e4fa5b3": {
+"first_seen": "2026-12-22T17:59Z",
+"title": "Strategic Operations Analyst",
+"company": "Zoox"
+},
+"smartrecruiters:SolarisOilfieldInfrastructureLLC:3743990017586335": {
+"first_seen": "2026-12-22T17:59Z",
+"title": "Logistics Coordinator",
+"company": "Solaris Energy Infrastructure"
+},
+"workday:bah|wd1|bah_jobs:R0231175": {
+"first_seen": "2026-12-22T17:59Z",
+"title": "Commercial GEOINT Business Analyst",
+"company": "Booz Allen Hamilton"
+},
+"workday:boeing|wd1|external_careers:JR2026530763-3": {
+"first_seen": "2026-12-22T17:59Z",
+"title": "Finance Analyst",
+"company": "Boeing"
+},
+"workday:plantemoran|wd1|pmexternalcareers:JR-03904": {
+"first_seen": "2026-12-22T17:59Z",
+"title": "Trust Operations Analyst",
+"company": "Plante Moran"
 }
 }

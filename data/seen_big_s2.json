@@ -683,5 +683,25 @@
 "first_seen": "2026-12-22T14:08Z",
 "title": "PRN Medical Business Associate - Sleep Center",
 "company": "Munson Healthcare"
+},
+"workday:maine|wd5|executive:R26-05291": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Management Analyst II",
+"company": "maine"
+},
+"workday:rxo|wd501|rxojobs:JR106628": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Logistics Specialist, Claims",
+"company": "rxo"
+},
+"workday:ssctech|wd1|ssctechnologies:R48323": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Sales Operations Analyst",
+"company": "ssctech"
+},
+"workday:wow|wd503|wowcareers:REQ-2026-4637": {
+"first_seen": "2026-12-22T17:30Z",
+"title": "Technical Analyst- Commercial",
+"company": "WOW!"
 }
 }

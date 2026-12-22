@@ -1555,7 +1555,7 @@
 "company": "Boeing"
 },
 "workday:carmax|wd1|external:JR-120064-1": {
-"first_seen": "2026-12-19T00:37Z",
+"first_seen": "same posting, other city",
 "title": "Business Operations Associate",
 "company": "CarMax"
 },
@@ -1620,7 +1620,7 @@
 "company": "Curtiss-Wright Corporation"
 },
 "workday:gdit|wd5|external_career_site:RQ233824-1": {
-"first_seen": "2026-12-19T17:40Z",
+"first_seen": "same posting, other city",
 "title": "Logistics Analyst",
 "company": "General Dynamics Information Technology"
 },
@@ -1763,5 +1763,65 @@
 "first_seen": "2026-12-21T20:17Z",
 "title": "Financial Modeling Analyst \u2013 Affordable Housing Investments (St. Petersburg, FL)",
 "company": "Raymond James"
+},
+"workday:gdit|wd5|external_career_site:RQ233985-1": {
+"first_seen": "same posting, other city",
+"title": "GDIT Summer Internship Program \u2013 Summer 2027 Data Analytics Associate Internship",
+"company": "General Dynamics Information Technology"
+},
+"greenhouse:andurilindustries:5333947007": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Growth Operations Analyst",
+"company": "Anduril Industries"
+},
+"smartrecruiters:NBCUniversal3:744000168316700": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Inventory Control Analyst",
+"company": "NBCUniversal"
+},
+"workday:ally|wd1|Ally:R2600970": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Lender Finance - Structured Credit Analyst (NYC)",
+"company": "Ally"
+},
+"workday:cw|wd1|External:R347271-1": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Financial Analyst",
+"company": "Cushman & Wakefield"
+},
+"workday:gdit|wd5|External_Career_Site:RQ233824-1": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Logistics Analyst",
+"company": "General Dynamics Information Technology"
+},
+"workday:gdit|wd5|External_Career_Site:RQ233985-1": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "GDIT Summer Internship Program \u2013 Summer 2027 Data Analytics Associate Internship",
+"company": "General Dynamics Information Technology"
+},
+"workday:jci|wd5|jci:EB00075469": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Master Scheduler",
+"company": "Johnson Controls"
+},
+"workday:jci|wd5|jci:EB00075471": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Production Scheduler",
+"company": "Johnson Controls"
+},
+"workday:jmfamily|wd1|jmfamily_external:JR105172": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "JMA Sales Operations Intern",
+"company": "JM Family Enterprises, Inc."
+},
+"workday:kbi|wd5|Kontoor:R-20261218-0013": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Summer Intern - Sales Planning",
+"company": "Kontoor Brands, Inc."
+},
+"workday:tysonfoods|wd5|TSN:R0500466-1": {
+"first_seen": "2026-12-22T02:11Z",
+"title": "Analyst, Finance & Accounting \u2013 Poultry",
+"company": "Tyson Foods"
 }
 }

@@ -2,97 +2,91 @@
 "greenhouse:rocketlab": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "ashby:omnea": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:advanceauto|wd5|advanceexternalcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:brenntag|wd3|brenntag_jobs": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
-"workday:edwards|wd5|edwardscareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:huntington|wd12|hnbcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
-"workday:intel|wd1|external": {
+"workday:oshkoshcorporation|wd5|oshkosh": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
-"fails_in_row": 0
-},
-"workday:pae|wd1|amentum_careers": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "greenhouse:astronicscorporation": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "greenhouse:emag": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
+"fails_in_row": 0
+},
+"greenhouse:waverlyadvisorsllc": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "lever:aogarciaagency": {
 "status": "ok",
 "matches": 26,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "lever:ppse": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Bertelsmann-Jobs": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "smartrecruiters:endava": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:freight|wd108|FXF_External_Career_Site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "workday:ntta|wd108|NTTA_Careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-22T14:08Z",
+"checked": "2026-12-22T17:30Z",
 "fails_in_row": 0
 },
 "greenhouse:beamup": {

@@ -1133,5 +1133,30 @@
 "first_seen": "2026-12-23T17:12Z",
 "title": "Business Process Intern",
 "company": "Veradigm"
+},
+"greenhouse:nttdatausa:8999103002": {
+"first_seen": "same posting, other city",
+"title": "Construction Process Analyst",
+"company": "NTT DATA, Europe & LATAM, Branch in USA, Inc."
+},
+"greenhouse:nttdatausa:8999177002": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Construction Process Analyst",
+"company": "NTT DATA, Europe & LATAM, Branch in USA, Inc."
+},
+"workday:ciena|wd5|careers:R032309": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "R&D Operations & Budget Analyst",
+"company": "ciena"
+},
+"workday:huntington|wd12|hnbcareers:R0078221": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Analyst - Sponsor and Leveraged Finance - Portfolio Management",
+"company": "huntington"
+},
+"workday:nc|wd108|nc_careers:JR-131189-1": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Intern - State Budget Analyst",
+"company": "nc"
 }
 }

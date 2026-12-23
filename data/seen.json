@@ -2028,5 +2028,45 @@
 "first_seen": "2026-12-23T19:08Z",
 "title": "Treasury & Accounts Payable Operations Analyst",
 "company": "SWBC"
+},
+"smartrecruiters:SolarisOilfieldInfrastructureLLC:3743990017614936": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "Corporate Development Analyst",
+"company": "Solaris Energy Infrastructure"
+},
+"workday:allisontransmission|wd1|ATI-External:R007949": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "Material Planner 2, Global Supply Chain",
+"company": "Allison Transmission"
+},
+"workday:davita|wd1|dkc_external:R0491570-1": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "Treasury Analyst",
+"company": "DaVita Kidney Care"
+},
+"workday:galderma|wd3|external:JR021633-1": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "Inventory Control Analyst",
+"company": "Galderma"
+},
+"workday:generac|wd5|External:JR18620": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "Production Planner - Weekend Shift",
+"company": "Generac"
+},
+"workday:mufgub|wd3|MUFG-Careers:10081328-WD": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "SCF Business Analyst - Analyst",
+"company": "MUFG"
+},
+"workday:raymondjames|wd1|RaymondJamesCareers:R-0013514": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "Financial Modeling Analyst- Affordable Housing Investments",
+"company": "Raymond James"
+},
+"lever:coalfire:db0b01ac-da18-420c-a118-a05905f12897": {
+"first_seen": "2026-12-23T23:08Z",
+"title": "Sales Operations Analyst",
+"company": "Coalfire"
 }
 }

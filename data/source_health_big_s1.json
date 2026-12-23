@@ -1,8 +1,170 @@
 {
+"greenhouse:altanaai": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 1
+},
 "greenhouse:denverbroncosteamllc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"greenhouse:housecall": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"greenhouse:schonfeld": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"lever:cfsenergy": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"lever:destinationknot": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"lever:torchdental": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"ashby:9fin": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"ashby:comun": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:acehardware|wd1|external": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:amlrightsource|wd1|amlrightsource": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:bbh|wd5|bbh": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:boeing|wd1|external_subsidiary": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:fmr|wd1|fidelitycareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:nationalindemnity|wd5|bhhc": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:sonyglobal|wd1|sonyglobalcareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:valleyhealth|wd12|valley_health_system_careers_": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:wsfsbank|wd1|wsfscareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"greenhouse:hexarmor": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"greenhouse:lincolninternational": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:continental": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:HarvardUniversity": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:InternationalSOSGovernmentMedicalServices": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:newyorkpsychotherapyandcounselingcenter": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"smartrecruiters:WestgateResorts": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:atmosenergy|wd108|External_Career_Site": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:shift4payments|wd108|Shift4_External_CareerSite": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
+"fails_in_row": 0
+},
+"workday:strsoh|wd1|STRS_Jobs": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:11Z",
 "fails_in_row": 0
 },
 "greenhouse:finsterai": {
@@ -10,114 +172,6 @@
 "matches": 0,
 "checked": "2026-12-23T14:08Z",
 "fails_in_row": 1
-},
-"greenhouse:housecall": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"lever:destinationknot": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"lever:torchdental": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"ashby:9fin": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"ashby:comun": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:cgb|wd5|cgb_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:eversource|wd1|externalsite": {
-"status": "ok",
-"matches": 3,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:faithtechnologies|wd1|fti": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:ghr|wd1|lateral-us": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:valleyhealth|wd12|valley_health_system_careers_": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"greenhouse:hexarmor": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"greenhouse:lincolninternational": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:continental": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:HarvardUniversity": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:InternationalSOSGovernmentMedicalServices": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:newyorkpsychotherapyandcounselingcenter": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:WestgateResorts": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:shift4payments|wd108|Shift4_External_CareerSite": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
 },
 "greenhouse:beyondone": {
 "status": "http 404",

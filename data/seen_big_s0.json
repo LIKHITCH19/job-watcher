@@ -1113,5 +1113,25 @@
 "first_seen": "2026-12-23T14:08Z",
 "title": "Financial Analyst \u2013 Operations",
 "company": "zeissgroup"
+},
+"workday:dimensional|wd5|dfa_careers:2026-9030-1": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Analyst, Global Client Group (Financial Institutions Group)",
+"company": "dimensional"
+},
+"workday:mrisoftware|wd501|external_careersite:R-109593": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Application Support Analyst (Revenue & Benefits)",
+"company": "mrisoftware"
+},
+"smartrecruiters:endava:744000168758936": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Data Analyst (Product Operations Analyst)",
+"company": "Endava"
+},
+"workday:veradigm|wd12|VR:JR11294": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Business Process Intern",
+"company": "Veradigm"
 }
 }

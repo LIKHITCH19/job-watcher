@@ -880,7 +880,7 @@
 "company": "intel"
 },
 "workday:freight|wd108|FXF_External_Career_Site:RC7192": {
-"first_seen": "2026-12-21T14:07Z",
+"first_seen": "same posting, other city",
 "title": "Analyst-Revenue Quality",
 "company": "FedEx Freight"
 },
@@ -1158,5 +1158,25 @@
 "first_seen": "2026-12-23T19:08Z",
 "title": "Intern - State Budget Analyst",
 "company": "nc"
+},
+"workday:ellsworth|wd108|ellsworth_careers:R-100471": {
+"first_seen": "2026-12-23T23:42Z",
+"title": "Supply Chain Risk & Resilience Analyst",
+"company": "Ellsworth Adhesives"
+},
+"greenhouse:oceanx:6301919004": {
+"first_seen": "2026-12-23T23:42Z",
+"title": "Business Operations Intern",
+"company": "OceanX"
+},
+"greenhouse:oceanx:6301896004": {
+"first_seen": "2026-12-23T23:42Z",
+"title": "Marine Operations Intern",
+"company": "OceanX"
+},
+"greenhouse:oceanx:6301915004": {
+"first_seen": "2026-12-23T23:42Z",
+"title": "Media Asset Operations Intern",
+"company": "OceanX"
 }
 }

@@ -773,5 +773,30 @@
 "first_seen": "2026-12-23T14:08Z",
 "title": "Business Analyst II (WGS/FACETS)",
 "company": "elevancehealth"
+},
+"ashby:barnes:b8c8dd7b-386a-402b-aaca-9b72948e40aa": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Public Finance Associate",
+"company": "barnes"
+},
+"workday:avav|wd1|avav:9302": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Directed Energy Materials Planning Analyst",
+"company": "avav"
+},
+"workday:avisbudget|wd1|abg_careers:R0192221": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Revenue Management Analyst",
+"company": "avisbudget"
+},
+"workday:avisbudget|wd1|abg_careers:R0192430-1": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Financial Analyst, Field Finance",
+"company": "avisbudget"
+},
+"workday:citjpl|wd5|jobs:R6194": {
+"first_seen": "2026-12-23T17:12Z",
+"title": "Financial Strategy, Planning & Analysis Intern",
+"company": "citjpl"
 }
 }

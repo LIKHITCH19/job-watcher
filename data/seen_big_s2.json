@@ -733,5 +733,60 @@
 "first_seen": "2026-12-22T19:08Z",
 "title": "Business Controls & Solutions Analyst",
 "company": "vanguard"
+},
+"greenhouse:dhpace:5518926008": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Pricing Specialist",
+"company": "DH Pace"
+},
+"workday:ghr|wd1|lateral-apac:26024928": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Investment Banking Associate, Financial Institutions Group, Global Investment Banking, Sydney",
+"company": "ghr"
+},
+"workday:ghr|wd1|us-emplsv:26046562": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Commercial Credit Analyst - Business Banking Credit",
+"company": "ghr"
+},
+"workday:ghr|wd1|us-emplsv:26046942": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Operations Analyst - Morris-Essex Market",
+"company": "ghr"
+},
+"workday:ghr|wd1|us-emplsv:26045785-1": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Operations Analyst - Global Payment Operations",
+"company": "ghr"
+},
+"workday:vanguard|wd5|vanguard_external:184711-1": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Investment Strategy Analyst, Specialist",
+"company": "vanguard"
+},
+"workday:wustl|wd1|external:JR99358": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Grants Financial Analyst II (Remote) - Department of Medicine",
+"company": "wustl"
+},
+"lever:vicicollection:d7b254ce-e16d-4f63-84c1-cffab34a3f29": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Associate Merchandise Planner",
+"company": "VICI"
+},
+"workday:burlington|wd5|BurlingtonCareers:R105104": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Financial Analyst I",
+"company": "Burlington Stores"
+},
+"workday:transamerica|wd5|US:R20063467-1": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Financial Analyst",
+"company": "Transamerica"
+},
+"greenhouse:silananotechnologies:8499020": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Finance Leadership Rotational Analyst",
+"company": "Sila"
 }
 }

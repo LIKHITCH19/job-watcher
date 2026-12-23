@@ -668,5 +668,40 @@
 "first_seen": "2026-12-22T23:47Z",
 "title": "Financial Operations Analyst - US",
 "company": "Shift4"
+},
+"workday:eversource|wd1|externalsite:R-031084": {
+"first_seen": "same posting, other city",
+"title": "IT Associate Business Solutions Analyst, Level 2 (Hybrid)",
+"company": "eversource"
+},
+"workday:eversource|wd1|externalsite:R-031102": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "IT Business Solutions Analyst (Hybrid)",
+"company": "eversource"
+},
+"workday:eversource|wd1|externalsite:R-031804": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "IT Associate Business Solutions Analyst, Level 2 (Hybrid)",
+"company": "eversource"
+},
+"workday:faithtechnologies|wd1|fti:R13518-1": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Business Analyst -Summer 2027",
+"company": "faithtechnologies"
+},
+"workday:faithtechnologies|wd1|fti:R13520-1": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Process Analyst Internship -Summer 2027",
+"company": "faithtechnologies"
+},
+"workday:ghr|wd1|lateral-us:26046562-2": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Commercial Credit Analyst - Business Banking Credit",
+"company": "ghr"
+},
+"workday:ghr|wd1|lateral-us:26045785": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Operations Analyst - Global Payment Operations",
+"company": "ghr"
 }
 }

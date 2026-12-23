@@ -1,176 +1,194 @@
 {
+"greenhouse:convenientmd": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T23:42Z",
+"fails_in_row": 0
+},
 "greenhouse:dhpace": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:roo": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:silananotechnologies": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:tanium": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:tesseratherapeutics": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
+"fails_in_row": 0
+},
+"greenhouse:trinitylogistics": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:unybrands": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:vast": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
+"fails_in_row": 0
+},
+"ashby:crusoe": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "ashby:dune": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
+"fails_in_row": 0
+},
+"ashby:junipersquare": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "ashby:squads": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "workday:alegeus|wd1|alegeus_external_careers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
-"workday:austintexas|wd5|coa_careers": {
+"workday:assurant|wd1|assurant_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "workday:cincinnatichildrens|wd5|careersatcincinnatichildrens": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "workday:columbiabank|wd108|columbia": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "workday:copart|wd12|copart": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
-"fails_in_row": 0
-},
-"workday:petersonholding|wd1|petersonjobs": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T19:08Z",
-"fails_in_row": 0
-},
-"workday:rxo|wd501|rxojobs": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "workday:shn|wd10|shn_external_career_site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
-"fails_in_row": 0
-},
-"workday:vanguard|wd5|vanguard_external": {
-"status": "ok",
-"matches": 4,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:hourglasscosmetics": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "lever:vicicollection": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "ashby:clera": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "ashby:oaknorth": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "ashby:t1energy": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "smartrecruiters:ColetoBrands1": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "smartrecruiters:ContinentalGroupSectorContiTech": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "smartrecruiters:munsonhealthcare1": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "workday:genpact|wd108|External_Careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
+"fails_in_row": 0
+},
+"workday:kohls|wd504|kohlscareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "workday:saabgroup|wd116|Saab_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
-"workday:transamerica|wd5|US": {
+"workday:victaulic|wd1|victaulic_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T19:08Z",
+"checked": "2026-12-23T23:42Z",
+"fails_in_row": 0
+},
+"workday:wow|wd503|wowcareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T23:42Z",
 "fails_in_row": 0
 },
 "greenhouse:unlimitedtechnology": {

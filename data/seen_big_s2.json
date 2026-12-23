@@ -823,5 +823,35 @@
 "first_seen": "2026-12-23T17:11Z",
 "title": "Business Analyst",
 "company": "Victaulic"
+},
+"workday:alegeus|wd1|alegeus_external_careers:R-101459": {
+"first_seen": "same posting, other city",
+"title": "Payment Operations Analyst I",
+"company": "alegeus"
+},
+"greenhouse:tanium:8510284": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Quoting Operations Analyst",
+"company": "Tanium"
+},
+"workday:alegeus|wd1|alegeus_external_careers:R-101475-1": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Payment Operations Analyst I",
+"company": "alegeus"
+},
+"workday:petersonholding|wd1|petersonjobs:REQ-2026-3487": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Mission Critical Supply Chain Analyst",
+"company": "petersonholding"
+},
+"workday:vanguard|wd5|vanguard_external:184713-1": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Investment Strategy Analyst",
+"company": "vanguard"
+},
+"workday:genpact|wd108|External_Careers:JR10039331": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Business Analyst - Enterprise Programs 4B",
+"company": "Genpact"
 }
 }

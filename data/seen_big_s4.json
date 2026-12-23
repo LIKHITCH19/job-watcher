@@ -788,5 +788,30 @@
 "first_seen": "2026-12-22T23:47Z",
 "title": "Material Planner, Supply Chain (6573)",
 "company": "Shield"
+},
+"workday:itw|wd5|external:JR11645": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Strategic Market Analyst Graduate Intern - Summer 2027",
+"company": "itw"
+},
+"workday:lowes|wd5|lws_external_cs:JR-02733663": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Analyst-Merchandising Operations",
+"company": "lowes"
+},
+"workday:lowes|wd5|lws_external_cs:JR-02731533": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Analyst-Pricing Business Partner",
+"company": "lowes"
+},
+"workday:lowes|wd5|lws_external_cs:JR-02708418-1": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Transportation Analyst",
+"company": "lowes"
+},
+"greenhouse:uberfreight:5498947008": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Logistics Specialist II",
+"company": "Uber Freight"
 }
 }

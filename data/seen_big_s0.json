@@ -1043,5 +1043,75 @@
 "first_seen": "2026-12-22T23:47Z",
 "title": "Pricing Specialist",
 "company": "Eurofins"
+},
+"lever:aogarciaagency:28c82523-3c5f-4991-9f96-0d6021efd2fd": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:3a188bf9-97c8-4321-9134-b60eac3de6c0": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:c8bae5e4-0413-47c6-b077-44343bc4ddab": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:e8f20869-8874-4073-9172-81203b39a93b": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:e9375950-ba36-422a-aadc-8bbdbe8d58d7": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:8e53a7bd-1604-40fd-b8be-c6a5c7a7c7a5": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:fa3d5333-1877-4413-a5f6-7c77ca8b0dbb": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:652e966b-b515-4a4b-85e0-fb1e602e9cf8": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:cfede105-89ab-4fb1-9f38-1f213aadf9c2": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"workday:equifax|wd5|external:J00180851": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Business Strategy Analyst",
+"company": "equifax"
+},
+"workday:intel|wd1|external:JR0290203": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Global Planning Analyst",
+"company": "intel"
+},
+"workday:nc|wd108|nc_careers:JR-131159-1": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Budget Analyst I",
+"company": "nc"
+},
+"workday:pacificsource|wd5|broadbean_external:2026-1458": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Business Analyst II, Claims Management",
+"company": "pacificsource"
+},
+"workday:zeissgroup|wd3|external:1054421": {
+"first_seen": "2026-12-23T14:08Z",
+"title": "Financial Analyst \u2013 Operations",
+"company": "zeissgroup"
 }
 }

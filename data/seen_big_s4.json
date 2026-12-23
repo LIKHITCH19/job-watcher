@@ -740,7 +740,7 @@
 "company": "EOS"
 },
 "greenhouse:eositsolutions:8992738002": {
-"first_seen": "2026-12-22T19:08Z",
+"first_seen": "same posting, other city",
 "title": "Inventory Analyst",
 "company": "EOS"
 },
@@ -758,5 +758,35 @@
 "first_seen": "2026-12-22T19:08Z",
 "title": "Sales Planning Analyst",
 "company": "J&J Snack Foods"
+},
+"workday:ballardspahr|wd5|ballard_spahr_llp:REQ-519": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Business Analyst",
+"company": "ballardspahr"
+},
+"workday:waynefarms|wd1|waynefarms:2026-71827": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Inventory Control Analyst",
+"company": "waynefarms"
+},
+"greenhouse:moonshot:4566328009": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Master Scheduler",
+"company": "Moonshot"
+},
+"greenhouse:uberfreight:5485747008": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Logistics Specialist II (Onsite at Bayer)",
+"company": "Uber Freight"
+},
+"ashby:shield:9b36c856-0ca4-44b7-bdbd-39eff69d5001": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Material Planner, Supply Chain (6572)",
+"company": "Shield"
+},
+"ashby:shield:434e7212-b47f-4202-9302-7205a12eec77": {
+"first_seen": "2026-12-22T23:47Z",
+"title": "Material Planner, Supply Chain (6573)",
+"company": "Shield"
 }
 }

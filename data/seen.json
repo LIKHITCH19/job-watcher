@@ -2008,5 +2008,25 @@
 "first_seen": "2026-12-23T17:56Z",
 "title": "Business Systems Analyst",
 "company": "Trimble Inc."
+},
+"workday:interpublic|wd5|OMC:R18662-1": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Analyst, Investment Operations",
+"company": "Omnicom Media"
+},
+"workday:motorolasolutions|wd5|Careers:R68331": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Finance & Accounting Intern (2027 Internship)",
+"company": "Motorola Solutions"
+},
+"workday:strongtie|wd1|External:R8223": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Financial Planning Analyst",
+"company": "Simpson Strong-Tie"
+},
+"workday:swbc|wd1|swbccareers:R0015953-1": {
+"first_seen": "2026-12-23T19:08Z",
+"title": "Treasury & Accounts Payable Operations Analyst",
+"company": "SWBC"
 }
 }

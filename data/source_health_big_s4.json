@@ -2,109 +2,151 @@
 "greenhouse:eositsolutions": {
 "status": "ok",
 "matches": 3,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 0
+},
+"greenhouse:knowbe4": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:koboldmetals": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:la28careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:phoenixcontact": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:toast": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
+},
+"greenhouse:workhelix": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
+},
+"greenhouse:workrightnw": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
+},
+"greenhouse:worksite": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
+},
+"greenhouse:worldquant": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
+},
+"greenhouse:wundermanthompson": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
+},
+"greenhouse:xantium": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
 },
 "ashby:openai": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 0
+},
+"workday:cat|wd5|caterpillarcareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "workday:cesco|wd501|cescocareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:itw|wd5|external": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:lowes|wd5|lws_external_cs": {
-"status": "ok",
-"matches": 3,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "workday:msk|wd108|mskcc_careers_primary": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "workday:salesforce|wd12|futureforce_newgradroles": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
-"fails_in_row": 0
-},
-"workday:seminolehardrock|wd503|seminolehardrockcareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:bgeinccampus": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:jjsnackfoods": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:moonshot": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:tapestryenergy": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:uberfreight": {
 "status": "ok",
 "matches": 3,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
+},
+"lever:infinitepl": {
+"status": "error RuntimeError",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
+},
+"ashby:magic.dev": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-23T17:12Z",
+"fails_in_row": 1
 },
 "ashby:shield": {
 "status": "ok",
 "matches": 3,
-"checked": "2026-12-23T14:08Z",
+"checked": "2026-12-23T17:12Z",
 "fails_in_row": 0
 },
 "greenhouse:adelphigraduatecareers": {

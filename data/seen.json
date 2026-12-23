@@ -1933,5 +1933,25 @@
 "first_seen": "2026-12-22T23:14Z",
 "title": "Operations Analyst Intern",
 "company": "Crane Company"
+},
+"lever:zoox:d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea": {
+"first_seen": "2026-12-23T03:22Z",
+"title": "Financial Analyst",
+"company": "Zoox"
+},
+"workday:adient|wd3|external:R-30138": {
+"first_seen": "2026-12-23T03:22Z",
+"title": "Materials Analyst",
+"company": "Adient"
+},
+"workday:cambiahealth|wd504|External:R-7244": {
+"first_seen": "2026-12-23T03:22Z",
+"title": "Strategic Financial Analyst",
+"company": "Cambia Health Solutions"
+},
+"workday:marmon|wd501|marmon_careers:JR0000047691": {
+"first_seen": "2026-12-23T03:22Z",
+"title": "Production Planner",
+"company": "Marmon Utility LLC"
 }
 }

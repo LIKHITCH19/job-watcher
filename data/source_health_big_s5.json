@@ -2,55 +2,115 @@
 "greenhouse:cc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "greenhouse:spin": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "greenhouse:spsnorthamerica": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "lever:jobgether": {
 "status": "ok",
 "matches": 3,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "lever:lalamove": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "ashby:abby-care": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "ashby:barnes": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "ashby:bjakcareer": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "ashby:harmattan-ai": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T19:08Z",
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"ashby:savvy": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"workday:christmanco|wd108|careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"workday:cibc|wd3|campus": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"ashby:standardsubsea": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"smartrecruiters:AbbVie": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"smartrecruiters:LGCGroup": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"smartrecruiters:wabtec": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"workday:alight|wd504|Careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"workday:beckgroup|wd12|beckgroupexternal": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
+"fails_in_row": 0
+},
+"workday:flybreeze|wd503|Breeze_Airways": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-24T23:25Z",
 "fails_in_row": 0
 },
 "ashby:icon": {
@@ -58,66 +118,6 @@
 "matches": 0,
 "checked": "2026-12-24T19:08Z",
 "fails_in_row": 1
-},
-"ashby:savvy": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"workday:christmanco|wd108|careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"workday:thermofisher|wd5|thermofishercareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"ashby:standardsubsea": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:AbbVie": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:LGCGroup": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:wabtec": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"workday:alight|wd504|Careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"workday:beckgroup|wd12|beckgroupexternal": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
-},
-"workday:flybreeze|wd503|Breeze_Airways": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T19:08Z",
-"fails_in_row": 0
 },
 "greenhouse:coursera": {
 "status": "http 404",

@@ -200,7 +200,7 @@
 "company": "Choctaw Nation of Oklahoma"
 },
 "oraclecloud:fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com/PenskeCareers:2615004": {
-"first_seen": "2026-12-22T14:08Z",
+"first_seen": "same posting, other city",
 "title": "Supply Chain Coordinator",
 "company": "Penske Transportation Solutions"
 },
@@ -258,5 +258,15 @@
 "first_seen": "2026-12-23T19:08Z",
 "title": "International Program Coordinator: International Programs & Study Abroad, Haslam College of Business - UTK",
 "company": "The University of Tennessee System"
+},
+"oraclecloud:fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com/PenskeCareers:2615276": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Supply Chain Coordinator",
+"company": "Penske Transportation Solutions"
+},
+"oraclecloud:iazuqy.fa.ocs.oraclecloud.com/CX_1:13007": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Business Systems Analyst, Oracle Cloud Supply Chain Mgmt",
+"company": "University of California San Francisco"
 }
 }

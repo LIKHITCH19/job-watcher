@@ -833,5 +833,20 @@
 "first_seen": "2026-12-23T23:42Z",
 "title": "Ancillary Revenue Optimization Data Analyst",
 "company": "Breeze Airways"
+},
+"workday:foxfactory|wd1|fox:JR113036": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Production Planner - Production/Manufacturing",
+"company": "foxfactory"
+},
+"workday:fractal|wd1|careers:SR-49133": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Analytics & Reporting Analyst",
+"company": "fractal"
+},
+"workday:largo|wd1|external:R-2521": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Performance & Budget Analyst - All Levels",
+"company": "largo"
 }
 }

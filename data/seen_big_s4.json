@@ -903,5 +903,15 @@
 "first_seen": "2026-12-24T19:08Z",
 "title": "Customer Demand Planner",
 "company": "lego"
+},
+"workday:millerknoll|wd1|millerknoll:JR110323": {
+"first_seen": "2026-12-24T23:25Z",
+"title": "IT Application Analyst Intern - Manufacturing and Logistics",
+"company": "millerknoll"
+},
+"workday:rbs|wd3|rbs:R-00289761": {
+"first_seen": "2026-12-24T23:25Z",
+"title": "Transaction Management Analyst FXMM Operations",
+"company": "rbs"
 }
 }

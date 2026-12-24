@@ -878,5 +878,40 @@
 "first_seen": "2026-12-23T23:42Z",
 "title": "Business Intelligence Analyst - Retail Banking Construction",
 "company": "Turner & Townsend"
+},
+"ashby:hadrian-automation:2e4519ce-f2c7-4f9c-8024-1e6116508aa0": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Growth Operations Analyst",
+"company": "hadrian-automation"
+},
+"ashby:hadrian-automation:47c759dd-f108-4f02-bc01-7786c323413d": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Growth Strategy Associate",
+"company": "hadrian-automation"
+},
+"ashby:hadrian-automation:24d9ff5f-4557-40d4-b1d9-54c158187070": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Sales Operations Analyst",
+"company": "hadrian-automation"
+},
+"workday:cni|wd503|cni:R9841": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Application Systems Analyst/Business Analyst",
+"company": "cni"
+},
+"workday:lplfinancial|wd1|external:R-055471": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Analyst, Finance, Corporate Insurance",
+"company": "lplfinancial"
+},
+"ashby:ambient.ai:3f606507-7af2-4f4b-be1f-84db929cd272": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Sales Operations Analyst",
+"company": "Ambient.ai"
+},
+"greenhouse:neweratech:8974855002": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Data and Analytics Analyst",
+"company": "New Era Technology"
 }
 }

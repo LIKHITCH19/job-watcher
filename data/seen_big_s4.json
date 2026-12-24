@@ -893,5 +893,15 @@
 "first_seen": "2026-12-24T17:13Z",
 "title": "Accounting Analyst, Corporate Accounting and Reporting",
 "company": "markelcorp"
+},
+"workday:duckcreek|wd1|duckcreek-linkedin:REQID55310": {
+"first_seen": "2026-12-24T19:08Z",
+"title": "IAM Operations Analyst II",
+"company": "duckcreek"
+},
+"workday:lego|wd103|lego_external:0000041158": {
+"first_seen": "2026-12-24T19:08Z",
+"title": "Customer Demand Planner",
+"company": "lego"
 }
 }

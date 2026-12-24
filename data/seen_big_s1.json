@@ -763,5 +763,20 @@
 "first_seen": "2026-12-23T23:42Z",
 "title": "Surgical Business System Analyst",
 "company": "Advocate Health"
+},
+"workday:dbs|wd3|dbs_careers:WD91641": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Analyst, Specialist, Operations, Sec Svcs-Custody Svcs, Corporate Banking, Technology and Operations",
+"company": "dbs"
+},
+"workday:hyperiongrp|wd3|broadbean_external:R0020823-2": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Business Analyst",
+"company": "hyperiongrp"
+},
+"workday:invesco|wd1|ivz:R-16352": {
+"first_seen": "2026-12-24T14:08Z",
+"title": "Business Analyst, ETFs & Index Investments",
+"company": "invesco"
 }
 }

@@ -2,145 +2,133 @@
 "greenhouse:attainsports": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:businessolver": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
-"fails_in_row": 0
-},
-"greenhouse:denverbroncosteamllc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T23:42Z",
-"fails_in_row": 0
-},
-"greenhouse:housecall": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:schonfeld": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
+},
+"lever:boltjobs": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-24T14:08Z",
+"fails_in_row": 1
+},
+"lever:bumbleinc": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-24T14:08Z",
+"fails_in_row": 1
 },
 "lever:cfsenergy": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "lever:destinationknot": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
+},
+"lever:skipscooters": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-24T14:08Z",
+"fails_in_row": 1
 },
 "lever:torchdental": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
-"fails_in_row": 0
-},
-"ashby:9fin": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "ashby:comun": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
-"workday:amlrightsource|wd1|amlrightsource": {
+"ashby:opengovsg": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-24T14:08Z",
+"fails_in_row": 1
+},
+"workday:dbs|wd3|dbs_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
-"workday:boystown|wd1|boystowncareers": {
+"workday:hyperiongrp|wd3|broadbean_external": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
-"workday:hendrick|wd5|hmscareers": {
+"workday:invesco|wd1|ivz": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "workday:valleyhealth|wd12|valley_health_system_careers_": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
-"greenhouse:hexarmor": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T23:42Z",
-"fails_in_row": 0
-},
-"greenhouse:lincolninternational": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T23:42Z",
-"fails_in_row": 0
-},
-"smartrecruiters:continental": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T23:42Z",
-"fails_in_row": 0
+"ashby:infinite": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-24T14:08Z",
+"fails_in_row": 1
 },
 "smartrecruiters:HarvardUniversity": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-23T23:42Z",
+"matches": 1,
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:InternationalSOSGovernmentMedicalServices": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:newyorkpsychotherapyandcounselingcenter": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
-"fails_in_row": 0
-},
-"smartrecruiters:WestgateResorts": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "workday:aah|wd115|External": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "workday:atmosenergy|wd108|External_Career_Site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "workday:shift4payments|wd108|Shift4_External_CareerSite": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-23T23:42Z",
+"checked": "2026-12-24T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:altanaai": {

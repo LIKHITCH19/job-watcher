@@ -1343,5 +1343,20 @@
 "first_seen": "2026-12-25T14:08Z",
 "title": "Remote - Protection Planning Specialist",
 "company": "AO Garcia Agency"
+},
+"workday:bbva|wd3|bbva:JR00123607-1": {
+"first_seen": "2026-12-25T19:08Z",
+"title": "Business and Client Support (B&CS) Associate (Tijuana, B.C)",
+"company": "bbva"
+},
+"workday:bdo|wd3|bdo:JR7561": {
+"first_seen": "2026-12-25T19:08Z",
+"title": "Business Analyst, BizApps (New Grad) - May 2027 or September 2027",
+"company": "bdo"
+},
+"workday:bdo|wd3|bdo:JR7560": {
+"first_seen": "2026-12-25T19:08Z",
+"title": "Business Analyst, Data & Analytics (New Grad) - May 2027",
+"company": "bdo"
 }
 }

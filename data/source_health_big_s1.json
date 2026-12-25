@@ -2,37 +2,61 @@
 "greenhouse:attainsports": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:businessolver": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:schonfeld": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "lever:cfsenergy": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
+"fails_in_row": 0
+},
+"workday:amlrightsource|wd1|amlrightsource": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-25T19:08Z",
+"fails_in_row": 0
+},
+"workday:eversource|wd1|externalsite": {
+"status": "ok",
+"matches": 3,
+"checked": "2026-12-25T19:08Z",
+"fails_in_row": 0
+},
+"workday:mars|wd3|external": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-25T19:08Z",
+"fails_in_row": 0
+},
+"workday:sanford|wd5|sanfordhealth": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:HarvardUniversity": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "workday:atmosenergy|wd108|External_Career_Site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:nomad": {

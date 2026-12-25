@@ -788,5 +788,15 @@
 "first_seen": "2026-12-25T14:08Z",
 "title": "Entry-Level Supply Chain Management Analyst",
 "company": "boeing"
+},
+"workday:mars|wd3|external:R171077-1": {
+"first_seen": "2026-12-25T19:08Z",
+"title": "Analyst, Procurement & Material Planning - Packaging",
+"company": "mars"
+},
+"workday:sanford|wd5|sanfordhealth:R-0285275": {
+"first_seen": "2026-12-25T19:08Z",
+"title": "Financial Analyst",
+"company": "sanford"
 }
 }

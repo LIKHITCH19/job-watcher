@@ -2,79 +2,61 @@
 "greenhouse:accordion": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:advertisingspecialtyinstitute": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:applovin": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:neweratech": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:hadrian-automation": {
 "status": "ok",
 "matches": 3,
-"checked": "2026-12-25T17:12Z",
-"fails_in_row": 0
-},
-"workday:gevernova|wd5|only_confidential_executive_recruiting": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-25T17:12Z",
-"fails_in_row": 0
-},
-"workday:synchronyfinancial|wd5|careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "lever:thea.energy": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:ambient.ai": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Salomon": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:TheWonderfulCompany": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:TurnerTownsend": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
-"fails_in_row": 0
-},
-"workday:chipotle|wd5|ChipotleCareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:delphi": {

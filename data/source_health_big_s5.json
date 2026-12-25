@@ -2,73 +2,61 @@
 "greenhouse:cc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:spsnorthamerica": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "lever:jobgether": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "lever:lalamove": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:abby-care": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:barnes": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:savvy": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
-"fails_in_row": 0
-},
-"workday:fifththird|wd5|53careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "ashby:standardsubsea": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:AbbVie": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:LGCGroup": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-25T17:12Z",
-"fails_in_row": 0
-},
-"workday:flybreeze|wd503|Breeze_Airways": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-25T17:12Z",
+"checked": "2026-12-25T19:08Z",
 "fails_in_row": 0
 },
 "lever:apolloagriculture": {

@@ -2,79 +2,49 @@
 "greenhouse:attainsports": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T23:25Z",
+"checked": "2026-12-25T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:businessolver": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T23:25Z",
+"checked": "2026-12-25T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:schonfeld": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T23:25Z",
+"checked": "2026-12-25T14:08Z",
 "fails_in_row": 0
 },
 "lever:cfsenergy": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-24T23:25Z",
+"checked": "2026-12-25T14:08Z",
 "fails_in_row": 0
 },
-"lever:destinationknot": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T23:25Z",
-"fails_in_row": 0
+"ashby:nomad": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-25T14:08Z",
+"fails_in_row": 1
 },
-"lever:torchdental": {
+"workday:boeing|wd1|external_subsidiary": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T23:25Z",
-"fails_in_row": 0
-},
-"ashby:comun": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T23:25Z",
-"fails_in_row": 0
-},
-"workday:valleyhealth|wd12|valley_health_system_careers_": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T23:25Z",
+"checked": "2026-12-25T14:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:HarvardUniversity": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-24T23:25Z",
-"fails_in_row": 0
-},
-"smartrecruiters:InternationalSOSGovernmentMedicalServices": {
-"status": "ok",
 "matches": 1,
-"checked": "2026-12-24T23:25Z",
-"fails_in_row": 0
-},
-"smartrecruiters:newyorkpsychotherapyandcounselingcenter": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T23:25Z",
+"checked": "2026-12-25T14:08Z",
 "fails_in_row": 0
 },
 "workday:atmosenergy|wd108|External_Career_Site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-24T23:25Z",
-"fails_in_row": 0
-},
-"workday:shift4payments|wd108|Shift4_External_CareerSite": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-24T23:25Z",
+"checked": "2026-12-25T14:08Z",
 "fails_in_row": 0
 },
 "lever:boltjobs": {

@@ -798,5 +798,10 @@
 "first_seen": "2026-12-25T19:08Z",
 "title": "Financial Analyst",
 "company": "sanford"
+},
+"workday:galderma|wd3|broadbean_external:JR021633": {
+"first_seen": "2026-12-25T23:24Z",
+"title": "Inventory Control Analyst",
+"company": "galderma"
 }
 }

@@ -928,5 +928,30 @@
 "first_seen": "2026-12-24T23:26Z",
 "title": "Wonderful CSR Internship, Strategy",
 "company": "The Wonderful Company"
+},
+"workday:colliers|wd3|colliers-external-career-site:JR19040": {
+"first_seen": "2026-12-25T14:08Z",
+"title": "Commercial Research & Financial Analyst",
+"company": "colliers"
+},
+"workday:fiserv|wd5|ext:R-10408709": {
+"first_seen": "2026-12-25T14:08Z",
+"title": "AI Operations & Configuration Analyst",
+"company": "fiserv"
+},
+"workday:fiserv|wd5|ext:R-10409425": {
+"first_seen": "2026-12-25T14:08Z",
+"title": "Analyst II - Financial Crimes Compliance - Trust & Safety",
+"company": "fiserv"
+},
+"workday:flagshipinc|wd5|flagshipinc:R22811": {
+"first_seen": "2026-12-25T14:08Z",
+"title": "Financial Analyst",
+"company": "flagshipinc"
+},
+"workday:ms|wd5|external:PT-JR047744-1": {
+"first_seen": "2026-12-25T14:08Z",
+"title": "Global Financial Crimes KYC Controls Model and Data Analyst",
+"company": "ms"
 }
 }

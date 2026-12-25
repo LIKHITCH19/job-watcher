@@ -2123,5 +2123,20 @@
 "first_seen": "2026-12-24T23:01Z",
 "title": "Business Services Intern",
 "company": "X-energy"
+},
+"workday:ameriprise|wd5|Ameriprise:4909": {
+"first_seen": "same posting, other city",
+"title": "Financial Advisor Associate",
+"company": "Ameriprise Financial"
+},
+"workday:cw|wd1|External:R347862": {
+"first_seen": "2026-12-25T03:11Z",
+"title": "Planner/ Scheduler",
+"company": "Cushman & Wakefield"
+},
+"workday:ameriprise|wd5|Ameriprise:4973": {
+"first_seen": "2026-12-25T03:11Z",
+"title": "Financial Advisor Associate",
+"company": "Ameriprise Financial"
 }
 }

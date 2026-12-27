@@ -1340,7 +1340,7 @@
 "company": "ngc"
 },
 "lever:aogarciaagency:724273f4-a356-4cde-bfd0-e8239e72806e": {
-"first_seen": "2026-12-25T14:08Z",
+"first_seen": "same posting, other city",
 "title": "Remote - Protection Planning Specialist",
 "company": "AO Garcia Agency"
 },
@@ -1413,5 +1413,50 @@
 "first_seen": "2026-12-26T22:44Z",
 "title": "Internship- Logistics Time Studies",
 "company": "asml"
+},
+"lever:aogarciaagency:501a73ba-b805-48b1-b179-d891d54cb0ab": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:903ee5f6-62d4-4f83-9d6e-92c1c2357a22": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:abf8703b-bfa4-45e6-8cb3-1f5d403d4abc": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:95f0a4f8-b565-4d3b-9fe2-30d54394ba9c": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:bd310920-328a-475f-9f25-76f9c27e9239": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:1d878f6f-08e5-4658-a197-42414767032a": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:6c8eac08-0e8b-4bb7-b528-4ab73d292fc9": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:2e1f1789-fa0c-4fb2-a90c-942fe3a4f7f0": {
+"first_seen": "2026-12-27T16:55Z",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:08c8b253-0674-4716-afac-63dc02d412c7": {
+"first_seen": "2026-12-27T16:55Z",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
 }
 }

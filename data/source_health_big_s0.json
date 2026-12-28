@@ -1,8 +1,14 @@
 {
+"workday:nc|wd108|nc_careers": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 0
+},
 "lever:aogarciaagency": {
 "status": "ok",
-"matches": 26,
-"checked": "2026-12-27T22:50Z",
+"matches": 27,
+"checked": "2026-12-28T14:08Z",
 "fails_in_row": 0
 },
 "ashby:rezi": {

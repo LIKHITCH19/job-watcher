@@ -1,4 +1,40 @@
 {
+"lever:redhorsecorp": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T19:08Z",
+"fails_in_row": 0
+},
+"workday:brownhealth|wd12|external_careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T19:08Z",
+"fails_in_row": 0
+},
+"workday:imh|wd108|intermountaincareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T19:08Z",
+"fails_in_row": 0
+},
+"workday:son|wd108|nebraskastatecareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T19:08Z",
+"fails_in_row": 0
+},
+"smartrecruiters:WynnResorts": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T19:08Z",
+"fails_in_row": 0
+},
+"workday:stackinfra|wd108|STACK_AMER": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T19:08Z",
+"fails_in_row": 0
+},
 "greenhouse:kasisto": {
 "status": "http 404",
 "matches": 0,
@@ -16,18 +52,6 @@
 "matches": 0,
 "checked": "2026-12-28T14:08Z",
 "fails_in_row": 1
-},
-"workday:brownhealth|wd12|external_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-28T14:08Z",
-"fails_in_row": 0
-},
-"workday:imh|wd108|intermountaincareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-28T14:08Z",
-"fails_in_row": 0
 },
 "greenhouse:stoiximan": {
 "status": "http 404",

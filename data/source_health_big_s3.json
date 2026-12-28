@@ -1,15 +1,39 @@
 {
+"greenhouse:kasisto": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
+},
+"lever:gate": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
+},
+"lever:kraken123": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
+},
 "workday:brownhealth|wd12|external_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-27T22:50Z",
+"checked": "2026-12-28T14:08Z",
 "fails_in_row": 0
 },
-"workday:spgi|wd5|spgi_internal": {
+"workday:imh|wd108|intermountaincareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-27T22:50Z",
+"checked": "2026-12-28T14:08Z",
 "fails_in_row": 0
+},
+"greenhouse:stoiximan": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
 },
 "ashby:cello": {
 "status": "http 404",

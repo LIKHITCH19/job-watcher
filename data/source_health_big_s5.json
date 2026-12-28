@@ -2,43 +2,25 @@
 "greenhouse:superset": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T19:08Z",
+"checked": "2026-12-28T20:45Z",
 "fails_in_row": 0
 },
 "ashby:eightsleep": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T19:08Z",
-"fails_in_row": 0
-},
-"workday:marmon|wd501|marmon_internships": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-28T19:08Z",
-"fails_in_row": 0
-},
-"workday:michaels|wd5|external": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-28T19:08Z",
+"checked": "2026-12-28T20:45Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Signode": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T19:08Z",
+"checked": "2026-12-28T20:45Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Winsupply1": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-28T19:08Z",
-"fails_in_row": 0
-},
-"workday:rch|wd108|Careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-28T19:08Z",
+"checked": "2026-12-28T20:45Z",
 "fails_in_row": 0
 },
 "greenhouse:kaizengaming": {

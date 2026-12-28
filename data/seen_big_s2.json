@@ -938,5 +938,20 @@
 "first_seen": "2026-12-27T22:50Z",
 "title": "Finance Operations Associate",
 "company": "Clera"
+},
+"workday:icf|wd5|icfexternal_career_site:R2604197": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "Operations Analyst",
+"company": "icf"
+},
+"ashby:clera:b45df272-e51b-44c6-a301-832c74aa46b0": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "Operations Intern",
+"company": "Clera"
+},
+"workday:ssrmining|wd108|SSR_Mining_Careers:R3737": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "People Communication & Management Analyst",
+"company": "SSR Mining"
 }
 }

@@ -1,21 +1,15 @@
 {
+"lever:aisle_and_abroad": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T19:08Z",
+"fails_in_row": 0
+},
 "greenhouse:zetachain": {
 "status": "http 404",
 "matches": 0,
 "checked": "2026-12-28T14:08Z",
 "fails_in_row": 1
-},
-"workday:regions|wd5|regions_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-28T14:08Z",
-"fails_in_row": 0
-},
-"lever:aisle_and_abroad": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-28T14:08Z",
-"fails_in_row": 0
 },
 "greenhouse:leagueapps": {
 "status": "http 404",

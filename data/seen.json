@@ -2158,5 +2158,30 @@
 "first_seen": "2026-12-28T14:09Z",
 "title": "CAREAssist Case Worker (Program Analyst 1)",
 "company": "State of Oregon"
+},
+"ashby:tensorwave:f0951cc9-2317-4dfa-a875-a707959bb645": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "Treasury Analyst",
+"company": "TensorWave"
+},
+"workday:bdx|wd1|external_career_site_usa:R-563104": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "Finance Intern",
+"company": "BD"
+},
+"workday:marmon|wd501|marmon_careers:JR0000047153": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "Materials Planner",
+"company": "Marmon Utility LLC"
+},
+"workday:marmon|wd501|marmon_careers:JR0000046445-4": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "Operations Leadership Development Program \u2013 Class of 2027",
+"company": "Marmon Utility LLC"
+},
+"workday:nclh|wd108|ncl_shoreside_careers:JR02166": {
+"first_seen": "2026-12-28T19:08Z",
+"title": "Business Analyst",
+"company": "Norwegian Cruise Line Holdings Ltd."
 }
 }

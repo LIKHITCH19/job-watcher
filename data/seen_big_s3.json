@@ -988,5 +988,20 @@
 "first_seen": "2026-12-28T19:08Z",
 "title": "Financial Analyst",
 "company": "STACK Infrastructure"
+},
+"ashby:project-expedition:b4f4bdd2-8f74-4d74-9d4d-0a51b82da809": {
+"first_seen": "2026-12-28T20:45Z",
+"title": "Supplier Operations Associate",
+"company": "project-expedition"
+},
+"workday:erickson|wd108|External:R0108877": {
+"first_seen": "2026-12-28T20:45Z",
+"title": "Financial Analyst",
+"company": "Erickson Senior Living"
+},
+"greenhouse:prizepicks:8243999003": {
+"first_seen": "2026-12-28T20:45Z",
+"title": "Revenue Operations Specialist",
+"company": "PrizePicks"
 }
 }

@@ -1,14 +1,32 @@
 {
-"ashby:savvy": {
+"greenhouse:kaizengaming": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
+},
+"greenhouse:superset": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-27T22:50Z",
+"checked": "2026-12-28T14:08Z",
 "fails_in_row": 0
+},
+"lever:researchgate": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
+},
+"ashby:unto-labs": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
 },
 "workday:rch|wd108|Careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-27T22:50Z",
+"checked": "2026-12-28T14:08Z",
 "fails_in_row": 0
 },
 "lever:apolloagriculture": {

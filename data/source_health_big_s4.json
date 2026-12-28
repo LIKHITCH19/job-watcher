@@ -1,4 +1,16 @@
 {
+"greenhouse:enterpret": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 1
+},
+"workday:tmicc|wd502|Magnum_External_Career_Site": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T14:08Z",
+"fails_in_row": 0
+},
 "ashby:creditgenie": {
 "status": "http 404",
 "matches": 0,

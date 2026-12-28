@@ -1,8 +1,20 @@
 {
+"workday:wsfsbank|wd1|wsfscareers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T20:45Z",
+"fails_in_row": 0
+},
 "lever:aisle_and_abroad": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T19:08Z",
+"checked": "2026-12-28T20:45Z",
+"fails_in_row": 0
+},
+"lever:cologix": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-28T20:45Z",
 "fails_in_row": 0
 },
 "greenhouse:zetachain": {

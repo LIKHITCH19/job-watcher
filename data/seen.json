@@ -2238,5 +2238,50 @@
 "first_seen": "2026-12-29T14:08Z",
 "title": "Child Welfare Fiscal Operations Analyst",
 "company": "Public Consulting Group"
+},
+"workday:centene|wd5|Centene_External:1680711-1": {
+"first_seen": "same posting, other city",
+"title": "Business Technical Analyst",
+"company": "Centene Corporation"
+},
+"greenhouse:judihealth:5518866008": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Finance Analyst, Client Financial Operations",
+"company": "Judi Health"
+},
+"greenhouse:kelsoindustries:5521154008": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Treasury Analyst",
+"company": "Kelso Industries"
+},
+"greenhouse:spacex:8999787002": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Field Production Scheduler, Supercomputer Construction",
+"company": "SpaceX"
+},
+"greenhouse:spacex:8987367002": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Material Planner",
+"company": "SpaceX"
+},
+"lever:glsllc:a67a9811-0673-4f8c-9d5a-7ca1a881a3ba": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Financial Planning Specialist - December 2026 - May 2027 Grads",
+"company": "Global Lending Services LLC"
+},
+"workday:centene|wd5|Centene_External:1680967": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Financial Planning Analyst II",
+"company": "Centene Corporation"
+},
+"workday:resonantclinical|wd108|external:JR100711": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Analyst, Global Supply Chain",
+"company": "Resonant Clinical Solutions"
+},
+"greenhouse:coreweave:4739044006": {
+"first_seen": "2026-12-29T18:54Z",
+"title": "Procurement Coordinator",
+"company": "CoreWeave"
 }
 }

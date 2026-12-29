@@ -1018,5 +1018,20 @@
 "first_seen": "2026-12-29T14:08Z",
 "title": "Business Operations Support Specialist",
 "company": "TSC"
+},
+"greenhouse:altruist:6307904004": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Advisor Operations Analyst",
+"company": "Altruist"
+},
+"greenhouse:carvana:8521270": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Logistics Associate",
+"company": "Carvana"
+},
+"workday:keybank|wd5|external_career_site:R-43809": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Financial Crimes Reporting & Intelligence Analyst",
+"company": "keybank"
 }
 }

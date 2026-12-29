@@ -1,50 +1,50 @@
 {
-"greenhouse:hippo70": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-29T17:54Z",
-"fails_in_row": 0
-},
 "greenhouse:rangeviewinc": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
+"fails_in_row": 0
+},
+"ashby:cardless": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "ashby:eightsleep": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "workday:cfindustries|wd1|careers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
-"workday:guardianlife|wd5|guardian-life-careers": {
+"workday:hl|wd1|lateral": {
 "status": "ok",
-"matches": 1,
-"checked": "2026-12-29T17:54Z",
+"matches": 3,
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
-"workday:vfc|wd5|altra_careers": {
+"workday:kmkp|wd1|kacecareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Signode": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:Winsupply1": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:kaizengaming": {

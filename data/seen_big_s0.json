@@ -475,7 +475,7 @@
 "company": "Obra Capital, Inc"
 },
 "workday:freight|wd108|FXF_External_Career_Site:RC6513": {
-"first_seen": "2026-12-17T16:28Z",
+"first_seen": "same posting, other city",
 "title": "Analyst-Revenue Quality",
 "company": "FedEx Freight"
 },
@@ -1510,7 +1510,7 @@
 "company": "nc"
 },
 "lever:aogarciaagency:1c5292d8-fdf7-41e0-931e-881dce684c68": {
-"first_seen": "2026-12-28T14:08Z",
+"first_seen": "same posting, other city",
 "title": "Protection Planning Specialist - Remote",
 "company": "AO Garcia Agency"
 },
@@ -1518,5 +1518,50 @@
 "first_seen": "2026-12-28T19:08Z",
 "title": "Performance Analyst Intern",
 "company": "Fussball Club Cincinnati LLC (\u201cFC Cincinnati\u201d)"
+},
+"lever:aogarciaagency:35fe6ce7-fa0a-4dae-8c5f-bea86881310e": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:c0503df7-98c0-4e8a-91f2-bcb6c650e87d": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:111a5dd0-8de5-49dd-a43b-312c28509bed": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:1d4c4f1c-484e-451f-bda4-6bd0aa820416": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:69dc7bf2-c76a-4551-8612-f2f7e7c59d04": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:745bbae0-e343-40d7-b5df-88ffe986c4cc": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"greenhouse:comstock:4570638009": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Commercial Real Estate Internship",
+"company": "Comstock"
+},
+"lever:aogarciaagency:01e20ef5-5704-4e40-8804-8f2245c95ec5": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:3de68607-a4b1-4f28-95be-2ad506693749": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
 }
 }

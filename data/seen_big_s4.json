@@ -963,5 +963,30 @@
 "first_seen": "2026-12-29T14:08Z",
 "title": "Business Operations Intern",
 "company": "Expeditors"
+},
+"workday:arienscompany|wd5|external:R-04361": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Business Analyst Intern",
+"company": "arienscompany"
+},
+"workday:kimberlyclark|wd1|global:888308-1": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Business Analyst (\u0411\u0438\u0437\u043d\u0435\u0441-\u0430\u043d\u0430\u043b\u0438\u0442\u0438\u043a)",
+"company": "kimberlyclark"
+},
+"workday:nshe|wd1|unr-external:R0152079": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Financial Business Analyst, Business & Finance",
+"company": "nshe"
+},
+"workday:nshe|wd1|unr-external:R0154801": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Business Systems Analyst, Facilities Services Department",
+"company": "nshe"
+},
+"smartrecruiters:expeditors:744000169247005": {
+"first_seen": "2026-12-29T17:54Z",
+"title": "Transcon Logistics Coordinator Outbound Tues-Sat 12:00pm-9:00pm",
+"company": "Expeditors"
 }
 }

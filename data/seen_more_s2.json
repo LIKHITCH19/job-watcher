@@ -355,7 +355,7 @@
 "company": "TrueScripts"
 },
 "adp-myjobs:jt4currentopeningscx3:5001245443406": {
-"first_seen": "2026-12-28T22:59Z",
+"first_seen": "same posting, other city",
 "title": "Operations Test Analyst II",
 "company": "JT4, LLC"
 },
@@ -363,5 +363,25 @@
 "first_seen": "2026-12-29T14:08Z",
 "title": "Analyst II Corporate Finance (Investment Banking)",
 "company": "Citizens"
+},
+"paylocity:7c436a10-9785-42e3-9732-34083d93de67:4461779": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Financial Services Associate I",
+"company": "CBI Bank & Trust"
+},
+"workable:schilling-cider:7C83005E2B": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Operations Associate - 2nd Shift",
+"company": "Schilling Cider"
+},
+"jazzhr:simonroofing:3DQKcP2MXk": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Purchasing Specialist",
+"company": "Simon Roofing"
+},
+"adp-myjobs:jt4currentopeningscx3:5001245519906": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Operations/Test Analyst II",
+"company": "JT4, LLC"
 }
 }

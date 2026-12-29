@@ -988,5 +988,15 @@
 "first_seen": "2026-12-29T17:54Z",
 "title": "Transcon Logistics Coordinator Outbound Tues-Sat 12:00pm-9:00pm",
 "company": "Expeditors"
+},
+"workday:lowes|wd5|lws_external_cs:JR-02735837": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Analyst Services Pricing",
+"company": "lowes"
+},
+"smartrecruiters:CityofPhiladelphia:744000169271349": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Planning and Development - Archival Intern",
+"company": "City of Philadelphia"
 }
 }

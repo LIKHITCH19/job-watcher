@@ -2,61 +2,55 @@
 "greenhouse:eositsolutions": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
-},
-"greenhouse:nitricity": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-29T17:54Z",
-"fails_in_row": 1
 },
 "workday:arienscompany|wd5|external": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
-"fails_in_row": 0
-},
-"workday:kimberlyclark|wd1|global": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "workday:kramp|wd502|krampcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
-"workday:nshe|wd1|unr-external": {
+"workday:lowes|wd5|lws_external_cs": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-29T17:54Z",
+"matches": 1,
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "workday:schreiberfoods|wd115|schreiber_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
+"fails_in_row": 0
+},
+"workday:westernalliancebank|wd5|wab": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-29T19:08Z",
+"fails_in_row": 0
+},
+"smartrecruiters:CityofPhiladelphia": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "smartrecruiters:expeditors": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "workday:encova|wd1|Search": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-29T17:54Z",
-"fails_in_row": 0
-},
-"workday:tmicc|wd502|Magnum_External_Career_Site": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "greenhouse:ardentmc": {

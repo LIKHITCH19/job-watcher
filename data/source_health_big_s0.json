@@ -2,13 +2,37 @@
 "greenhouse:comstock": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T14:08Z",
+"checked": "2026-12-29T17:54Z",
 "fails_in_row": 0
 },
 "greenhouse:fccincinnati": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T14:08Z",
+"checked": "2026-12-29T17:54Z",
+"fails_in_row": 0
+},
+"workday:nc|wd108|nc_careers": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-29T17:54Z",
+"fails_in_row": 0
+},
+"greenhouse:waverlyadvisorsllc": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-29T17:54Z",
+"fails_in_row": 0
+},
+"lever:aogarciaagency": {
+"status": "ok",
+"matches": 26,
+"checked": "2026-12-29T17:54Z",
+"fails_in_row": 0
+},
+"workday:freight|wd108|FXF_External_Career_Site": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-29T17:54Z",
 "fails_in_row": 0
 },
 "greenhouse:pandadoc": {
@@ -22,24 +46,6 @@
 "matches": 0,
 "checked": "2026-12-29T14:08Z",
 "fails_in_row": 1
-},
-"workday:nc|wd108|nc_careers": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-29T14:08Z",
-"fails_in_row": 0
-},
-"lever:aogarciaagency": {
-"status": "ok",
-"matches": 26,
-"checked": "2026-12-29T14:08Z",
-"fails_in_row": 0
-},
-"workday:freight|wd108|FXF_External_Career_Site": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-29T14:08Z",
-"fails_in_row": 0
 },
 "ashby:rezi": {
 "status": "http 404",

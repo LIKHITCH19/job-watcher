@@ -2,37 +2,55 @@
 "greenhouse:aloyoga": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
-"fails_in_row": 0
-},
-"greenhouse:clear": {
-"status": "ok",
-"matches": 3,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:itero-group": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
+"fails_in_row": 0
+},
+"greenhouse:nuitee": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-29T14:08Z",
+"fails_in_row": 1
+},
+"lever:commonlit": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-29T14:08Z",
+"fails_in_row": 1
+},
+"workday:calistacorp|wd1|yulista": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "ashby:clera": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "ashby:voleon": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
+"fails_in_row": 0
+},
+"workday:childrensnational|wd108|CN_Careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "workday:ssrmining|wd108|SSR_Mining_Careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:concentricadvisors": {

@@ -1,20 +1,32 @@
 {
-"workday:wsfsbank|wd1|wsfscareers": {
+"ashby:magicpatterns": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-29T14:08Z",
+"fails_in_row": 1
+},
+"workday:donaldson|wd115|donaldsoncareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
+"fails_in_row": 0
+},
+"workday:thomsonreuters|wd5|external_career_site": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "lever:aisle_and_abroad": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "lever:cologix": {
 "status": "ok",
-"matches": 1,
-"checked": "2026-12-28T20:45Z",
+"matches": 2,
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:zetachain": {

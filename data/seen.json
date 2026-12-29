@@ -2283,5 +2283,30 @@
 "first_seen": "2026-12-29T18:54Z",
 "title": "Procurement Coordinator",
 "company": "CoreWeave"
+},
+"greenhouse:curaleaf:9002788002": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Logistics Coordinator",
+"company": "Curaleaf "
+},
+"workday:ally|wd1|Ally:R2601740": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Analyst II - Business Line Risk",
+"company": "Ally"
+},
+"workday:genpt|wd1|Careers:0000041915": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Inventory Stock Associate",
+"company": "Motion"
+},
+"workday:primetherapeutics|wd1|PrimeTherapeuticsCareers:R-17325-1": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "Pricing Analyst - REMOTE",
+"company": "Prime Therapeutics"
+},
+"workday:unum|wd1|External:836763-1": {
+"first_seen": "2026-12-29T19:08Z",
+"title": "RFP Analyst",
+"company": "Unum"
 }
 }

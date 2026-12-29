@@ -2208,5 +2208,35 @@
 "first_seen": "2026-12-29T04:14Z",
 "title": "Business Analyst II",
 "company": "Mass General Brigham"
+},
+"smartrecruiters:CityOfNewYork:3743990017644216": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Financial Reporting Analyst",
+"company": "City of New York"
+},
+"smartrecruiters:CityOfNewYork:3743990017643656": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Strategic Performance Analyst",
+"company": "City of New York"
+},
+"workday:jci|wd5|jci:WD30288744-1": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Logistics Coordinator",
+"company": "Johnson Controls"
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-211632": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Quality of Care & Quality Assurance Analyst (Operations & Policy Analyst 3)",
+"company": "State of Oregon"
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-211661": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Infrastructure Program Coordinator (Program Analyst 3)",
+"company": "State of Oregon"
+},
+"workday:pcg|wd1|pcg_external_careers:JR102238": {
+"first_seen": "2026-12-29T14:08Z",
+"title": "Child Welfare Fiscal Operations Analyst",
+"company": "Public Consulting Group"
 }
 }

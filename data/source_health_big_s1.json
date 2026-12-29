@@ -2,31 +2,25 @@
 "ashby:the-global-talent-co": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
-"fails_in_row": 0
-},
-"workday:donaldson|wd115|donaldsoncareers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "lever:aisle_and_abroad": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "lever:cologix": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "workday:houstonmethodist|wd12|GTI": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-29T17:54Z",
+"checked": "2026-12-29T19:08Z",
 "fails_in_row": 0
 },
 "ashby:magicpatterns": {

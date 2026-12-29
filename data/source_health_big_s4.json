@@ -1,38 +1,44 @@
 {
+"greenhouse:ardentmc": {
+"status": "http 404",
+"matches": 0,
+"checked": "2026-12-29T14:08Z",
+"fails_in_row": 1
+},
 "greenhouse:eositsolutions": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "workday:kramp|wd502|krampcareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "workday:nclh|wd108|nclh_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "workday:schreiberfoods|wd115|schreiber_careers": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
-"workday:encova|wd1|Search": {
+"smartrecruiters:expeditors": {
 "status": "ok",
-"matches": 2,
-"checked": "2026-12-28T20:45Z",
+"matches": 1,
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "workday:tmicc|wd502|Magnum_External_Career_Site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-28T20:45Z",
+"checked": "2026-12-29T14:08Z",
 "fails_in_row": 0
 },
 "greenhouse:grouppmx": {

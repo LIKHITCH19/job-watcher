@@ -1033,5 +1033,30 @@
 "first_seen": "2026-12-29T17:54Z",
 "title": "Financial Crimes Reporting & Intelligence Analyst",
 "company": "keybank"
+},
+"lever:significanceinc:8b43b64d-4a9f-4b77-ad3e-b08ce42d1af3": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Oracle EBS Federal Financials Functional Analyst",
+"company": "significanceinc"
+},
+"workday:cvshealth|wd1|cvs_health_careers:R1133680": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Revenue Cycle Analyst",
+"company": "cvshealth"
+},
+"workday:imh|wd108|intermountaincareers:R191222-1": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Pharmacy Business Analyst",
+"company": "imh"
+},
+"workday:son|wd108|nebraskastatecareers:JR2026-00031401": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "IT Operations Analyst II",
+"company": "son"
+},
+"ashby:cowboyspace:25fc1ea3-4811-4a81-9c31-57b2ed2652d3": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Supply Chain Intern",
+"company": "Cowboy Space"
 }
 }

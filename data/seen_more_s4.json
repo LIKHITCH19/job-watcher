@@ -170,7 +170,7 @@
 "company": "Landus Cooperative"
 },
 "paylocity:c8e423db-a6bb-4e9f-9424-a47e3018a41c:4751144": {
-"first_seen": "2026-12-28T22:59Z",
+"first_seen": "same posting, other city",
 "title": "Grain Operations Associate",
 "company": "Landus Cooperative"
 },
@@ -188,5 +188,10 @@
 "first_seen": "2026-12-29T20:28Z",
 "title": "Grants Procurement Specialist",
 "company": "Syracuse City School District"
+},
+"paylocity:c8e423db-a6bb-4e9f-9424-a47e3018a41c:4760721": {
+"first_seen": "2026-12-30T19:55Z",
+"title": "Grain Operations Associate",
+"company": "Landus Cooperative"
 }
 }

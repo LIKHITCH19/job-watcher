@@ -305,7 +305,7 @@
 "company": "Cummins Inc."
 },
 "oraclecloud:fa-ewwt-saasfaprod1.fa.ocs.oraclecloud.com/CX_6001:62545": {
-"first_seen": "2026-12-28T19:08Z",
+"first_seen": "same posting, other city",
 "title": "Inventory Control Associate",
 "company": "Americold"
 },
@@ -348,5 +348,20 @@
 "first_seen": "2026-12-30T14:08Z",
 "title": "Business Intelligence Systems Analyst II",
 "company": "GM Financial"
+},
+"oraclecloud:erqh.fa.us2.oraclecloud.com/CX_1001:35568": {
+"first_seen": "2026-12-30T19:08Z",
+"title": "Supply Chain (Distribution) Internship",
+"company": "Atlantic Health"
+},
+"oraclecloud:fa-ewwt-saasfaprod1.fa.ocs.oraclecloud.com/CX_6001:62521": {
+"first_seen": "2026-12-30T19:08Z",
+"title": "Inventory Control Associate",
+"company": "Americold"
+},
+"paylocity:704bd696-53ba-4b3d-8901-9a59dc69e2a4:4544307": {
+"first_seen": "2026-12-30T19:08Z",
+"title": "Supply Chain Management Intern - Summer 2027",
+"company": "Iowa 80 Group"
 }
 }

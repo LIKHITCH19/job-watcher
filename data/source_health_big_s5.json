@@ -2,7 +2,49 @@
 "greenhouse:kasa": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-30T14:08Z",
+"checked": "2026-12-30T17:38Z",
+"fails_in_row": 0
+},
+"greenhouse:rangeviewinc": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-30T17:38Z",
+"fails_in_row": 0
+},
+"ashby:cardless": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-30T17:38Z",
+"fails_in_row": 0
+},
+"ashby:eightsleep": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-30T17:38Z",
+"fails_in_row": 0
+},
+"ashby:savvy": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-30T17:38Z",
+"fails_in_row": 0
+},
+"smartrecruiters:BoydGaming": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-30T17:38Z",
+"fails_in_row": 0
+},
+"smartrecruiters:Signode": {
+"status": "ok",
+"matches": 1,
+"checked": "2026-12-30T17:38Z",
+"fails_in_row": 0
+},
+"smartrecruiters:Winsupply1": {
+"status": "ok",
+"matches": 2,
+"checked": "2026-12-30T17:38Z",
 "fails_in_row": 0
 },
 "greenhouse:prophero": {
@@ -10,24 +52,6 @@
 "matches": 0,
 "checked": "2026-12-30T14:08Z",
 "fails_in_row": 1
-},
-"greenhouse:rangeviewinc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"ashby:cardless": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"ashby:eightsleep": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
 },
 "ashby:opus-training": {
 "status": "http 404",
@@ -40,54 +64,6 @@
 "matches": 0,
 "checked": "2026-12-30T14:08Z",
 "fails_in_row": 1
-},
-"workday:guardianlife|wd5|guardian-life-careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"workday:hpe|wd5|wfmathpe": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"workday:michaels|wd5|external": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"workday:umiami|wd1|umcareerstaff": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"workday:vfc|wd5|altra_careers": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:BoydGaming": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:Signode": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
-},
-"smartrecruiters:Winsupply1": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-30T14:08Z",
-"fails_in_row": 0
 },
 "lever:seedify-fund": {
 "status": "http 404",

@@ -1560,7 +1560,7 @@
 "company": "AO Garcia Agency"
 },
 "lever:aogarciaagency:3de68607-a4b1-4f28-95be-2ad506693749": {
-"first_seen": "2026-12-29T14:08Z",
+"first_seen": "same posting, other city",
 "title": "Remote - Protection Planning Associate",
 "company": "AO Garcia Agency"
 },
@@ -1608,5 +1608,45 @@
 "first_seen": "2026-12-30T00:27Z",
 "title": "Laboratory Research Operations Analyst 2-Medical Oncology",
 "company": "osu"
+},
+"lever:aogarciaagency:839c1503-2935-4b04-8c8f-43a61bf48420": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:afd109a6-632d-4a4c-b8aa-2fa7f68a44b7": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:78804c51-a61a-412b-a299-98cf79ff2dd3": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:a913d66a-e492-46d2-ac2e-f6a84a871aae": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:ac26e8ba-41d4-4a0e-92f1-d39a6b9f3287": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:8a44e2a4-13ae-424e-a9df-bf1d05a5e6fa": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:1e56aa5f-5bd8-4aba-9572-b52f44324716": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:1d45839c-6681-45a5-9b6a-2dbcc4d3ac03": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
 }
 }

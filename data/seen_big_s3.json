@@ -1058,5 +1058,55 @@
 "first_seen": "2026-12-30T00:27Z",
 "title": "Supply Chain Intern",
 "company": "Cowboy Space"
+},
+"workday:brownhealth|wd12|external_careers:JR-114037": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Financial Analyst",
+"company": "brownhealth"
+},
+"workday:caci|wd1|external:323720": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Budget Operations & Support Analyst",
+"company": "caci"
+},
+"workday:caci|wd1|external:333494-1": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Mission Planner/Scheduler",
+"company": "caci"
+},
+"workday:columbiasportswearcompany|wd5|columbia_career_site:R-027463-1": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Financial Analyst \u2013 North America Omni",
+"company": "columbiasportswearcompany"
+},
+"workday:cvshealth|wd1|cvs_health_careers:R1062603": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Resource Planning Analyst",
+"company": "cvshealth"
+},
+"workday:hdsupply|wd1|external:R26006581": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Supply Chain Analyst",
+"company": "hdsupply"
+},
+"workday:homedepot|wd5|careerdepot:Req201976": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Financial Analyst",
+"company": "homedepot"
+},
+"workday:jas|wd1|jascareers:REQ-2026-12666": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Pricing Specialist - Ocean & Air Freight",
+"company": "jas"
+},
+"workday:sggovterp|wd102|publicservicecareers:JR-10000058742": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Business Analyst",
+"company": "sggovterp"
+},
+"greenhouse:high-volume:8464347": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Operations Associate, DashMart",
+"company": "DoorDash High Volume"
 }
 }

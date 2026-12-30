@@ -2338,5 +2338,20 @@
 "first_seen": "2026-12-30T00:46Z",
 "title": "Inventory Stock Associate",
 "company": "Genuine Parts Company"
+},
+"greenhouse:trueanomalyinc:5340091007": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Financial Analyst, Program Finance",
+"company": "True Anomaly"
+},
+"workday:davita|wd1|dkc_external:R0491996": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Analyst, Business (ROPS)",
+"company": "DaVita Kidney Care"
+},
+"workday:hcmportal|wd5|search:R26046657": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Finance Analyst",
+"company": "UPS"
 }
 }

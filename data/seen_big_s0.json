@@ -1648,5 +1648,35 @@
 "first_seen": "2026-12-30T14:08Z",
 "title": "Work From Home - Protection Planning Specialist",
 "company": "AO Garcia Agency"
+},
+"ashby:commure:10e8f6ef-1c57-48ff-8c60-329d29933fc1": {
+"first_seen": "2026-12-30T17:38Z",
+"title": "Associate, Autocoding Growth Operations",
+"company": "commure"
+},
+"workday:frostbank|wd5|external:R262501": {
+"first_seen": "2026-12-30T17:38Z",
+"title": "Commercial Appraisal Analyst I",
+"company": "frostbank"
+},
+"workday:huntington|wd12|hnbcareers:R0078537": {
+"first_seen": "2026-12-30T17:38Z",
+"title": "Business Analyst II",
+"company": "huntington"
+},
+"workday:mahec|wd5|mahec:R3741": {
+"first_seen": "2026-12-30T17:38Z",
+"title": "Pre-Visit Planning Coordinator",
+"company": "mahec"
+},
+"smartrecruiters:NielsenIQ:744000169410589": {
+"first_seen": "2026-12-30T17:38Z",
+"title": "Insights Analyst",
+"company": "NielsenIQ"
+},
+"workday:prismahealth|wd5|PrismaHealthCorporate:R1148959-1": {
+"first_seen": "2026-12-30T17:38Z",
+"title": "Epic Analyst Associate, Willow Ambulatory, Inventory, Compass Rose, FT, Days, - Remote",
+"company": "Prisma Health"
 }
 }

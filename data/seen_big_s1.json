@@ -843,5 +843,35 @@
 "first_seen": "2026-12-29T17:54Z",
 "title": "Financial Analyst",
 "company": "Houston Methodist"
+},
+"greenhouse:ayahealthcare:8521592": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Finance Intern (Summer 2027)",
+"company": "Aya Healthcare Inc."
+},
+"workday:valmont|wd1|valmontcareers:R29818-1": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "SIOP Associate Demand Planner",
+"company": "valmont"
+},
+"workday:zekelman|wd12|careers:JR003248": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Electrical Supply Chain Analyst",
+"company": "zekelman"
+},
+"greenhouse:kbs:5521579008": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Procurement Coordinator",
+"company": "Kelso Building Services"
+},
+"greenhouse:kbs:5521576008": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Subcontractor Sourcing Specialist",
+"company": "Kelso Building Services"
+},
+"workday:lithia|wd504|LithiaCareers:R120326": {
+"first_seen": "2026-12-30T00:27Z",
+"title": "Business Analyst I",
+"company": "Lithia & Driveway"
 }
 }

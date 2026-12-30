@@ -1008,5 +1008,35 @@
 "first_seen": "2026-12-30T00:27Z",
 "title": "Associate, Strategy & Operations",
 "company": "Tomorrow Health"
+},
+"workday:sanimax|wd3|sanimaxext:R05895": {
+"first_seen": "same posting, other city",
+"title": "Financial Analyst",
+"company": "sanimax"
+},
+"workday:columbiasportswearcompany|wd5|csc_careers:R-027463-2": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Financial Analyst \u2013 North America Omni",
+"company": "columbiasportswearcompany"
+},
+"workday:sanimax|wd3|sanimaxext:R05894": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Financial Analyst",
+"company": "sanimax"
+},
+"workday:sbasite|wd5|sba_communications_careers:JR102812": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Business Technology Analyst",
+"company": "sbasite"
+},
+"workday:schnucks|wd5|schnuckscareers:R-0045104": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Business Intelligence & Reporting Analyst",
+"company": "schnucks"
+},
+"greenhouse:jjsnackfoods:5514840008": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Analyst Commercial Finance & Pricing",
+"company": "J&J Snack Foods"
 }
 }

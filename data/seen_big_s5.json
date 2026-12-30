@@ -968,5 +968,20 @@
 "first_seen": "2026-12-30T00:27Z",
 "title": "Finance Analyst",
 "company": "Boyd Gaming"
+},
+"greenhouse:kasa:8244713003": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Hospitality Operations Associate",
+"company": "Kasa"
+},
+"workday:hpe|wd5|wfmathpe:1206612-1": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Japan Pricing Analyst",
+"company": "hpe"
+},
+"workday:umiami|wd1|umcareerstaff:R100092972": {
+"first_seen": "2026-12-30T14:08Z",
+"title": "Financial Analyst 3",
+"company": "umiami"
 }
 }

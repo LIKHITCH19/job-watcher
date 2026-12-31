@@ -1743,5 +1743,20 @@
 "first_seen": "2026-12-31T14:08Z",
 "title": "Business Analyst -Research & Analytics",
 "company": "wk"
+},
+"workday:huntington|wd12|hnbcareers:R0078773": {
+"first_seen": "2026-12-31T19:08Z",
+"title": "Corporate Operations & Transformation Business Analyst",
+"company": "huntington"
+},
+"workday:qtsdatacenters|wd5|qts:R2026-2816-1": {
+"first_seen": "2026-12-31T19:08Z",
+"title": "Process Improvement Analyst",
+"company": "qtsdatacenters"
+},
+"workday:qtsdatacenters|wd5|qts:R2026-2828": {
+"first_seen": "2026-12-31T19:08Z",
+"title": "Workday Procurement Systems Analyst",
+"company": "qtsdatacenters"
 }
 }

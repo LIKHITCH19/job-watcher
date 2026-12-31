@@ -1985,7 +1985,7 @@
 "company": "Centene Corporation"
 },
 "workday:centene|wd5|Centene_External:1680652": {
-"first_seen": "2026-12-23T17:56Z",
+"first_seen": "same posting, other city",
 "title": "Business Technical Analyst",
 "company": "Centene Corporation"
 },
@@ -2380,7 +2380,7 @@
 "company": "Axon"
 },
 "greenhouse:axon:8230039003": {
-"first_seen": "2026-12-30T18:31Z",
+"first_seen": "same posting, other city",
 "title": "Commercial Operations Analyst - Quoting",
 "company": "Axon"
 },
@@ -2393,5 +2393,25 @@
 "first_seen": "2026-12-30T18:31Z",
 "title": "Business Systems Analyst, Commercial Systems Support",
 "company": "Marathon Petroleum Corporation"
+},
+"workday:carmax|wd1|external:JR-180760": {
+"first_seen": "2026-12-31T00:29Z",
+"title": "Business Operations Associate",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-178683-1": {
+"first_seen": "2026-12-31T00:29Z",
+"title": "Business Operations Associate, Auction Services",
+"company": "CarMax"
+},
+"workday:carmax|wd1|external:JR-191753": {
+"first_seen": "2026-12-31T00:29Z",
+"title": "Supply Associate- 2nd Shift",
+"company": "CarMax"
+},
+"workday:centene|wd5|Centene_External:1679196": {
+"first_seen": "2026-12-31T00:29Z",
+"title": "Business Systems Analyst II",
+"company": "Centene Corporation"
 }
 }

@@ -1680,7 +1680,7 @@
 "company": "Prisma Health"
 },
 "greenhouse:rocketlab:8246878003": {
-"first_seen": "2026-12-30T19:08Z",
+"first_seen": "same posting, other city",
 "title": "Spacecraft Operations Intern Summer 2027",
 "company": "Rocket Lab Corporation"
 },
@@ -1688,5 +1688,60 @@
 "first_seen": "2026-12-30T19:08Z",
 "title": "LEIA SFI Exercise Manpower & Logistics Analyst",
 "company": "SMX"
+},
+"lever:aogarciaagency:3fa9d681-3d54-4d6a-b5e5-15c9cfec4d4b": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:43297163-05ef-46bd-8171-8fd2bd01bcdc": {
+"first_seen": "same posting, other city",
+"title": "Protection Planning Specialist - Remote",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:4d012dfc-dcd4-4b0f-9ae3-a609ae627693": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:b6c76736-0efd-46b8-a415-9eeb4bbad565": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Associate",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:27f57c70-c45a-4e22-a7a3-debe2d69eac5": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:a166a79b-b5f6-4f81-9a0a-3bc32833bd09": {
+"first_seen": "same posting, other city",
+"title": "Remote - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:3d627f6d-722e-4230-a700-4dac5358ce00": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:690bb5f1-1f87-449f-bd5b-0784a39545b4": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"lever:aogarciaagency:d734cf4f-17e2-4a44-9aa3-7baa69311cc4": {
+"first_seen": "same posting, other city",
+"title": "Work From Home - Protection Planning Specialist",
+"company": "AO Garcia Agency"
+},
+"greenhouse:rocketlab:8246867003": {
+"first_seen": "2026-12-31T14:08Z",
+"title": "Spacecraft Operations Intern Summer 2027",
+"company": "Rocket Lab Corporation"
+},
+"workday:wk|wd3|external:R0061926": {
+"first_seen": "2026-12-31T14:08Z",
+"title": "Business Analyst -Research & Analytics",
+"company": "wk"
 }
 }

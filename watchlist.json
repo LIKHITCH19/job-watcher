@@ -2219,6 +2219,28 @@
    "id": "conagrabrands|wd1|careers_us",
    "company": "Conagra Brands",
    "source": "LinkedIn 12/12/2026"
+  },
+  {
+   "ats": "oraclecloud",
+   "id": "egay.fa.us6.oraclecloud.com/CX_4001",
+   "company": "NOV",
+   "wide": true,
+   "source": "core list"
+  },
+  {
+   "ats": "pageup",
+   "id": "1151/cw",
+   "company": "University of North Texas System",
+   "state": "TX",
+   "wide": true,
+   "source": "core list"
+  },
+  {
+   "ats": "workday",
+   "id": "cat|wd5|caterpillarcareers",
+   "company": "Caterpillar",
+   "wide": true,
+   "source": "core list"
   }
  ]
 }

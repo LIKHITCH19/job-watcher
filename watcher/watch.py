@@ -47,9 +47,15 @@ US_HINT = re.compile(
     re.I)
 
 
+WIDE = False   # True only while the few "wide" boards of watchlist.json are read, one at a time, after the others
+WIDE_DAYS = 60
+
+
 def title_ok(t):
     if not t or ("non_us_tags" in R and R["non_us_tags"].search(t)):
         return False
+    if WIDE and "wide_role" in R:   # 12/31/2026: a short list of employers where every office analyst job is worth a look
+        return bool(R["wide_role"].search(t)) and not R["wide_exclude"].search(t)
     base = bool(R["role"].search(t)) and bool(R["keyword"].search(t))
     # 12/14: companies name the same job differently (Demand Planner, FP&A Specialist, Strategy & Operations,
     # finance rotational programs), so whole-phrase title families count too. The posting text is judged later.
@@ -151,10 +157,37 @@ YEARS_RE = re.compile(r"(\d{1,2})\s*(?:\+|plus)?\s*(?:-|to|–)?\s*(?:\d{1,2})?\
 WORDNUM = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10"}
 
 
+PREF_HEAD = re.compile(r"(?im)^[^\w\n]{0,6}(preferred|desired|nice[- ]to[- ]have|bonus|ideal (?:qualif|experien|skill)\w*|plus(?:es)?)\b[^\n.]{0,60}$")
+REQ_HEAD = re.compile(r"(?im)^[^\w\n]{0,6}(required|requirements?|minimum|basic|essential|must[- ]have|qualifications?|benefits|"
+                      r"what we offer|about|responsibilit\w+|duties|compensation|job info)\b[^\n.]{0,60}$")
+SENT = (". ", "; ", "\u2022")
+PREF_LINE = re.compile(r"\b(preferred|a (?:big |strong |definite |huge )?plus|nice to have|desired|desirable|a bonus|advantageous)\b", re.I)
+
+
 def min_years(desc):
-    """Smallest 'N years ... experience' in the posting (digits or words), or None."""
+    """Smallest 'N years ... experience' the posting REQUIRES (digits or words), or None. 12/31/2026: a number under a
+    "Preferred" heading, or in a line that calls it preferred, is a wish, not a minimum. Before this, a posting with
+    no required years and "5+ years ... is preferred" was dropped unread."""
     d = re.sub(r"\b(" + "|".join(WORDNUM) + r")\b", lambda m: WORDNUM[m.group(1).lower()], desc or "", flags=re.I)
-    v = [int(x) for x in YEARS_RE.findall(d) if 0 < int(x) < 16]
+    v = []
+    for m in YEARS_RE.finditer(d):
+        n = int(m.group(1))
+        if not 0 < n < 16:
+            continue
+        lo = max([d.rfind("\n", 0, m.start()) + 1] + [d.rfind(x, 0, m.start()) + len(x) for x in SENT if d.rfind(x, 0, m.start()) >= 0])
+        ends = [e for e in [d.find("\n", m.end())] + [d.find(x, m.end() - 1) for x in SENT] if e >= 0]
+        before, after = d[lo:m.start()], d[m.end():min(ends) if ends else len(d)]
+        # "3 years in finance - manufacturing preferred" or "(SaaS preferred)" wishes for the field, not for the years
+        cut = re.search(r"\s[\u2014\u2013-]\s|\((?!\s*(?:strongly |highly )?(?:preferred|desired|a plus|nice to have))", after)
+        after = m.group(0) + (after[:cut.start()] if cut else after)
+        wish = PREF_LINE.search(after) or re.search(r"\b(preferabl[ey]|ideally|preferred)\b[^,]{0,40}$", before, re.I)
+        if wish and not re.search(r"\b(required|minimum|must)\b", after, re.I):
+            continue
+        heads = [(h.start(), "p") for h in PREF_HEAD.finditer(d, 0, m.start())] + \
+                [(h.start(), "r") for h in REQ_HEAD.finditer(d, 0, m.start())]
+        if heads and max(heads)[1] == "p":
+            continue
+        v.append(n)
     return min(v) if v else None
 
 
@@ -337,9 +370,12 @@ def workday(c, cutoff_days):
     tenant, wd, site = c["id"].split("|")
     base = f"https://{tenant}.{wd}.myworkdayjobs.com"
     seen, out = set(), []
-    for q in (("analyst",) if BIG else ("analyst", "associate", "intern", "planner")):
+    qs = [(q, 0) for q in (("analyst",) if BIG else ("analyst", "associate", "intern", "planner"))]
+    if WIDE:   # a whole company is wanted, not only its newest cards: three pages of each search
+        qs = [(q, o) for q in ("business analyst", "financial analyst", "supply chain analyst", "planner", "buyer") for o in (0, 20, 40)]
+    for q, off in qs:
         try:
-            j = get(f"{base}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
+            j = get(f"{base}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
         except Exception:
             continue
         for x in j.get("jobPostings", []):
@@ -476,6 +512,8 @@ def oraclecloud(c, cutoff):
             out.append(job("oraclecloud", c, t, loc, pub, f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}", rid, desc))
         if old or len(rows) < 200:
             break
+        if offset == 0 and not rows:
+            break
     return out
 
 
@@ -528,6 +566,49 @@ def jazzhr(c, cutoff):
             continue
         out.append(job("jazzhr", c, t, loc, pub, ju, jid, desc))
         if len(out) >= 15:
+            break
+    return out
+
+
+def pageup(c, cutoff):
+    """PageUp career sites (12/31/2026): mostly universities, hospitals and public employers. The public listing page
+    is plain HTML, newest first: a job link, its place, and a short summary. Only the pages of titles that pass are
+    opened; the advertised date is the first <time> tag on the job page. id = "<client number>/<site>" ("1151/cw")."""
+    base = "https://careers.pageuppeople.com"
+    out, done = [], set()
+    for page_no in range(1, 7):                       # 100 rows a page; 600 openings cover the largest systems
+        page = fetch(f"{base}/{c['id']}/en-us/listing/?page={page_no}&page-items=100", want="text")
+        rows = re.findall(r'<a class="job-link" href="(/[^"]+/job/(\d+)/[^"]*)">([\s\S]*?)</a>([\s\S]{0,400}?)</tr>', page)
+        new_rows = [r for r in rows if r[1] not in done]
+        if not new_rows:
+            break
+        for href, jid, t, tail in new_rows:
+            done.add(jid)
+            t = text_of(t).strip()
+            if not title_ok(t):
+                continue
+            lm = re.search(r'class="location">([^<]{2,80})<', tail)
+            loc = html.unescape(lm.group(1)).strip() if lm else ""
+            if c.get("state") and loc and not re.search(r",\s*[A-Z]{2}\b", loc):
+                loc = f"{loc}, {c['state']}"          # these sites show the city alone ("Denton")
+            if loc and not us_ok(loc):
+                continue
+            try:
+                jp = fetch(base + href, want="text")
+            except Exception:
+                continue
+            tm = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})', jp)
+            pub = tm.group(1) if tm else ""
+            if not pub or pub < cutoff:               # no date on the page = cannot prove it is fresh
+                continue
+            m = re.search(r'<div[^>]+id="job-details"[^>]*>([\s\S]*?)</div>\s*<p', jp) \
+                or re.search(r'id="job-content"[^>]*>([\s\S]*?)(?:<p[^>]*class="[^"]*advertis|Advertised:)', jp) \
+                or re.search(r'Job no:([\s\S]*?)Advertised:', jp)
+            desc = text_of(m.group(1)) if m else ""
+            out.append(job("pageup", c, t, loc, pub, base + href, jid, desc[:20000]))
+            if len(out) >= 25:
+                return out
+        if len(rows) < 90:
             break
     return out
 
@@ -664,6 +745,8 @@ def main():
     ap.add_argument("--list", default="big", help="which wide list: big (watchlist_big.json) or more (watchlist_more.json)")
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
+    ap.add_argument("--probe", default="", help="read one board and print it: ats::id[::company[::STATE]]")
+    ap.add_argument("--wide", action="store_true", help="with --probe: wide titles, 60 days")
     a = ap.parse_args()
     global BIG
     BIG = a.big
@@ -697,18 +780,41 @@ def main():
     health = {}
     found = []
 
-    def run(c):
+    def run(c, cutoff=cutoff, days=a.days):
         f = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "smartrecruiters": smartrecruiters,
              "workable": workable, "oraclecloud": oraclecloud, "paylocity": paylocity, "jazzhr": jazzhr,
-             "adp-myjobs": adp_myjobs, "successfactors": successfactors}.get(c["ats"])
+             "adp-myjobs": adp_myjobs, "successfactors": successfactors, "pageup": pageup}.get(c["ats"])
         try:
-            res = workday(c, a.days) if c["ats"] == "workday" else f(c, cutoff)
+            res = workday(c, days) if c["ats"] == "workday" else f(c, cutoff)
             return c, res, "ok"
         except urllib.error.HTTPError as e:
             return c, [], f"http {e.code}"
         except Exception as e:
             return c, [], f"error {type(e).__name__}"
 
+    def run_wide(c):
+        """One board of the wide list: wider titles and WIDE_DAYS back, so an opening that is still up is seen once."""
+        global WIDE
+        WIDE = True
+        try:
+            return run(c, iso(now - dt.timedelta(days=WIDE_DAYS)), WIDE_DAYS)
+        finally:
+            WIDE = False
+
+    if a.probe:   # read one board and print what comes back; nothing is saved
+        ats, bid, *rest = a.probe.split("::")
+        c = {"ats": ats, "id": bid, "company": rest[0] if rest else bid}
+        if len(rest) > 1 and rest[1]:
+            c["state"] = rest[1]
+        c, res, status = run_wide(c) if a.wide else run(c)
+        print(status, len(res), "jobs")
+        for j in res:
+            print(json.dumps({k: j.get(k) for k in ("title", "location", "posted", "url", "job_id", "pay", "work_type")}),
+                  "years", min_years(j.get("description")), "text", len(j.get("description") or ""), "us", us_final(j))
+        return
+
+    wide = [c for c in wl if c.get("wide")]
+    wl = [c for c in wl if not c.get("wide")]
     read_ok = 0   # boards that answered, with or without matches (12/14: feeds_ok only counted boards with matches)
     with cf.ThreadPoolExecutor(max_workers=48 if a.big else 12) as ex:
         for c, res, status in ex.map(run, wl):
@@ -718,6 +824,14 @@ def main():
                 continue  # wide sweep: keep health small, record only failures and boards with matches
             health[f"{c['ats']}:{c['id']}"] = {"status": status, "matches": len(res), "checked": now.isoformat(timespec="minutes") + "Z"}
             found.extend(res)
+    for c in wide:   # one at a time, after the pool is done, because WIDE is a module switch
+        c, res, status = run_wide(c)
+        read_ok += status == "ok"
+        health[f"{c['ats']}:{c['id']}"] = {"status": status, "matches": len(res), "checked": now.isoformat(timespec="minutes") + "Z"}
+        for j in res:
+            j["wide"] = True
+        found.extend(res)
+    wl = wl + wide
 
     if a.big:
         # Boards that errored under parallel load (often rate limiting): retry one at a time, slowly, within 8 minutes

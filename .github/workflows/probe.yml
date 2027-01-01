@@ -1,0 +1,44 @@
+name: Probe one board
+
+# Reads one board and prints what the watcher would see. Saves nothing. For testing a new employer system or a
+# board that looks empty.
+on:
+  workflow_dispatch:
+    inputs:
+      board:
+        description: "ats::id::company::STATE (company and state are optional)"
+        required: true
+      wide:
+        description: "wide titles and 60 days back (yes/no)"
+        required: false
+        default: "yes"
+      page:
+        description: "optional page address: prints where it ends up after redirects"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read the board
+        env:
+          BOARD: ${{ github.event.inputs.board }}
+          WIDE: ${{ github.event.inputs.wide }}
+          PAGE: ${{ github.event.inputs.page }}
+        run: |
+          if [ -n "$PAGE" ]; then curl -sS -L -o /tmp/page.html -A "Mozilla/5.0" -w '%{http_code} %{url_effective}\n' "$PAGE"; head -c 600 /tmp/page.html; echo; fi
+          python3 - <<'EOF'
+          import os, subprocess
+          for b in [x.strip() for x in os.environ["BOARD"].split(";;") if x.strip()]:
+              print("==", b, flush=True)
+              subprocess.run(["python3", "watcher/watch.py", "--probe", b] + (["--wide"] if os.environ.get("WIDE") == "yes" else []))
+          EOF

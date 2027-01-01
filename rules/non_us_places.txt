@@ -11037,3 +11037,57 @@ zwickau
 zwolle
 zyablikovo
 zyuzino
+jiangsu
+zhejiang
+guangdong
+shandong
+sichuan
+hubei
+hunan
+fujian
+anhui
+henan
+hebei
+liaoning
+shaanxi
+jiangxi
+yunnan
+guizhou
+wujiang
+tamil nadu
+karnataka
+maharashtra
+telangana
+haryana
+gujarat
+uttar pradesh
+west bengal
+andhra pradesh
+kerala
+rajasthan
+nuevo leon
+jalisco
+queretaro
+coahuila
+tamaulipas
+sonora
+sinaloa
+estado de mexico
+new south wales
+queensland
+selangor
+penang
+johor
+silesia
+lombardy
+catalonia
+bavaria
+hesse
+saxony
+normandy
+brittany
+flanders
+wallonia
+northern ireland
+minas gerais
+rio grande do sul

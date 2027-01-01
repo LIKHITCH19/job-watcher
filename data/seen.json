@@ -2488,5 +2488,95 @@
 "first_seen": "2027-01-01T00:45Z",
 "title": "Associate Benefits Operations",
 "company": "Tyson Foods"
+},
+"workday:axos|wd5|Axos:JR5588": {
+"first_seen": "same posting, other city",
+"title": "Commercial Banking Intern",
+"company": "Axos Bank"
+},
+"pageup:1151/cw:515438": {
+"first_seen": "same posting, other city",
+"title": "Budget Officer",
+"company": "University of North Texas System"
+},
+"workday:axos|wd5|Axos:JR5596": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Commercial Banking Intern",
+"company": "Axos Bank"
+},
+"workday:genpt|wd1|Careers:0000041920": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Distribution Center Inventory Control Associate",
+"company": "Motion"
+},
+"oraclecloud:egay.fa.us6.oraclecloud.com/CX_4001:46473": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Inventory Coordinator",
+"company": "NOV"
+},
+"oraclecloud:egay.fa.us6.oraclecloud.com/CX_4001:46087": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Business Analyst - Oracle Cloud PPM",
+"company": "NOV"
+},
+"oraclecloud:egay.fa.us6.oraclecloud.com/CX_4001:45912": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Planner",
+"company": "NOV"
+},
+"oraclecloud:egay.fa.us6.oraclecloud.com/CX_4001:42267": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Business Analyst",
+"company": "NOV"
+},
+"oraclecloud:egay.fa.us6.oraclecloud.com/CX_4001:43889": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Inventory Specialist - Cycle Counter",
+"company": "NOV"
+},
+"pageup:1151/cw:515741": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Stockroom Inventory Specialist",
+"company": "University of North Texas System"
+},
+"pageup:1151/cw:515643": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Budget Officer",
+"company": "University of North Texas System"
+},
+"pageup:1151/cw:515625": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Health Business Specialist",
+"company": "University of North Texas System"
+},
+"pageup:1151/cw:515516": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Learning Data Specialist",
+"company": "University of North Texas System"
+},
+"pageup:1151/cw:515536": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Senior Grant & Contract Account Analyst",
+"company": "University of North Texas System"
+},
+"pageup:1151/cw:515428": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "PreAward Analyst",
+"company": "University of North Texas System"
+},
+"pageup:1151/cw:515429": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Senior Grant and Contract Analyst",
+"company": "University of North Texas System"
+},
+"workday:cat|wd5|caterpillarcareers:R0000409970": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "Material Planning Analyst",
+"company": "Caterpillar"
+},
+"workday:cat|wd5|caterpillarcareers:R0000403815-1": {
+"first_seen": "2027-01-01T03:24Z",
+"title": "MHE FABS Operations Planner",
+"company": "Caterpillar"
 }
 }

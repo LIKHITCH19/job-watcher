@@ -751,6 +751,7 @@ def main():
     ap.add_argument("--shards", type=int, default=1)
     ap.add_argument("--probe", default="", help="read one board and print it: ats::id[::company[::STATE]]")
     ap.add_argument("--wide", action="store_true", help="with --probe: wide titles, 60 days")
+    ap.add_argument("--text", default="", help="with --probe: print the whole posting of titles that match these words")
     a = ap.parse_args()
     global BIG
     BIG = a.big
@@ -815,6 +816,8 @@ def main():
         for j in res:
             print(json.dumps({k: j.get(k) for k in ("title", "location", "posted", "url", "job_id", "pay", "work_type")}),
                   "years", min_years(j.get("description")), "text", len(j.get("description") or ""), "us", us_final(j))
+            if a.text and re.search(a.text, j["title"], re.I):
+                print("-----8<-----\n" + (j.get("description") or "") + "\n----->8-----")
         return
 
     wide = [c for c in wl if c.get("wide")]

@@ -12,6 +12,10 @@ on:
         description: "wide titles and 60 days back (yes/no)"
         required: false
         default: "yes"
+      text:
+        description: "optional words of a title: prints that posting in full"
+        required: false
+        default: ""
       page:
         description: "optional page address: prints where it ends up after redirects"
         required: false
@@ -34,11 +38,12 @@ jobs:
           BOARD: ${{ github.event.inputs.board }}
           WIDE: ${{ github.event.inputs.wide }}
           PAGE: ${{ github.event.inputs.page }}
+          TEXT: ${{ github.event.inputs.text }}
         run: |
           if [ -n "$PAGE" ]; then curl -sS -L -o /tmp/page.html -A "Mozilla/5.0" -w '%{http_code} %{url_effective}\n' "$PAGE"; head -c 600 /tmp/page.html; echo; fi
           python3 - <<'EOF'
           import os, subprocess
           for b in [x.strip() for x in os.environ["BOARD"].split(";;") if x.strip()]:
               print("==", b, flush=True)
-              subprocess.run(["python3", "watcher/watch.py", "--probe", b] + (["--wide"] if os.environ.get("WIDE") == "yes" else []))
+              subprocess.run(["python3", "watcher/watch.py", "--probe", b] + (["--wide"] if os.environ.get("WIDE") == "yes" else []) + (["--text", os.environ["TEXT"]] if os.environ.get("TEXT") else []))
           EOF

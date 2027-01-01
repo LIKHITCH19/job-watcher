@@ -1,110 +1,56 @@
 {
-"greenhouse:lightfeatheriollc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 0
-},
-"greenhouse:northstarfund": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 1
-},
-"greenhouse:noxgroup": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 1
-},
-"greenhouse:nttdatausa": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 1
-},
-"greenhouse:numattechnologies": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 1
-},
-"greenhouse:nurdie": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 1
-},
-"greenhouse:nuuco": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 1
-},
-"greenhouse:nycedc": {
-"status": "error RuntimeError",
-"matches": 0,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 1
-},
 "greenhouse:rocketlab": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-31T19:08Z",
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
 },
 "greenhouse:smxtech": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-31T19:08Z",
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
 },
 "ashby:commure": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-31T19:08Z",
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
 },
 "workday:huntington|wd12|hnbcareers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-31T19:08Z",
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
 },
 "workday:nc|wd108|nc_careers": {
 "status": "ok",
 "matches": 2,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 0
-},
-"workday:qtsdatacenters|wd5|qts": {
-"status": "ok",
-"matches": 2,
-"checked": "2026-12-31T19:08Z",
-"fails_in_row": 0
-},
-"greenhouse:waverlyadvisorsllc": {
-"status": "ok",
-"matches": 1,
-"checked": "2026-12-31T19:08Z",
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
 },
 "lever:aogarciaagency": {
 "status": "ok",
-"matches": 25,
-"checked": "2026-12-31T19:08Z",
+"matches": 17,
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
+},
+"ashby:Flowtel": {
+"status": "http 404",
+"matches": 0,
+"checked": "2027-01-01T00:19Z",
+"fails_in_row": 1
 },
 "smartrecruiters:NielsenIQ": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-31T19:08Z",
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
 },
 "workday:freight|wd108|FXF_External_Career_Site": {
 "status": "ok",
 "matches": 1,
-"checked": "2026-12-31T19:08Z",
+"checked": "2027-01-01T00:19Z",
 "fails_in_row": 0
 },
 "greenhouse:apartmenttherapymedia": {

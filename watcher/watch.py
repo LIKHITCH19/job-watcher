@@ -110,6 +110,8 @@ def us_location(loc):
     m = re.match(r"^([A-Z]{3})_", loc)  # Workday country codes such as "FRA_Tour Vista"
     if m:
         return "us" if m.group(1) == "USA" else "foreign"
+    if re.search(r"\bbaja california\b", loc, re.I):
+        return "foreign"  # Tijuana, Baja California is not California
     if US_STATES.search(loc) and not re.search(r"tbilisi|batumi", loc, re.I):
         return "us"  # a full US state name wins over foreign look-alikes ("New Orleans" vs Orleans, France)
     grams = _ngrams(loc)
@@ -583,6 +585,8 @@ def pageup(c, cutoff):
         if not new_rows:
             break
         for href, jid, t, tail in new_rows:
+            if jid in done:                           # the page lists every job twice (wide and narrow screens)
+                continue
             done.add(jid)
             t = text_of(t).strip()
             if not title_ok(t):

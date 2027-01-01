@@ -2468,5 +2468,25 @@
 "first_seen": "2026-12-31T18:52Z",
 "title": "Analyst, Business I",
 "company": "BlueCross BlueShield of South Carolina"
+},
+"workday:nclh|wd108|ncl_shoreside_careers:JR02661": {
+"first_seen": "2027-01-01T00:45Z",
+"title": "Application Systems Analyst, ERP and Supply Chain Systems",
+"company": "Norwegian Cruise Line Holdings Ltd."
+},
+"workday:oregon|wd5|SOR_External_Career_Site:REQ-211583": {
+"first_seen": "2027-01-01T00:45Z",
+"title": "Business Analyst (Information Systems Specialist 7)",
+"company": "State of Oregon"
+},
+"workday:trimble|wd1|TrimbleCareers:R58082": {
+"first_seen": "2027-01-01T00:45Z",
+"title": "Financial Analyst",
+"company": "Trimble Inc."
+},
+"workday:tysonfoods|wd5|TSN:R0504807-1": {
+"first_seen": "2027-01-01T00:45Z",
+"title": "Associate Benefits Operations",
+"company": "Tyson Foods"
 }
 }

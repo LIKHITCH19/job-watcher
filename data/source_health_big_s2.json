@@ -1,20 +1,32 @@
 {
+"greenhouse:kalvistapharmaceuticals": {
+"status": "http 404",
+"matches": 0,
+"checked": "2027-01-02T16:52Z",
+"fails_in_row": 1
+},
 "greenhouse:shinvestmentsllc": {
 "status": "ok",
 "matches": 1,
-"checked": "2027-01-02T00:37Z",
+"checked": "2027-01-02T16:52Z",
 "fails_in_row": 0
 },
-"workday:ccf|wd1|clevelandcliniccareers": {
+"workday:abglobal|wd1|abcampuscareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2027-01-02T00:37Z",
+"checked": "2027-01-02T16:52Z",
+"fails_in_row": 0
+},
+"workday:ace|wd5|careers": {
+"status": "ok",
+"matches": 1,
+"checked": "2027-01-02T16:52Z",
 "fails_in_row": 0
 },
 "lever:germanamerican": {
 "status": "ok",
 "matches": 2,
-"checked": "2027-01-02T00:37Z",
+"checked": "2027-01-02T16:52Z",
 "fails_in_row": 0
 },
 "greenhouse:branchmetrics": {

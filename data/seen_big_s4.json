@@ -1148,5 +1148,30 @@
 "first_seen": "2027-01-01T19:08Z",
 "title": "Growth Strategy Analyst, Future Platforms | Housing",
 "company": "eliseai"
+},
+"ashby:eliseai:41821e0c-f2f9-4483-a394-a2175bc86c77": {
+"first_seen": "2027-01-02T00:37Z",
+"title": "GTM Strategy and Operations Associate | Housing",
+"company": "eliseai"
+},
+"ashby:eliseai:6522933f-1dc0-48c3-9f57-4ff30d678b16": {
+"first_seen": "2027-01-02T00:37Z",
+"title": "Revenue Operations Associate",
+"company": "eliseai"
+},
+"ashby:eliseai:72c85c04-2c1d-4447-a000-511d7e8fe645": {
+"first_seen": "2027-01-02T00:37Z",
+"title": "Product Operations Associate, Finance Transformation - Future Platforms | Housing",
+"company": "eliseai"
+},
+"workday:zillow|wd5|zillow_group_external:P751644-2": {
+"first_seen": "2027-01-02T00:37Z",
+"title": "Resource Planning Analyst",
+"company": "zillow"
+},
+"workday:zillow|wd5|zillow_group_external:P751931-2": {
+"first_seen": "2027-01-02T00:37Z",
+"title": "Applications Analyst, Incentive Planning & Finance Operations",
+"company": "zillow"
 }
 }

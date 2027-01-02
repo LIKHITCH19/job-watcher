@@ -1,38 +1,26 @@
 {
-"workday:brownhealth|wd12|external_careers": {
-"status": "ok",
-"matches": 3,
-"checked": "2027-01-02T00:37Z",
-"fails_in_row": 0
+"greenhouse:veterans": {
+"status": "http 404",
+"matches": 0,
+"checked": "2027-01-02T16:52Z",
+"fails_in_row": 1
 },
-"workday:hl|wd1|campus": {
-"status": "ok",
-"matches": 15,
-"checked": "2027-01-02T00:37Z",
-"fails_in_row": 0
-},
-"workday:sggovterp|wd102|publicservicecareers": {
+"workday:keybank|wd5|external_career_site": {
 "status": "ok",
 "matches": 1,
-"checked": "2027-01-02T00:37Z",
+"checked": "2027-01-02T16:52Z",
 "fails_in_row": 0
 },
 "workday:son|wd108|nebraskastatecareers": {
 "status": "ok",
 "matches": 1,
-"checked": "2027-01-02T00:37Z",
+"checked": "2027-01-02T16:52Z",
 "fails_in_row": 0
 },
 "smartrecruiters:intuitive": {
 "status": "ok",
 "matches": 1,
-"checked": "2027-01-02T00:37Z",
-"fails_in_row": 0
-},
-"workday:sidley|wd501|US": {
-"status": "ok",
-"matches": 1,
-"checked": "2027-01-02T00:37Z",
+"checked": "2027-01-02T16:52Z",
 "fails_in_row": 0
 },
 "greenhouse:delcortechnologysolutions": {
